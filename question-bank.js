@@ -1,5 +1,5 @@
 globalThis.RareSkillBank = {
-  "version": "2.0-beta.4",
+  "version": "2.0-beta.5",
   "status": "実受験レビュー用・未正式確定",
   "question_count": 32,
   "respondent_intro": "もしあなたがリリィだったら、どんなレアスキルに覚醒するのでしょうか？\nあなたの考え方や価値観、行動傾向から、相性の良いレアスキルを診断します。\n全32問。理想の自分ではなく、普段の自分に近い回答を選んでください。回答に正解や不正解はありません。\nこの診断は『アサルトリリィ』を題材とした非公式のファンコンテンツです。原作・公式関係者とは一切関係なく、能力・人格・健康状態を評価するものではありません。",
@@ -630,7 +630,7 @@ globalThis.RareSkillBank = {
         },
         {
           "id": "D",
-          "text": "相手の得意なことを、自分の力でさらに活かす",
+          "text": "相手が得意なことを存分に活かせるよう、足りない部分を補う",
           "missing": false
         },
         {
@@ -669,7 +669,7 @@ globalThis.RareSkillBank = {
         },
         {
           "id": "B",
-          "text": "相手の得意な技術に自分の力を加え、作品の質を高める",
+          "text": "お互いの得意なことを持ち寄り、一人では作れないものを作る",
           "missing": false
         },
         {
@@ -914,7 +914,7 @@ globalThis.RareSkillBank = {
         },
         {
           "id": "E",
-          "text": "相手の得意なことに自分の力を加え、より良い作品を作れること",
+          "text": "その人とだからこそ、お互いの良さを活かした作品が作れること",
           "missing": false
         },
         {
@@ -973,7 +973,7 @@ globalThis.RareSkillBank = {
         },
         {
           "id": "F",
-          "text": "誰かの良い発想に自分の考えを加え、さらに発展させること",
+          "text": "誰かの発想の良いところを見つけ、それをさらに発展させること",
           "missing": false
         },
         {
@@ -1061,7 +1061,7 @@ globalThis.RareSkillBank = {
         },
         {
           "id": "E",
-          "text": "本人の技術や工夫に自分の力を加え、作品をより良くすること",
+          "text": "本人の得意なことを活かしながら、一人では難しい部分を手伝うこと",
           "missing": false
         },
         {
@@ -1144,7 +1144,7 @@ globalThis.RareSkillBank = {
         },
         {
           "id": "B",
-          "text": "案内作りが得意な人の工夫に、自分の力を加えて案内を改善する",
+          "text": "案内作りが得意な人と協力し、使う人の視点から気づいたことを伝える",
           "missing": false
         },
         {
@@ -1345,7 +1345,7 @@ globalThis.RareSkillBank = {
         },
         {
           "id": "E",
-          "text": "他の人の得意な作業に自分の力を加え、不足を補う",
+          "text": "仲間の得意な作業を軸に、自分ができる別の作業を組み合わせて不足を補う",
           "missing": false
         },
         {
@@ -1441,7 +1441,7 @@ globalThis.RareSkillBank = {
   ]
 };
 globalThis.RareSkillScoredBank = {
-  "version": "2.0-beta.4",
+  "version": "2.0-beta.5",
   "status": "実受験レビュー用・未正式確定",
   "question_count": 32,
   "respondent_intro": "もしあなたがリリィだったら、どんなレアスキルに覚醒するのでしょうか？\nあなたの考え方や価値観、行動傾向から、相性の良いレアスキルを診断します。\n全32問。理想の自分ではなく、普段の自分に近い回答を選んでください。回答に正解や不正解はありません。\nこの診断は『アサルトリリィ』を題材とした非公式のファンコンテンツです。原作・公式関係者とは一切関係なく、能力・人格・健康状態を評価するものではありません。",
@@ -2562,7 +2562,7 @@ globalThis.RareSkillScoredBank = {
         },
         {
           "id": "D",
-          "text": "相手の得意なことを、自分の力でさらに活かす",
+          "text": "相手が得意なことを存分に活かせるよう、足りない部分を補う",
           "scores": {
             "D04": 3
           },
@@ -2634,7 +2634,7 @@ globalThis.RareSkillScoredBank = {
         },
         {
           "id": "B",
-          "text": "相手の得意な技術に自分の力を加え、作品の質を高める",
+          "text": "お互いの得意なことを持ち寄り、一人では作れないものを作る",
           "scores": {
             "D04": 3
           },
@@ -3088,7 +3088,7 @@ globalThis.RareSkillScoredBank = {
         },
         {
           "id": "E",
-          "text": "相手の得意なことに自分の力を加え、より良い作品を作れること",
+          "text": "その人とだからこそ、お互いの良さを活かした作品が作れること",
           "scores": {
             "D04": 3
           },
@@ -3198,7 +3198,7 @@ globalThis.RareSkillScoredBank = {
         },
         {
           "id": "F",
-          "text": "誰かの良い発想に自分の考えを加え、さらに発展させること",
+          "text": "誰かの発想の良いところを見つけ、それをさらに発展させること",
           "scores": {
             "D04": 3
           },
@@ -3358,7 +3358,7 @@ globalThis.RareSkillScoredBank = {
         },
         {
           "id": "E",
-          "text": "本人の技術や工夫に自分の力を加え、作品をより良くすること",
+          "text": "本人の得意なことを活かしながら、一人では難しい部分を手伝うこと",
           "scores": {
             "D04": 3
           },
@@ -3511,7 +3511,7 @@ globalThis.RareSkillScoredBank = {
         },
         {
           "id": "B",
-          "text": "案内作りが得意な人の工夫に、自分の力を加えて案内を改善する",
+          "text": "案内作りが得意な人と協力し、使う人の視点から気づいたことを伝える",
           "scores": {
             "D04": 3
           },
@@ -3899,7 +3899,7 @@ globalThis.RareSkillScoredBank = {
         },
         {
           "id": "E",
-          "text": "他の人の得意な作業に自分の力を加え、不足を補う",
+          "text": "仲間の得意な作業を軸に、自分ができる別の作業を組み合わせて不足を補う",
           "scores": {
             "D04": 3
           },
@@ -4243,7 +4243,7 @@ globalThis.RareSkillScoredBank = {
     "status": "review_candidate_not_empirically_validated",
     "authority": "このJSONのscoringとquestionsを採点の正本とする。旧版scoringを流用しない。04仕様書と参照実装で詳細を定義。",
     "source_question_bank": "03_question_bank_v2.0.json",
-    "source_question_bank_sha256": "0e36c5768ca8b37d97e2d31db465e88d02606c6335171cd5622e66528704c509",
+    "source_question_bank_sha256": "a79adadfcbdebd27b95f5d79695f0cbe9f2dfc20479c66649dad2f398d2b30e0",
     "input": {
       "expected_question_count": 32,
       "format_counts": {
