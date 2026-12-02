@@ -2,7 +2,7 @@ globalThis.RareSkillBank = {
   "version": "2.0-beta.3",
   "status": "実受験レビュー用・未正式確定",
   "question_count": 32,
-  "respondent_intro": "もしあなたがリリィだったら、どんなレアスキルに覚醒するのでしょうか？\nあなたの考え方や価値観、行動傾向から、相性の良いレアスキルを診断します。\n全32問。理想の自分ではなく、普段の自分に近い回答を選んでください。回答に正解や不正解はありません。",
+  "respondent_intro": "もしあなたがリリィだったら、どんなレアスキルに覚醒するのでしょうか？\nあなたの考え方や価値観、行動傾向から、相性の良いレアスキルを診断します。\n全32問。理想の自分ではなく、普段の自分に近い回答を選んでください。回答に正解や不正解はありません。\nこの診断は『アサルトリリィ』を題材とした非公式のファンコンテンツです。原作・公式関係者とは一切関係なく、能力・人格・健康状態を評価するものではありません。",
   "respondent_instructions": {
     "scale": "当てはまる程度を一つ選んでください。",
     "single": "最も自分に近いものを一つ選んでください。",
@@ -1444,7 +1444,7 @@ globalThis.RareSkillScoredBank = {
   "version": "2.0-beta.3",
   "status": "実受験レビュー用・未正式確定",
   "question_count": 32,
-  "respondent_intro": "もしあなたがリリィだったら、どんなレアスキルに覚醒するのでしょうか？\nあなたの考え方や価値観、行動傾向から、相性の良いレアスキルを診断します。\n全32問。理想の自分ではなく、普段の自分に近い回答を選んでください。回答に正解や不正解はありません。",
+  "respondent_intro": "もしあなたがリリィだったら、どんなレアスキルに覚醒するのでしょうか？\nあなたの考え方や価値観、行動傾向から、相性の良いレアスキルを診断します。\n全32問。理想の自分ではなく、普段の自分に近い回答を選んでください。回答に正解や不正解はありません。\nこの診断は『アサルトリリィ』を題材とした非公式のファンコンテンツです。原作・公式関係者とは一切関係なく、能力・人格・健康状態を評価するものではありません。",
   "respondent_instructions": {
     "scale": "当てはまる程度を一つ選んでください。",
     "single": "最も自分に近いものを一つ選んでください。",
@@ -4243,7 +4243,7 @@ globalThis.RareSkillScoredBank = {
     "status": "review_candidate_not_empirically_validated",
     "authority": "このJSONのscoringとquestionsを採点の正本とする。旧版scoringを流用しない。04仕様書と参照実装で詳細を定義。",
     "source_question_bank": "03_question_bank_v2.0.json",
-    "source_question_bank_sha256": "89f78a5b443f19d9febf021f89d13f33f4398a2a2c2cd0d46819fefaf4f1d2e4",
+    "source_question_bank_sha256": "9c2fb26c6e6dabbaef7b3033912dfb8253de60d2ea747236d526f68700326c2c",
     "input": {
       "expected_question_count": 32,
       "format_counts": {
