@@ -2,7 +2,7 @@
   'use strict';
   // 回答ログ（端末内）モジュール。設計: proposal-work/log-and-chatgpt.md §2
   // 途中経過とは別キー・別ライフサイクル。版をまたぐ固定キーに保存する。
-  const KEY = 'assault-lily:rare-skill-quiz:2.0-beta.3:log:v2';
+  const KEY = 'assault-lily:rare-skill-quiz:2.0-beta.4:log:v2';
   const SCHEMA_VERSION = 2;
   const MAX_ENTRIES = 30;
   const MAX_BYTES = 1024 * 1024; // 1MB

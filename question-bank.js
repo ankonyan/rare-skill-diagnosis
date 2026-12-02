@@ -1,5 +1,5 @@
 globalThis.RareSkillBank = {
-  "version": "2.0-beta.3",
+  "version": "2.0-beta.4",
   "status": "実受験レビュー用・未正式確定",
   "question_count": 32,
   "respondent_intro": "もしあなたがリリィだったら、どんなレアスキルに覚醒するのでしょうか？\nあなたの考え方や価値観、行動傾向から、相性の良いレアスキルを診断します。\n全32問。理想の自分ではなく、普段の自分に近い回答を選んでください。回答に正解や不正解はありません。\nこの診断は『アサルトリリィ』を題材とした非公式のファンコンテンツです。原作・公式関係者とは一切関係なく、能力・人格・健康状態を評価するものではありません。",
@@ -1441,7 +1441,7 @@ globalThis.RareSkillBank = {
   ]
 };
 globalThis.RareSkillScoredBank = {
-  "version": "2.0-beta.3",
+  "version": "2.0-beta.4",
   "status": "実受験レビュー用・未正式確定",
   "question_count": 32,
   "respondent_intro": "もしあなたがリリィだったら、どんなレアスキルに覚醒するのでしょうか？\nあなたの考え方や価値観、行動傾向から、相性の良いレアスキルを診断します。\n全32問。理想の自分ではなく、普段の自分に近い回答を選んでください。回答に正解や不正解はありません。\nこの診断は『アサルトリリィ』を題材とした非公式のファンコンテンツです。原作・公式関係者とは一切関係なく、能力・人格・健康状態を評価するものではありません。",
@@ -4243,7 +4243,7 @@ globalThis.RareSkillScoredBank = {
     "status": "review_candidate_not_empirically_validated",
     "authority": "このJSONのscoringとquestionsを採点の正本とする。旧版scoringを流用しない。04仕様書と参照実装で詳細を定義。",
     "source_question_bank": "03_question_bank_v2.0.json",
-    "source_question_bank_sha256": "9c2fb26c6e6dabbaef7b3033912dfb8253de60d2ea747236d526f68700326c2c",
+    "source_question_bank_sha256": "0e36c5768ca8b37d97e2d31db465e88d02606c6335171cd5622e66528704c509",
     "input": {
       "expected_question_count": 32,
       "format_counts": {
@@ -5563,49 +5563,21 @@ globalThis.RareSkillScoredBank = {
         "E"
       ],
       "first_only": true,
-      "required_single_normal_top_in": [
-        "BR",
-        "HE",
-        "LA",
-        "RE",
-        "SH",
-        "XE"
-      ],
-      "comparison_question_ids": {
-        "BR": [
-          "Q25",
-          "Q27"
-        ],
-        "HE": [
-          "Q25",
-          "Q26"
-        ],
-        "LA": [
-          "Q25",
-          "Q27"
-        ],
-        "RE": [
-          "Q25",
-          "Q26",
-          "Q27"
-        ],
-        "SH": [
-          "Q25",
-          "Q26"
-        ],
-        "XE": [
-          "Q26",
-          "Q27"
-        ]
-      },
-      "min_net_vote_margin": 1,
       "display_score": null,
       "randomization": false,
       "excluded_skills": [
         "アマツカミ"
       ],
       "incomplete": "normal_result",
-      "all_met_but_final_gate_fails": "normal_result_special_hold"
+      "all_met_but_final_gate_fails": "normal_result_special_hold",
+      "compatible_normal_top_any_of": [
+        "BR",
+        "HE",
+        "LA",
+        "RE",
+        "SH",
+        "XE"
+      ]
     },
     "confidence": {
       "weak_core_lt": 60,

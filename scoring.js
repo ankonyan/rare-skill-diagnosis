@@ -252,10 +252,9 @@
           && rule.scale_all.every(id => special.scale_support_ids.includes(valid.get(id)?.[0]))];
       }));
       const allMet = Object.values(conditions).every(Boolean);
-      const margin = top.length === 1 && special.required_single_normal_top_in.includes(top[0])
-        ? compare(special.skill_id, top[0]) : null;
-      const awakened = valid.size >= special.min_valid_answers && allMet && margin !== null
-        && margin >= special.min_net_vote_margin;
+      const margin = null;
+      const awakened = valid.size >= special.min_valid_answers && allMet
+        && top.some(id => special.compatible_normal_top_any_of.includes(id));
       const c = cfg.confidence;
       let confidence;
       if (awakened) confidence = 'special_awakened';
