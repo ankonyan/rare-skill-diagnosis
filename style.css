@@ -101,6 +101,9 @@ details li + li { margin-top: .5rem; }
 .subtle { background: none; border: 0; padding: .5rem 0; color: var(--muted); text-decoration: underline; text-underline-offset: .25em; font-size: .875rem; }
 .subtle:hover { color: #fff; }
 .storage-note { color: var(--muted); font-size: .875rem; margin-top: .75rem; }
+.changelog { color: var(--muted); font-size: .78rem; margin-top: 1.5rem; line-height: 1.6; }
+.changelog p { margin: 0 0 .25rem; }
+.changelog ul { margin: 0; padding-left: 1.1em; }
 .footer { border-top: 1px solid #ffffff20; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .5rem 1rem; padding-block: 1rem 1.75rem; color: var(--muted); font-size: .875rem; }
 
 .flow { width: min(100%, 780px); margin-inline: auto; }
