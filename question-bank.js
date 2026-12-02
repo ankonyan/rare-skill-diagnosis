@@ -1,5 +1,5 @@
 globalThis.RareSkillBank = {
-  "version": "2.0-beta.5",
+  "version": "2.0-beta.6",
   "status": "実受験レビュー用・未正式確定",
   "question_count": 32,
   "respondent_intro": "もしあなたがリリィだったら、どんなレアスキルに覚醒するのでしょうか？\nあなたの考え方や価値観、行動傾向から、相性の良いレアスキルを診断します。\n全32問。理想の自分ではなく、普段の自分に近い回答を選んでください。回答に正解や不正解はありません。\nこの診断は『アサルトリリィ』を題材とした非公式のファンコンテンツです。原作・公式関係者とは一切関係なく、能力・人格・健康状態を評価するものではありません。",
@@ -53,18 +53,8 @@ globalThis.RareSkillBank = {
       "option_shuffle": false,
       "options": [
         {
-          "id": "A",
-          "text": "ほとんど当てはまらない",
-          "missing": false
-        },
-        {
-          "id": "B",
-          "text": "あまり当てはまらない",
-          "missing": false
-        },
-        {
-          "id": "C",
-          "text": "どちらともいえない",
+          "id": "E",
+          "text": "よく当てはまる",
           "missing": false
         },
         {
@@ -73,8 +63,18 @@ globalThis.RareSkillBank = {
           "missing": false
         },
         {
-          "id": "E",
-          "text": "よく当てはまる",
+          "id": "C",
+          "text": "どちらともいえない",
+          "missing": false
+        },
+        {
+          "id": "B",
+          "text": "あまり当てはまらない",
+          "missing": false
+        },
+        {
+          "id": "A",
+          "text": "ほとんど当てはまらない",
           "missing": false
         },
         {
@@ -92,18 +92,8 @@ globalThis.RareSkillBank = {
       "option_shuffle": false,
       "options": [
         {
-          "id": "A",
-          "text": "ほとんど当てはまらない",
-          "missing": false
-        },
-        {
-          "id": "B",
-          "text": "あまり当てはまらない",
-          "missing": false
-        },
-        {
-          "id": "C",
-          "text": "どちらともいえない",
+          "id": "E",
+          "text": "よく当てはまる",
           "missing": false
         },
         {
@@ -112,8 +102,18 @@ globalThis.RareSkillBank = {
           "missing": false
         },
         {
-          "id": "E",
-          "text": "よく当てはまる",
+          "id": "C",
+          "text": "どちらともいえない",
+          "missing": false
+        },
+        {
+          "id": "B",
+          "text": "あまり当てはまらない",
+          "missing": false
+        },
+        {
+          "id": "A",
+          "text": "ほとんど当てはまらない",
           "missing": false
         },
         {
@@ -127,22 +127,12 @@ globalThis.RareSkillBank = {
       "id": "Q03",
       "format": "段階評価型",
       "response_mode": "scale",
-      "prompt": "必要な準備ができていれば、さらに考え続けるよりも、まず実際に試してみたい。",
+      "prompt": "やってみたいことを試せる機会があり、準備もできていれば、先延ばしせず行動に移したい。",
       "option_shuffle": false,
       "options": [
         {
-          "id": "A",
-          "text": "ほとんど当てはまらない",
-          "missing": false
-        },
-        {
-          "id": "B",
-          "text": "あまり当てはまらない",
-          "missing": false
-        },
-        {
-          "id": "C",
-          "text": "どちらともいえない",
+          "id": "E",
+          "text": "よく当てはまる",
           "missing": false
         },
         {
@@ -151,8 +141,18 @@ globalThis.RareSkillBank = {
           "missing": false
         },
         {
-          "id": "E",
-          "text": "よく当てはまる",
+          "id": "C",
+          "text": "どちらともいえない",
+          "missing": false
+        },
+        {
+          "id": "B",
+          "text": "あまり当てはまらない",
+          "missing": false
+        },
+        {
+          "id": "A",
+          "text": "ほとんど当てはまらない",
           "missing": false
         },
         {
@@ -170,18 +170,8 @@ globalThis.RareSkillBank = {
       "option_shuffle": false,
       "options": [
         {
-          "id": "A",
-          "text": "ほとんど当てはまらない",
-          "missing": false
-        },
-        {
-          "id": "B",
-          "text": "あまり当てはまらない",
-          "missing": false
-        },
-        {
-          "id": "C",
-          "text": "どちらともいえない",
+          "id": "E",
+          "text": "よく当てはまる",
           "missing": false
         },
         {
@@ -190,8 +180,18 @@ globalThis.RareSkillBank = {
           "missing": false
         },
         {
-          "id": "E",
-          "text": "よく当てはまる",
+          "id": "C",
+          "text": "どちらともいえない",
+          "missing": false
+        },
+        {
+          "id": "B",
+          "text": "あまり当てはまらない",
+          "missing": false
+        },
+        {
+          "id": "A",
+          "text": "ほとんど当てはまらない",
           "missing": false
         },
         {
@@ -209,18 +209,8 @@ globalThis.RareSkillBank = {
       "option_shuffle": false,
       "options": [
         {
-          "id": "A",
-          "text": "ほとんど当てはまらない",
-          "missing": false
-        },
-        {
-          "id": "B",
-          "text": "あまり当てはまらない",
-          "missing": false
-        },
-        {
-          "id": "C",
-          "text": "どちらともいえない",
+          "id": "E",
+          "text": "よく当てはまる",
           "missing": false
         },
         {
@@ -229,8 +219,18 @@ globalThis.RareSkillBank = {
           "missing": false
         },
         {
-          "id": "E",
-          "text": "よく当てはまる",
+          "id": "C",
+          "text": "どちらともいえない",
+          "missing": false
+        },
+        {
+          "id": "B",
+          "text": "あまり当てはまらない",
+          "missing": false
+        },
+        {
+          "id": "A",
+          "text": "ほとんど当てはまらない",
           "missing": false
         },
         {
@@ -248,18 +248,8 @@ globalThis.RareSkillBank = {
       "option_shuffle": false,
       "options": [
         {
-          "id": "A",
-          "text": "ほとんど当てはまらない",
-          "missing": false
-        },
-        {
-          "id": "B",
-          "text": "あまり当てはまらない",
-          "missing": false
-        },
-        {
-          "id": "C",
-          "text": "どちらともいえない",
+          "id": "E",
+          "text": "よく当てはまる",
           "missing": false
         },
         {
@@ -268,8 +258,18 @@ globalThis.RareSkillBank = {
           "missing": false
         },
         {
-          "id": "E",
-          "text": "よく当てはまる",
+          "id": "C",
+          "text": "どちらともいえない",
+          "missing": false
+        },
+        {
+          "id": "B",
+          "text": "あまり当てはまらない",
+          "missing": false
+        },
+        {
+          "id": "A",
+          "text": "ほとんど当てはまらない",
           "missing": false
         },
         {
@@ -287,18 +287,8 @@ globalThis.RareSkillBank = {
       "option_shuffle": false,
       "options": [
         {
-          "id": "A",
-          "text": "ほとんど当てはまらない",
-          "missing": false
-        },
-        {
-          "id": "B",
-          "text": "あまり当てはまらない",
-          "missing": false
-        },
-        {
-          "id": "C",
-          "text": "どちらともいえない",
+          "id": "E",
+          "text": "よく当てはまる",
           "missing": false
         },
         {
@@ -307,8 +297,18 @@ globalThis.RareSkillBank = {
           "missing": false
         },
         {
-          "id": "E",
-          "text": "よく当てはまる",
+          "id": "C",
+          "text": "どちらともいえない",
+          "missing": false
+        },
+        {
+          "id": "B",
+          "text": "あまり当てはまらない",
+          "missing": false
+        },
+        {
+          "id": "A",
+          "text": "ほとんど当てはまらない",
           "missing": false
         },
         {
@@ -326,18 +326,8 @@ globalThis.RareSkillBank = {
       "option_shuffle": false,
       "options": [
         {
-          "id": "A",
-          "text": "ほとんど当てはまらない",
-          "missing": false
-        },
-        {
-          "id": "B",
-          "text": "あまり当てはまらない",
-          "missing": false
-        },
-        {
-          "id": "C",
-          "text": "どちらともいえない",
+          "id": "E",
+          "text": "よく当てはまる",
           "missing": false
         },
         {
@@ -346,8 +336,18 @@ globalThis.RareSkillBank = {
           "missing": false
         },
         {
-          "id": "E",
-          "text": "よく当てはまる",
+          "id": "C",
+          "text": "どちらともいえない",
+          "missing": false
+        },
+        {
+          "id": "B",
+          "text": "あまり当てはまらない",
+          "missing": false
+        },
+        {
+          "id": "A",
+          "text": "ほとんど当てはまらない",
           "missing": false
         },
         {
@@ -365,18 +365,8 @@ globalThis.RareSkillBank = {
       "option_shuffle": false,
       "options": [
         {
-          "id": "A",
-          "text": "ほとんど当てはまらない",
-          "missing": false
-        },
-        {
-          "id": "B",
-          "text": "あまり当てはまらない",
-          "missing": false
-        },
-        {
-          "id": "C",
-          "text": "どちらともいえない",
+          "id": "E",
+          "text": "よく当てはまる",
           "missing": false
         },
         {
@@ -385,8 +375,18 @@ globalThis.RareSkillBank = {
           "missing": false
         },
         {
-          "id": "E",
-          "text": "よく当てはまる",
+          "id": "C",
+          "text": "どちらともいえない",
+          "missing": false
+        },
+        {
+          "id": "B",
+          "text": "あまり当てはまらない",
+          "missing": false
+        },
+        {
+          "id": "A",
+          "text": "ほとんど当てはまらない",
           "missing": false
         },
         {
@@ -404,18 +404,8 @@ globalThis.RareSkillBank = {
       "option_shuffle": false,
       "options": [
         {
-          "id": "A",
-          "text": "ほとんど当てはまらない",
-          "missing": false
-        },
-        {
-          "id": "B",
-          "text": "あまり当てはまらない",
-          "missing": false
-        },
-        {
-          "id": "C",
-          "text": "どちらともいえない",
+          "id": "E",
+          "text": "よく当てはまる",
           "missing": false
         },
         {
@@ -424,8 +414,18 @@ globalThis.RareSkillBank = {
           "missing": false
         },
         {
-          "id": "E",
-          "text": "よく当てはまる",
+          "id": "C",
+          "text": "どちらともいえない",
+          "missing": false
+        },
+        {
+          "id": "B",
+          "text": "あまり当てはまらない",
+          "missing": false
+        },
+        {
+          "id": "A",
+          "text": "ほとんど当てはまらない",
           "missing": false
         },
         {
@@ -443,18 +443,8 @@ globalThis.RareSkillBank = {
       "option_shuffle": false,
       "options": [
         {
-          "id": "A",
-          "text": "ほとんど当てはまらない",
-          "missing": false
-        },
-        {
-          "id": "B",
-          "text": "あまり当てはまらない",
-          "missing": false
-        },
-        {
-          "id": "C",
-          "text": "どちらともいえない",
+          "id": "E",
+          "text": "よく当てはまる",
           "missing": false
         },
         {
@@ -463,8 +453,18 @@ globalThis.RareSkillBank = {
           "missing": false
         },
         {
-          "id": "E",
-          "text": "よく当てはまる",
+          "id": "C",
+          "text": "どちらともいえない",
+          "missing": false
+        },
+        {
+          "id": "B",
+          "text": "あまり当てはまらない",
+          "missing": false
+        },
+        {
+          "id": "A",
+          "text": "ほとんど当てはまらない",
           "missing": false
         },
         {
@@ -482,18 +482,8 @@ globalThis.RareSkillBank = {
       "option_shuffle": false,
       "options": [
         {
-          "id": "A",
-          "text": "ほとんど当てはまらない",
-          "missing": false
-        },
-        {
-          "id": "B",
-          "text": "あまり当てはまらない",
-          "missing": false
-        },
-        {
-          "id": "C",
-          "text": "どちらともいえない",
+          "id": "E",
+          "text": "よく当てはまる",
           "missing": false
         },
         {
@@ -502,8 +492,18 @@ globalThis.RareSkillBank = {
           "missing": false
         },
         {
-          "id": "E",
-          "text": "よく当てはまる",
+          "id": "C",
+          "text": "どちらともいえない",
+          "missing": false
+        },
+        {
+          "id": "B",
+          "text": "あまり当てはまらない",
+          "missing": false
+        },
+        {
+          "id": "A",
+          "text": "ほとんど当てはまらない",
           "missing": false
         },
         {
@@ -669,7 +669,7 @@ globalThis.RareSkillBank = {
         },
         {
           "id": "B",
-          "text": "お互いの得意なことを持ち寄り、一人では作れないものを作る",
+          "text": "お互いの得意なことを持ち寄り、一人では難しい部分を補い合う",
           "missing": false
         },
         {
@@ -889,7 +889,7 @@ globalThis.RareSkillBank = {
       "id": "Q21",
       "format": "優先順位型",
       "response_mode": "rank",
-      "prompt": "以前、知り合いと一緒に楽しんでいた創作活動を再開するとしたら、何が特にうれしいですか？",
+      "prompt": "以前、知り合いと一緒に楽しんでいた趣味や活動を再開するとしたら、何が特にうれしいですか？",
       "option_shuffle": false,
       "options": [
         {
@@ -914,7 +914,7 @@ globalThis.RareSkillBank = {
         },
         {
           "id": "E",
-          "text": "その人とだからこそ、お互いの良さを活かした作品が作れること",
+          "text": "その人とだからこそ、お互いの良さを活かして一人ではできないことができること",
           "missing": false
         },
         {
@@ -1036,37 +1036,37 @@ globalThis.RareSkillBank = {
       "id": "Q24",
       "format": "単一選択型",
       "response_mode": "single",
-      "prompt": "知り合いの大切な作品が傷み、本人が落ち込んでいます。手助けするとしたら、何を大切にしたいですか？",
+      "prompt": "知り合いが、環境の変化によって好きな活動を今までどおり続けられなくなりました。力になるとしたら、何を大切にしたいですか？",
       "option_shuffle": false,
       "options": [
         {
           "id": "A",
-          "text": "作品をできる限り元の状態に戻すこと",
+          "text": "以前の活動環境を取り戻すこと",
           "missing": false
         },
         {
           "id": "B",
-          "text": "本人が自信を取り戻し、再び制作できるようになること",
+          "text": "本人の悩みや不安に寄り添い、活動を続けられるように支えること",
           "missing": false
         },
         {
           "id": "C",
-          "text": "傷んだ部分だけでなく、今も残っている作品の良さに目を向けてもらうこと",
+          "text": "できなくなったことよりも、今もできることに目を向けてもらうこと",
           "missing": false
         },
         {
           "id": "D",
-          "text": "これ以上作品が傷まず、本人が安心して作業できること",
+          "text": "無理をして本人の負担が増えないようにすること",
           "missing": false
         },
         {
           "id": "E",
-          "text": "本人の得意なことを活かしながら、一人では難しい部分を手伝うこと",
+          "text": "本人が得意なことを続けられるよう、苦手な作業を補うこと",
           "missing": false
         },
         {
           "id": "F",
-          "text": "当初とは違う、新しい完成形の可能性を考えること",
+          "text": "今までとは違う、新しい楽しみ方を考えること",
           "missing": false
         },
         {
@@ -1085,37 +1085,37 @@ globalThis.RareSkillBank = {
       "id": "Q25",
       "format": "単一選択型",
       "response_mode": "single",
-      "prompt": "みんなで使う資料が分かりにくく、作業が進みません。どの方法でも最終的には問題が解決し、手間も同程度なら、どう対応しますか？",
+      "prompt": "みんなで使う資料が分かりにくく、作業が進みません。対応するとしたら、何を重視したいですか？",
       "option_shuffle": false,
       "options": [
         {
           "id": "A",
-          "text": "役割分担や作業の流れを見直す",
+          "text": "役割分担や作業の流れを見直すこと",
           "missing": false
         },
         {
           "id": "B",
-          "text": "誰もが迷わず使えるように、資料自体を作り直す",
+          "text": "初めて使う人でも迷わない資料に作り直すこと",
           "missing": false
         },
         {
           "id": "C",
-          "text": "使える資料を整理し、これ以上の混乱を防ぐ",
+          "text": "誤解やミスが増えないよう、使える資料を整理すること",
           "missing": false
         },
         {
           "id": "D",
-          "text": "別の資料でできる作業から進め、後で共有資料を改善する",
+          "text": "別の資料で進められる作業から取りかかること",
           "missing": false
         },
         {
           "id": "E",
-          "text": "みんなで意見を出し合い、互いにやる気を高めながら資料を改善する",
+          "text": "みんなで改善案を出し合い、協力して進められる雰囲気を作ること",
           "missing": false
         },
         {
           "id": "F",
-          "text": "困っている人の相談に乗り、気持ちを立て直して作業を再開できるようにする",
+          "text": "困っている人の話を聞き、作業を再開できるように支えること",
           "missing": false
         },
         {
@@ -1134,12 +1134,12 @@ globalThis.RareSkillBank = {
       "id": "Q26",
       "format": "単一選択型",
       "response_mode": "single",
-      "prompt": "みんなで使う物の置き場所が分かりにくく、探すのに時間がかかっています。どの方法でも最終的には問題が解決し、手間も同程度なら、どう対応しますか？",
+      "prompt": "みんなで使う物の置き場所が分かりにくく、探すのに時間がかかっています。対応するとしたら、何を重視したいですか？",
       "option_shuffle": false,
       "options": [
         {
           "id": "A",
-          "text": "物の紛失で困る人が出ないよう、今の置き場所で管理を徹底する",
+          "text": "物がなくなったり、使えずに困る人が出たりしないよう管理すること",
           "missing": false
         },
         {
@@ -1149,22 +1149,22 @@ globalThis.RareSkillBank = {
         },
         {
           "id": "C",
-          "text": "誰もが迷わず物を使えるように、置き場所の決め方を作り直す",
+          "text": "誰もが迷わず物を使えるよう、置き場所の決め方を作り直すこと",
           "missing": false
         },
         {
           "id": "D",
-          "text": "整理や管理の役割を分担する",
+          "text": "整理や管理の役割を分担すること",
           "missing": false
         },
         {
           "id": "E",
-          "text": "自分ができるところから整理を始める",
+          "text": "自分ができるところから整理を始めること",
           "missing": false
         },
         {
           "id": "F",
-          "text": "自分の作業目的から必要な物を見極め、使う順に取り出せるようにする",
+          "text": "自分の作業目的を考え、必要な物から使いやすくすること",
           "missing": false
         },
         {
@@ -1183,32 +1183,32 @@ globalThis.RareSkillBank = {
       "id": "Q27",
       "format": "単一選択型",
       "response_mode": "single",
-      "prompt": "みんなで使う場所の予約が重なってしまいました。どの方法でも最終的には問題が解決し、手間も同程度なら、どう対応しますか？",
+      "prompt": "みんなで使う場所の予約が重なることがあり、困っている人がいます。対応するとしたら、何を重視したいですか？",
       "option_shuffle": false,
       "options": [
         {
           "id": "A",
-          "text": "自分の作業で何を優先するか考え、空き時間に合わせて予定を組み直す",
+          "text": "自分がその場所を使う目的を考え、必要な作業を優先して予定を組み直すこと",
           "missing": false
         },
         {
           "id": "B",
-          "text": "予定の変更に困っている人の相談に乗り、気持ちを落ち着けてもらう",
+          "text": "困っている人の話を聞き、その人が次にどうすればよいか一緒に考えること",
           "missing": false
         },
         {
           "id": "C",
-          "text": "全員の希望を確認し、利用時間を調整する",
+          "text": "全員の希望を確認し、利用時間を調整すること",
           "missing": false
         },
         {
           "id": "D",
-          "text": "空き時間の一覧を作り、誰でも予約できるようにする",
+          "text": "誰でも空き時間を確認して予約できる仕組みを作ること",
           "missing": false
         },
         {
           "id": "E",
-          "text": "話し合いで互いにやる気を高め、協力して予定を立て直す",
+          "text": "お互いに前向きに協力できるよう、話し合いの雰囲気を作ること",
           "missing": false
         },
         {
@@ -1320,32 +1320,32 @@ globalThis.RareSkillBank = {
       "id": "Q30",
       "format": "単一選択型",
       "response_mode": "single",
-      "prompt": "何人かで作品を作っていますが、必要な材料や道具が足りなくなりました。どう進めますか？",
+      "prompt": "集まりで写真や資料を画面に映す予定でしたが、機材が使えなくなりました。どう対応したいですか？",
       "option_shuffle": false,
       "options": [
         {
           "id": "A",
-          "text": "自分が持つ複数の技術を組み合わせて、不足を補う",
+          "text": "手描きの図と口頭での説明など、複数の方法を組み合わせて伝える",
           "missing": false
         },
         {
           "id": "B",
-          "text": "完成形で譲れない部分を決め、それを実現できる作り方に変える",
+          "text": "最も伝えたい内容を明確にし、それが伝わる方法に切り替える",
           "missing": false
         },
         {
           "id": "C",
-          "text": "今ある材料や道具でできる作業から進める",
+          "text": "機材を使わなくてもできることから進める",
           "missing": false
         },
         {
           "id": "D",
-          "text": "足りない材料や道具の役割を考え、代わりになるものを試す",
+          "text": "機材が果たす役割を考え、代わりになるものを探す",
           "missing": false
         },
         {
           "id": "E",
-          "text": "仲間の得意な作業を軸に、自分ができる別の作業を組み合わせて不足を補う",
+          "text": "説明が得意な人に話してもらい、自分はその説明に合わせて図や資料を示す",
           "missing": false
         },
         {
@@ -1368,18 +1368,8 @@ globalThis.RareSkillBank = {
       "option_shuffle": false,
       "options": [
         {
-          "id": "A",
-          "text": "ほとんど当てはまらない",
-          "missing": false
-        },
-        {
-          "id": "B",
-          "text": "あまり当てはまらない",
-          "missing": false
-        },
-        {
-          "id": "C",
-          "text": "どちらともいえない",
+          "id": "E",
+          "text": "よく当てはまる",
           "missing": false
         },
         {
@@ -1388,8 +1378,18 @@ globalThis.RareSkillBank = {
           "missing": false
         },
         {
-          "id": "E",
-          "text": "よく当てはまる",
+          "id": "C",
+          "text": "どちらともいえない",
+          "missing": false
+        },
+        {
+          "id": "B",
+          "text": "あまり当てはまらない",
+          "missing": false
+        },
+        {
+          "id": "A",
+          "text": "ほとんど当てはまらない",
           "missing": false
         },
         {
@@ -1407,18 +1407,8 @@ globalThis.RareSkillBank = {
       "option_shuffle": false,
       "options": [
         {
-          "id": "A",
-          "text": "ほとんど当てはまらない",
-          "missing": false
-        },
-        {
-          "id": "B",
-          "text": "あまり当てはまらない",
-          "missing": false
-        },
-        {
-          "id": "C",
-          "text": "どちらともいえない",
+          "id": "E",
+          "text": "よく当てはまる",
           "missing": false
         },
         {
@@ -1427,8 +1417,18 @@ globalThis.RareSkillBank = {
           "missing": false
         },
         {
-          "id": "E",
-          "text": "よく当てはまる",
+          "id": "C",
+          "text": "どちらともいえない",
+          "missing": false
+        },
+        {
+          "id": "B",
+          "text": "あまり当てはまらない",
+          "missing": false
+        },
+        {
+          "id": "A",
+          "text": "ほとんど当てはまらない",
           "missing": false
         },
         {
@@ -1441,7 +1441,7 @@ globalThis.RareSkillBank = {
   ]
 };
 globalThis.RareSkillScoredBank = {
-  "version": "2.0-beta.5",
+  "version": "2.0-beta.6",
   "status": "実受験レビュー用・未正式確定",
   "question_count": 32,
   "respondent_intro": "もしあなたがリリィだったら、どんなレアスキルに覚醒するのでしょうか？\nあなたの考え方や価値観、行動傾向から、相性の良いレアスキルを診断します。\n全32問。理想の自分ではなく、普段の自分に近い回答を選んでください。回答に正解や不正解はありません。\nこの診断は『アサルトリリィ』を題材とした非公式のファンコンテンツです。原作・公式関係者とは一切関係なく、能力・人格・健康状態を評価するものではありません。",
@@ -1495,30 +1495,10 @@ globalThis.RareSkillScoredBank = {
       "theme": "自律的判断",
       "options": [
         {
-          "id": "A",
-          "text": "ほとんど当てはまらない",
+          "id": "E",
+          "text": "よく当てはまる",
           "scores": {
-            "C03": -2
-          },
-          "primary_code": "C03",
-          "comparison_skill": null,
-          "missing": false
-        },
-        {
-          "id": "B",
-          "text": "あまり当てはまらない",
-          "scores": {
-            "C03": -1
-          },
-          "primary_code": "C03",
-          "comparison_skill": null,
-          "missing": false
-        },
-        {
-          "id": "C",
-          "text": "どちらともいえない",
-          "scores": {
-            "C03": 0
+            "C03": 3
           },
           "primary_code": "C03",
           "comparison_skill": null,
@@ -1535,10 +1515,30 @@ globalThis.RareSkillScoredBank = {
           "missing": false
         },
         {
-          "id": "E",
-          "text": "よく当てはまる",
+          "id": "C",
+          "text": "どちらともいえない",
           "scores": {
-            "C03": 3
+            "C03": 0
+          },
+          "primary_code": "C03",
+          "comparison_skill": null,
+          "missing": false
+        },
+        {
+          "id": "B",
+          "text": "あまり当てはまらない",
+          "scores": {
+            "C03": -1
+          },
+          "primary_code": "C03",
+          "comparison_skill": null,
+          "missing": false
+        },
+        {
+          "id": "A",
+          "text": "ほとんど当てはまらない",
+          "scores": {
+            "C03": -2
           },
           "primary_code": "C03",
           "comparison_skill": null,
@@ -1567,30 +1567,10 @@ globalThis.RareSkillScoredBank = {
       "theme": "必要な困難への対峙",
       "options": [
         {
-          "id": "A",
-          "text": "ほとんど当てはまらない",
+          "id": "E",
+          "text": "よく当てはまる",
           "scores": {
-            "C04": -2
-          },
-          "primary_code": "C04",
-          "comparison_skill": null,
-          "missing": false
-        },
-        {
-          "id": "B",
-          "text": "あまり当てはまらない",
-          "scores": {
-            "C04": -1
-          },
-          "primary_code": "C04",
-          "comparison_skill": null,
-          "missing": false
-        },
-        {
-          "id": "C",
-          "text": "どちらともいえない",
-          "scores": {
-            "C04": 0
+            "C04": 3
           },
           "primary_code": "C04",
           "comparison_skill": null,
@@ -1607,10 +1587,30 @@ globalThis.RareSkillScoredBank = {
           "missing": false
         },
         {
-          "id": "E",
-          "text": "よく当てはまる",
+          "id": "C",
+          "text": "どちらともいえない",
           "scores": {
-            "C04": 3
+            "C04": 0
+          },
+          "primary_code": "C04",
+          "comparison_skill": null,
+          "missing": false
+        },
+        {
+          "id": "B",
+          "text": "あまり当てはまらない",
+          "scores": {
+            "C04": -1
+          },
+          "primary_code": "C04",
+          "comparison_skill": null,
+          "missing": false
+        },
+        {
+          "id": "A",
+          "text": "ほとんど当てはまらない",
+          "scores": {
+            "C04": -2
           },
           "primary_code": "C04",
           "comparison_skill": null,
@@ -1635,34 +1635,14 @@ globalThis.RareSkillScoredBank = {
       "id": "Q03",
       "format": "段階評価型",
       "response_mode": "scale",
-      "prompt": "必要な準備ができていれば、さらに考え続けるよりも、まず実際に試してみたい。",
+      "prompt": "やってみたいことを試せる機会があり、準備もできていれば、先延ばしせず行動に移したい。",
       "theme": "実行の優先",
       "options": [
         {
-          "id": "A",
-          "text": "ほとんど当てはまらない",
+          "id": "E",
+          "text": "よく当てはまる",
           "scores": {
-            "B01": -2
-          },
-          "primary_code": "B01",
-          "comparison_skill": null,
-          "missing": false
-        },
-        {
-          "id": "B",
-          "text": "あまり当てはまらない",
-          "scores": {
-            "B01": -1
-          },
-          "primary_code": "B01",
-          "comparison_skill": null,
-          "missing": false
-        },
-        {
-          "id": "C",
-          "text": "どちらともいえない",
-          "scores": {
-            "B01": 0
+            "B01": 3
           },
           "primary_code": "B01",
           "comparison_skill": null,
@@ -1679,10 +1659,30 @@ globalThis.RareSkillScoredBank = {
           "missing": false
         },
         {
-          "id": "E",
-          "text": "よく当てはまる",
+          "id": "C",
+          "text": "どちらともいえない",
           "scores": {
-            "B01": 3
+            "B01": 0
+          },
+          "primary_code": "B01",
+          "comparison_skill": null,
+          "missing": false
+        },
+        {
+          "id": "B",
+          "text": "あまり当てはまらない",
+          "scores": {
+            "B01": -1
+          },
+          "primary_code": "B01",
+          "comparison_skill": null,
+          "missing": false
+        },
+        {
+          "id": "A",
+          "text": "ほとんど当てはまらない",
+          "scores": {
+            "B01": -2
           },
           "primary_code": "B01",
           "comparison_skill": null,
@@ -1711,30 +1711,10 @@ globalThis.RareSkillScoredBank = {
       "theme": "安心できる状態",
       "options": [
         {
-          "id": "A",
-          "text": "ほとんど当てはまらない",
+          "id": "E",
+          "text": "よく当てはまる",
           "scores": {
-            "D02": -2
-          },
-          "primary_code": "D02",
-          "comparison_skill": null,
-          "missing": false
-        },
-        {
-          "id": "B",
-          "text": "あまり当てはまらない",
-          "scores": {
-            "D02": -1
-          },
-          "primary_code": "D02",
-          "comparison_skill": null,
-          "missing": false
-        },
-        {
-          "id": "C",
-          "text": "どちらともいえない",
-          "scores": {
-            "D02": 0
+            "D02": 3
           },
           "primary_code": "D02",
           "comparison_skill": null,
@@ -1751,10 +1731,30 @@ globalThis.RareSkillScoredBank = {
           "missing": false
         },
         {
-          "id": "E",
-          "text": "よく当てはまる",
+          "id": "C",
+          "text": "どちらともいえない",
           "scores": {
-            "D02": 3
+            "D02": 0
+          },
+          "primary_code": "D02",
+          "comparison_skill": null,
+          "missing": false
+        },
+        {
+          "id": "B",
+          "text": "あまり当てはまらない",
+          "scores": {
+            "D02": -1
+          },
+          "primary_code": "D02",
+          "comparison_skill": null,
+          "missing": false
+        },
+        {
+          "id": "A",
+          "text": "ほとんど当てはまらない",
+          "scores": {
+            "D02": -2
           },
           "primary_code": "D02",
           "comparison_skill": null,
@@ -1783,30 +1783,10 @@ globalThis.RareSkillScoredBank = {
       "theme": "集団の意欲",
       "options": [
         {
-          "id": "A",
-          "text": "ほとんど当てはまらない",
+          "id": "E",
+          "text": "よく当てはまる",
           "scores": {
-            "D03": -2
-          },
-          "primary_code": "D03",
-          "comparison_skill": null,
-          "missing": false
-        },
-        {
-          "id": "B",
-          "text": "あまり当てはまらない",
-          "scores": {
-            "D03": -1
-          },
-          "primary_code": "D03",
-          "comparison_skill": null,
-          "missing": false
-        },
-        {
-          "id": "C",
-          "text": "どちらともいえない",
-          "scores": {
-            "D03": 0
+            "D03": 3
           },
           "primary_code": "D03",
           "comparison_skill": null,
@@ -1823,10 +1803,30 @@ globalThis.RareSkillScoredBank = {
           "missing": false
         },
         {
-          "id": "E",
-          "text": "よく当てはまる",
+          "id": "C",
+          "text": "どちらともいえない",
           "scores": {
-            "D03": 3
+            "D03": 0
+          },
+          "primary_code": "D03",
+          "comparison_skill": null,
+          "missing": false
+        },
+        {
+          "id": "B",
+          "text": "あまり当てはまらない",
+          "scores": {
+            "D03": -1
+          },
+          "primary_code": "D03",
+          "comparison_skill": null,
+          "missing": false
+        },
+        {
+          "id": "A",
+          "text": "ほとんど当てはまらない",
+          "scores": {
+            "D03": -2
           },
           "primary_code": "D03",
           "comparison_skill": null,
@@ -1855,30 +1855,10 @@ globalThis.RareSkillScoredBank = {
       "theme": "避けられる困難への対峙",
       "options": [
         {
-          "id": "A",
-          "text": "ほとんど当てはまらない",
+          "id": "E",
+          "text": "よく当てはまる",
           "scores": {
-            "C04": -2
-          },
-          "primary_code": "C04",
-          "comparison_skill": null,
-          "missing": false
-        },
-        {
-          "id": "B",
-          "text": "あまり当てはまらない",
-          "scores": {
-            "C04": -1
-          },
-          "primary_code": "C04",
-          "comparison_skill": null,
-          "missing": false
-        },
-        {
-          "id": "C",
-          "text": "どちらともいえない",
-          "scores": {
-            "C04": 0
+            "C04": 3
           },
           "primary_code": "C04",
           "comparison_skill": null,
@@ -1895,10 +1875,30 @@ globalThis.RareSkillScoredBank = {
           "missing": false
         },
         {
-          "id": "E",
-          "text": "よく当てはまる",
+          "id": "C",
+          "text": "どちらともいえない",
           "scores": {
-            "C04": 3
+            "C04": 0
+          },
+          "primary_code": "C04",
+          "comparison_skill": null,
+          "missing": false
+        },
+        {
+          "id": "B",
+          "text": "あまり当てはまらない",
+          "scores": {
+            "C04": -1
+          },
+          "primary_code": "C04",
+          "comparison_skill": null,
+          "missing": false
+        },
+        {
+          "id": "A",
+          "text": "ほとんど当てはまらない",
+          "scores": {
+            "C04": -2
           },
           "primary_code": "C04",
           "comparison_skill": null,
@@ -1927,30 +1927,10 @@ globalThis.RareSkillScoredBank = {
       "theme": "自己の複数技能の活用",
       "options": [
         {
-          "id": "A",
-          "text": "ほとんど当てはまらない",
+          "id": "E",
+          "text": "よく当てはまる",
           "scores": {
-            "B03": -2
-          },
-          "primary_code": "B03",
-          "comparison_skill": null,
-          "missing": false
-        },
-        {
-          "id": "B",
-          "text": "あまり当てはまらない",
-          "scores": {
-            "B03": -1
-          },
-          "primary_code": "B03",
-          "comparison_skill": null,
-          "missing": false
-        },
-        {
-          "id": "C",
-          "text": "どちらともいえない",
-          "scores": {
-            "B03": 0
+            "B03": 3
           },
           "primary_code": "B03",
           "comparison_skill": null,
@@ -1967,10 +1947,30 @@ globalThis.RareSkillScoredBank = {
           "missing": false
         },
         {
-          "id": "E",
-          "text": "よく当てはまる",
+          "id": "C",
+          "text": "どちらともいえない",
           "scores": {
-            "B03": 3
+            "B03": 0
+          },
+          "primary_code": "B03",
+          "comparison_skill": null,
+          "missing": false
+        },
+        {
+          "id": "B",
+          "text": "あまり当てはまらない",
+          "scores": {
+            "B03": -1
+          },
+          "primary_code": "B03",
+          "comparison_skill": null,
+          "missing": false
+        },
+        {
+          "id": "A",
+          "text": "ほとんど当てはまらない",
+          "scores": {
+            "B03": -2
           },
           "primary_code": "B03",
           "comparison_skill": null,
@@ -1999,30 +1999,10 @@ globalThis.RareSkillScoredBank = {
       "theme": "細部への関心",
       "options": [
         {
-          "id": "A",
-          "text": "ほとんど当てはまらない",
+          "id": "E",
+          "text": "よく当てはまる",
           "scores": {
-            "A02": -2
-          },
-          "primary_code": "A02",
-          "comparison_skill": null,
-          "missing": false
-        },
-        {
-          "id": "B",
-          "text": "あまり当てはまらない",
-          "scores": {
-            "A02": -1
-          },
-          "primary_code": "A02",
-          "comparison_skill": null,
-          "missing": false
-        },
-        {
-          "id": "C",
-          "text": "どちらともいえない",
-          "scores": {
-            "A02": 0
+            "A02": 3
           },
           "primary_code": "A02",
           "comparison_skill": null,
@@ -2039,10 +2019,30 @@ globalThis.RareSkillScoredBank = {
           "missing": false
         },
         {
-          "id": "E",
-          "text": "よく当てはまる",
+          "id": "C",
+          "text": "どちらともいえない",
           "scores": {
-            "A02": 3
+            "A02": 0
+          },
+          "primary_code": "A02",
+          "comparison_skill": null,
+          "missing": false
+        },
+        {
+          "id": "B",
+          "text": "あまり当てはまらない",
+          "scores": {
+            "A02": -1
+          },
+          "primary_code": "A02",
+          "comparison_skill": null,
+          "missing": false
+        },
+        {
+          "id": "A",
+          "text": "ほとんど当てはまらない",
+          "scores": {
+            "A02": -2
           },
           "primary_code": "A02",
           "comparison_skill": null,
@@ -2071,30 +2071,10 @@ globalThis.RareSkillScoredBank = {
       "theme": "認識への働きかけ",
       "options": [
         {
-          "id": "A",
-          "text": "ほとんど当てはまらない",
+          "id": "E",
+          "text": "よく当てはまる",
           "scores": {
-            "D06": -2
-          },
-          "primary_code": "D06",
-          "comparison_skill": null,
-          "missing": false
-        },
-        {
-          "id": "B",
-          "text": "あまり当てはまらない",
-          "scores": {
-            "D06": -1
-          },
-          "primary_code": "D06",
-          "comparison_skill": null,
-          "missing": false
-        },
-        {
-          "id": "C",
-          "text": "どちらともいえない",
-          "scores": {
-            "D06": 0
+            "D06": 3
           },
           "primary_code": "D06",
           "comparison_skill": null,
@@ -2111,10 +2091,30 @@ globalThis.RareSkillScoredBank = {
           "missing": false
         },
         {
-          "id": "E",
-          "text": "よく当てはまる",
+          "id": "C",
+          "text": "どちらともいえない",
           "scores": {
-            "D06": 3
+            "D06": 0
+          },
+          "primary_code": "D06",
+          "comparison_skill": null,
+          "missing": false
+        },
+        {
+          "id": "B",
+          "text": "あまり当てはまらない",
+          "scores": {
+            "D06": -1
+          },
+          "primary_code": "D06",
+          "comparison_skill": null,
+          "missing": false
+        },
+        {
+          "id": "A",
+          "text": "ほとんど当てはまらない",
+          "scores": {
+            "D06": -2
           },
           "primary_code": "D06",
           "comparison_skill": null,
@@ -2143,30 +2143,10 @@ globalThis.RareSkillScoredBank = {
       "theme": "他者の認識理解",
       "options": [
         {
-          "id": "A",
-          "text": "ほとんど当てはまらない",
+          "id": "E",
+          "text": "よく当てはまる",
           "scores": {
-            "A05": -2
-          },
-          "primary_code": "A05",
-          "comparison_skill": null,
-          "missing": false
-        },
-        {
-          "id": "B",
-          "text": "あまり当てはまらない",
-          "scores": {
-            "A05": -1
-          },
-          "primary_code": "A05",
-          "comparison_skill": null,
-          "missing": false
-        },
-        {
-          "id": "C",
-          "text": "どちらともいえない",
-          "scores": {
-            "A05": 0
+            "A05": 3
           },
           "primary_code": "A05",
           "comparison_skill": null,
@@ -2183,10 +2163,30 @@ globalThis.RareSkillScoredBank = {
           "missing": false
         },
         {
-          "id": "E",
-          "text": "よく当てはまる",
+          "id": "C",
+          "text": "どちらともいえない",
           "scores": {
-            "A05": 3
+            "A05": 0
+          },
+          "primary_code": "A05",
+          "comparison_skill": null,
+          "missing": false
+        },
+        {
+          "id": "B",
+          "text": "あまり当てはまらない",
+          "scores": {
+            "A05": -1
+          },
+          "primary_code": "A05",
+          "comparison_skill": null,
+          "missing": false
+        },
+        {
+          "id": "A",
+          "text": "ほとんど当てはまらない",
+          "scores": {
+            "A05": -2
           },
           "primary_code": "A05",
           "comparison_skill": null,
@@ -2215,30 +2215,10 @@ globalThis.RareSkillScoredBank = {
       "theme": "過去の価値",
       "options": [
         {
-          "id": "A",
-          "text": "ほとんど当てはまらない",
+          "id": "E",
+          "text": "よく当てはまる",
           "scores": {
-            "E01": -2
-          },
-          "primary_code": "E01",
-          "comparison_skill": null,
-          "missing": false
-        },
-        {
-          "id": "B",
-          "text": "あまり当てはまらない",
-          "scores": {
-            "E01": -1
-          },
-          "primary_code": "E01",
-          "comparison_skill": null,
-          "missing": false
-        },
-        {
-          "id": "C",
-          "text": "どちらともいえない",
-          "scores": {
-            "E01": 0
+            "E01": 3
           },
           "primary_code": "E01",
           "comparison_skill": null,
@@ -2255,10 +2235,30 @@ globalThis.RareSkillScoredBank = {
           "missing": false
         },
         {
-          "id": "E",
-          "text": "よく当てはまる",
+          "id": "C",
+          "text": "どちらともいえない",
           "scores": {
-            "E01": 3
+            "E01": 0
+          },
+          "primary_code": "E01",
+          "comparison_skill": null,
+          "missing": false
+        },
+        {
+          "id": "B",
+          "text": "あまり当てはまらない",
+          "scores": {
+            "E01": -1
+          },
+          "primary_code": "E01",
+          "comparison_skill": null,
+          "missing": false
+        },
+        {
+          "id": "A",
+          "text": "ほとんど当てはまらない",
+          "scores": {
+            "E01": -2
           },
           "primary_code": "E01",
           "comparison_skill": null,
@@ -2287,30 +2287,10 @@ globalThis.RareSkillScoredBank = {
       "theme": "修復・再生",
       "options": [
         {
-          "id": "A",
-          "text": "ほとんど当てはまらない",
+          "id": "E",
+          "text": "よく当てはまる",
           "scores": {
-            "E02": -2
-          },
-          "primary_code": "E02",
-          "comparison_skill": null,
-          "missing": false
-        },
-        {
-          "id": "B",
-          "text": "あまり当てはまらない",
-          "scores": {
-            "E02": -1
-          },
-          "primary_code": "E02",
-          "comparison_skill": null,
-          "missing": false
-        },
-        {
-          "id": "C",
-          "text": "どちらともいえない",
-          "scores": {
-            "E02": 0
+            "E02": 3
           },
           "primary_code": "E02",
           "comparison_skill": null,
@@ -2327,10 +2307,30 @@ globalThis.RareSkillScoredBank = {
           "missing": false
         },
         {
-          "id": "E",
-          "text": "よく当てはまる",
+          "id": "C",
+          "text": "どちらともいえない",
           "scores": {
-            "E02": 3
+            "E02": 0
+          },
+          "primary_code": "E02",
+          "comparison_skill": null,
+          "missing": false
+        },
+        {
+          "id": "B",
+          "text": "あまり当てはまらない",
+          "scores": {
+            "E02": -1
+          },
+          "primary_code": "E02",
+          "comparison_skill": null,
+          "missing": false
+        },
+        {
+          "id": "A",
+          "text": "ほとんど当てはまらない",
+          "scores": {
+            "E02": -2
           },
           "primary_code": "E02",
           "comparison_skill": null,
@@ -2634,7 +2634,7 @@ globalThis.RareSkillScoredBank = {
         },
         {
           "id": "B",
-          "text": "お互いの得意なことを持ち寄り、一人では作れないものを作る",
+          "text": "お互いの得意なことを持ち寄り、一人では難しい部分を補い合う",
           "scores": {
             "D04": 3
           },
@@ -3043,7 +3043,7 @@ globalThis.RareSkillScoredBank = {
       "id": "Q21",
       "format": "優先順位型",
       "response_mode": "rank",
-      "prompt": "以前、知り合いと一緒に楽しんでいた創作活動を再開するとしたら、何が特にうれしいですか？",
+      "prompt": "以前、知り合いと一緒に楽しんでいた趣味や活動を再開するとしたら、何が特にうれしいですか？",
       "theme": "共同活動再開の喜び",
       "options": [
         {
@@ -3088,7 +3088,7 @@ globalThis.RareSkillScoredBank = {
         },
         {
           "id": "E",
-          "text": "その人とだからこそ、お互いの良さを活かした作品が作れること",
+          "text": "その人とだからこそ、お互いの良さを活かして一人ではできないことができること",
           "scores": {
             "D04": 3
           },
@@ -3313,12 +3313,12 @@ globalThis.RareSkillScoredBank = {
       "id": "Q24",
       "format": "単一選択型",
       "response_mode": "single",
-      "prompt": "知り合いの大切な作品が傷み、本人が落ち込んでいます。手助けするとしたら、何を大切にしたいですか？",
+      "prompt": "知り合いが、環境の変化によって好きな活動を今までどおり続けられなくなりました。力になるとしたら、何を大切にしたいですか？",
       "theme": "傷んだ作品への支援目的",
       "options": [
         {
           "id": "A",
-          "text": "作品をできる限り元の状態に戻すこと",
+          "text": "以前の活動環境を取り戻すこと",
           "scores": {
             "E02": 3
           },
@@ -3328,7 +3328,7 @@ globalThis.RareSkillScoredBank = {
         },
         {
           "id": "B",
-          "text": "本人が自信を取り戻し、再び制作できるようになること",
+          "text": "本人の悩みや不安に寄り添い、活動を続けられるように支えること",
           "scores": {
             "D01": 3
           },
@@ -3338,7 +3338,7 @@ globalThis.RareSkillScoredBank = {
         },
         {
           "id": "C",
-          "text": "傷んだ部分だけでなく、今も残っている作品の良さに目を向けてもらうこと",
+          "text": "できなくなったことよりも、今もできることに目を向けてもらうこと",
           "scores": {
             "D06": 3
           },
@@ -3348,7 +3348,7 @@ globalThis.RareSkillScoredBank = {
         },
         {
           "id": "D",
-          "text": "これ以上作品が傷まず、本人が安心して作業できること",
+          "text": "無理をして本人の負担が増えないようにすること",
           "scores": {
             "D02": 3
           },
@@ -3358,7 +3358,7 @@ globalThis.RareSkillScoredBank = {
         },
         {
           "id": "E",
-          "text": "本人の得意なことを活かしながら、一人では難しい部分を手伝うこと",
+          "text": "本人が得意なことを続けられるよう、苦手な作業を補うこと",
           "scores": {
             "D04": 3
           },
@@ -3368,7 +3368,7 @@ globalThis.RareSkillScoredBank = {
         },
         {
           "id": "F",
-          "text": "当初とは違う、新しい完成形の可能性を考えること",
+          "text": "今までとは違う、新しい楽しみ方を考えること",
           "scores": {
             "A04": 3
           },
@@ -3404,12 +3404,12 @@ globalThis.RareSkillScoredBank = {
       "id": "Q25",
       "format": "単一選択型",
       "response_mode": "single",
-      "prompt": "みんなで使う資料が分かりにくく、作業が進みません。どの方法でも最終的には問題が解決し、手間も同程度なら、どう対応しますか？",
+      "prompt": "みんなで使う資料が分かりにくく、作業が進みません。対応するとしたら、何を重視したいですか？",
       "theme": "共有資料の問題対処",
       "options": [
         {
           "id": "A",
-          "text": "役割分担や作業の流れを見直す",
+          "text": "役割分担や作業の流れを見直すこと",
           "scores": {
             "D05": 3
           },
@@ -3419,7 +3419,7 @@ globalThis.RareSkillScoredBank = {
         },
         {
           "id": "B",
-          "text": "誰もが迷わず使えるように、資料自体を作り直す",
+          "text": "初めて使う人でも迷わない資料に作り直すこと",
           "scores": {
             "SD06": 3,
             "D05": 1
@@ -3430,7 +3430,7 @@ globalThis.RareSkillScoredBank = {
         },
         {
           "id": "C",
-          "text": "使える資料を整理し、これ以上の混乱を防ぐ",
+          "text": "誤解やミスが増えないよう、使える資料を整理すること",
           "scores": {
             "D02": 3
           },
@@ -3440,7 +3440,7 @@ globalThis.RareSkillScoredBank = {
         },
         {
           "id": "D",
-          "text": "別の資料でできる作業から進め、後で共有資料を改善する",
+          "text": "別の資料で進められる作業から取りかかること",
           "scores": {
             "B01": 3,
             "B02": 2
@@ -3451,7 +3451,7 @@ globalThis.RareSkillScoredBank = {
         },
         {
           "id": "E",
-          "text": "みんなで意見を出し合い、互いにやる気を高めながら資料を改善する",
+          "text": "みんなで改善案を出し合い、協力して進められる雰囲気を作ること",
           "scores": {
             "D03": 3
           },
@@ -3461,7 +3461,7 @@ globalThis.RareSkillScoredBank = {
         },
         {
           "id": "F",
-          "text": "困っている人の相談に乗り、気持ちを立て直して作業を再開できるようにする",
+          "text": "困っている人の話を聞き、作業を再開できるように支えること",
           "scores": {
             "D01": 3
           },
@@ -3496,12 +3496,12 @@ globalThis.RareSkillScoredBank = {
       "id": "Q26",
       "format": "単一選択型",
       "response_mode": "single",
-      "prompt": "みんなで使う物の置き場所が分かりにくく、探すのに時間がかかっています。どの方法でも最終的には問題が解決し、手間も同程度なら、どう対応しますか？",
+      "prompt": "みんなで使う物の置き場所が分かりにくく、探すのに時間がかかっています。対応するとしたら、何を重視したいですか？",
       "theme": "共用物の問題対処",
       "options": [
         {
           "id": "A",
-          "text": "物の紛失で困る人が出ないよう、今の置き場所で管理を徹底する",
+          "text": "物がなくなったり、使えずに困る人が出たりしないよう管理すること",
           "scores": {
             "D02": 3
           },
@@ -3521,7 +3521,7 @@ globalThis.RareSkillScoredBank = {
         },
         {
           "id": "C",
-          "text": "誰もが迷わず物を使えるように、置き場所の決め方を作り直す",
+          "text": "誰もが迷わず物を使えるよう、置き場所の決め方を作り直すこと",
           "scores": {
             "SD06": 3,
             "D05": 1
@@ -3532,7 +3532,7 @@ globalThis.RareSkillScoredBank = {
         },
         {
           "id": "D",
-          "text": "整理や管理の役割を分担する",
+          "text": "整理や管理の役割を分担すること",
           "scores": {
             "D05": 3
           },
@@ -3542,7 +3542,7 @@ globalThis.RareSkillScoredBank = {
         },
         {
           "id": "E",
-          "text": "自分ができるところから整理を始める",
+          "text": "自分ができるところから整理を始めること",
           "scores": {
             "B01": 3
           },
@@ -3552,7 +3552,7 @@ globalThis.RareSkillScoredBank = {
         },
         {
           "id": "F",
-          "text": "自分の作業目的から必要な物を見極め、使う順に取り出せるようにする",
+          "text": "自分の作業目的を考え、必要な物から使いやすくすること",
           "scores": {
             "J02": 3,
             "C02": 1
@@ -3588,12 +3588,12 @@ globalThis.RareSkillScoredBank = {
       "id": "Q27",
       "format": "単一選択型",
       "response_mode": "single",
-      "prompt": "みんなで使う場所の予約が重なってしまいました。どの方法でも最終的には問題が解決し、手間も同程度なら、どう対応しますか？",
+      "prompt": "みんなで使う場所の予約が重なることがあり、困っている人がいます。対応するとしたら、何を重視したいですか？",
       "theme": "予約重複の問題対処",
       "options": [
         {
           "id": "A",
-          "text": "自分の作業で何を優先するか考え、空き時間に合わせて予定を組み直す",
+          "text": "自分がその場所を使う目的を考え、必要な作業を優先して予定を組み直すこと",
           "scores": {
             "J02": 3,
             "C02": 1
@@ -3604,7 +3604,7 @@ globalThis.RareSkillScoredBank = {
         },
         {
           "id": "B",
-          "text": "予定の変更に困っている人の相談に乗り、気持ちを落ち着けてもらう",
+          "text": "困っている人の話を聞き、その人が次にどうすればよいか一緒に考えること",
           "scores": {
             "D01": 3
           },
@@ -3614,7 +3614,7 @@ globalThis.RareSkillScoredBank = {
         },
         {
           "id": "C",
-          "text": "全員の希望を確認し、利用時間を調整する",
+          "text": "全員の希望を確認し、利用時間を調整すること",
           "scores": {
             "D05": 3
           },
@@ -3624,7 +3624,7 @@ globalThis.RareSkillScoredBank = {
         },
         {
           "id": "D",
-          "text": "空き時間の一覧を作り、誰でも予約できるようにする",
+          "text": "誰でも空き時間を確認して予約できる仕組みを作ること",
           "scores": {
             "SD06": 3,
             "D05": 1
@@ -3635,7 +3635,7 @@ globalThis.RareSkillScoredBank = {
         },
         {
           "id": "E",
-          "text": "話し合いで互いにやる気を高め、協力して予定を立て直す",
+          "text": "お互いに前向きに協力できるよう、話し合いの雰囲気を作ること",
           "scores": {
             "D03": 3
           },
@@ -3849,12 +3849,12 @@ globalThis.RareSkillScoredBank = {
       "id": "Q30",
       "format": "単一選択型",
       "response_mode": "single",
-      "prompt": "何人かで作品を作っていますが、必要な材料や道具が足りなくなりました。どう進めますか？",
+      "prompt": "集まりで写真や資料を画面に映す予定でしたが、機材が使えなくなりました。どう対応したいですか？",
       "theme": "材料・道具不足への対応",
       "options": [
         {
           "id": "A",
-          "text": "自分が持つ複数の技術を組み合わせて、不足を補う",
+          "text": "手描きの図と口頭での説明など、複数の方法を組み合わせて伝える",
           "scores": {
             "B03": 3,
             "B02": 1
@@ -3865,7 +3865,7 @@ globalThis.RareSkillScoredBank = {
         },
         {
           "id": "B",
-          "text": "完成形で譲れない部分を決め、それを実現できる作り方に変える",
+          "text": "最も伝えたい内容を明確にし、それが伝わる方法に切り替える",
           "scores": {
             "J02": 3,
             "C02": 2,
@@ -3877,7 +3877,7 @@ globalThis.RareSkillScoredBank = {
         },
         {
           "id": "C",
-          "text": "今ある材料や道具でできる作業から進める",
+          "text": "機材を使わなくてもできることから進める",
           "scores": {
             "B01": 3
           },
@@ -3887,7 +3887,7 @@ globalThis.RareSkillScoredBank = {
         },
         {
           "id": "D",
-          "text": "足りない材料や道具の役割を考え、代わりになるものを試す",
+          "text": "機材が果たす役割を考え、代わりになるものを探す",
           "scores": {
             "J01": 3,
             "A03": 2,
@@ -3899,7 +3899,7 @@ globalThis.RareSkillScoredBank = {
         },
         {
           "id": "E",
-          "text": "仲間の得意な作業を軸に、自分ができる別の作業を組み合わせて不足を補う",
+          "text": "説明が得意な人に話してもらい、自分はその説明に合わせて図や資料を示す",
           "scores": {
             "D04": 3
           },
@@ -3938,30 +3938,10 @@ globalThis.RareSkillScoredBank = {
       "theme": "全体像の把握",
       "options": [
         {
-          "id": "A",
-          "text": "ほとんど当てはまらない",
+          "id": "E",
+          "text": "よく当てはまる",
           "scores": {
-            "A01": -2
-          },
-          "primary_code": "A01",
-          "comparison_skill": null,
-          "missing": false
-        },
-        {
-          "id": "B",
-          "text": "あまり当てはまらない",
-          "scores": {
-            "A01": -1
-          },
-          "primary_code": "A01",
-          "comparison_skill": null,
-          "missing": false
-        },
-        {
-          "id": "C",
-          "text": "どちらともいえない",
-          "scores": {
-            "A01": 0
+            "A01": 3
           },
           "primary_code": "A01",
           "comparison_skill": null,
@@ -3978,10 +3958,30 @@ globalThis.RareSkillScoredBank = {
           "missing": false
         },
         {
-          "id": "E",
-          "text": "よく当てはまる",
+          "id": "C",
+          "text": "どちらともいえない",
           "scores": {
-            "A01": 3
+            "A01": 0
+          },
+          "primary_code": "A01",
+          "comparison_skill": null,
+          "missing": false
+        },
+        {
+          "id": "B",
+          "text": "あまり当てはまらない",
+          "scores": {
+            "A01": -1
+          },
+          "primary_code": "A01",
+          "comparison_skill": null,
+          "missing": false
+        },
+        {
+          "id": "A",
+          "text": "ほとんど当てはまらない",
+          "scores": {
+            "A01": -2
           },
           "primary_code": "A01",
           "comparison_skill": null,
@@ -4010,30 +4010,10 @@ globalThis.RareSkillScoredBank = {
       "theme": "重要局面への集中",
       "options": [
         {
-          "id": "A",
-          "text": "ほとんど当てはまらない",
+          "id": "E",
+          "text": "よく当てはまる",
           "scores": {
-            "B05": -2
-          },
-          "primary_code": "B05",
-          "comparison_skill": null,
-          "missing": false
-        },
-        {
-          "id": "B",
-          "text": "あまり当てはまらない",
-          "scores": {
-            "B05": -1
-          },
-          "primary_code": "B05",
-          "comparison_skill": null,
-          "missing": false
-        },
-        {
-          "id": "C",
-          "text": "どちらともいえない",
-          "scores": {
-            "B05": 0
+            "B05": 3
           },
           "primary_code": "B05",
           "comparison_skill": null,
@@ -4050,10 +4030,30 @@ globalThis.RareSkillScoredBank = {
           "missing": false
         },
         {
-          "id": "E",
-          "text": "よく当てはまる",
+          "id": "C",
+          "text": "どちらともいえない",
           "scores": {
-            "B05": 3
+            "B05": 0
+          },
+          "primary_code": "B05",
+          "comparison_skill": null,
+          "missing": false
+        },
+        {
+          "id": "B",
+          "text": "あまり当てはまらない",
+          "scores": {
+            "B05": -1
+          },
+          "primary_code": "B05",
+          "comparison_skill": null,
+          "missing": false
+        },
+        {
+          "id": "A",
+          "text": "ほとんど当てはまらない",
+          "scores": {
+            "B05": -2
           },
           "primary_code": "B05",
           "comparison_skill": null,
@@ -4243,7 +4243,7 @@ globalThis.RareSkillScoredBank = {
     "status": "review_candidate_not_empirically_validated",
     "authority": "このJSONのscoringとquestionsを採点の正本とする。旧版scoringを流用しない。04仕様書と参照実装で詳細を定義。",
     "source_question_bank": "03_question_bank_v2.0.json",
-    "source_question_bank_sha256": "a79adadfcbdebd27b95f5d79695f0cbe9f2dfc20479c66649dad2f398d2b30e0",
+    "source_question_bank_sha256": "503c939b6f0160cdeeed785fbd5adbc8f113c47a81c750d010ffb35baba24d2b",
     "input": {
       "expected_question_count": 32,
       "format_counts": {
