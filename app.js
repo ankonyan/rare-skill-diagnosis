@@ -293,7 +293,7 @@
   function startView() {
     const content = h('div', { class: 'start-copy' },
       h('div', { class: 'kicker' }, '非公式ファン診断'),
-      h('h1', { id: 'page-heading', tabindex: '-1' }, 'アサルトリリィ', h('br'), 'レアスキル診断'),
+      h('h1', { id: 'page-heading', tabindex: '-1' }, 'アサルトリリィ', h('br'), 'レアスキル診断（β版）'),
       h('div', { class: 'intro' }, bank.respondent_intro.split('\n').map(p => h('p', {}, p))),
       h('details', {}, h('summary', {}, '回答方法'),
         h('ul', {}, Object.values(bank.respondent_instructions).map(s => h('li', {}, s)))),
@@ -309,6 +309,7 @@
         h('p', {}, '更新履歴'),
         h('ul', {},
           h('li', {}, '2.0-beta.6：一部の質問文・選択肢の文面と、段階評価の選択肢の並び順を改善しました。'),
+          h('li', {}, '2.0-beta.5：テスタメントに関する選択肢の文面を改善しました。'),
           h('li', {}, '2.0-beta.4：セイクリッドドミネーターの覚醒条件を調整しました。'),
           h('li', {}, '2.0-beta.3：Ver.2.0（全32問）のβ版を公開しました。'))),
     );
