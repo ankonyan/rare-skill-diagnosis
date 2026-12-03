@@ -1,8 +1,8 @@
 globalThis.RareSkillBank = {
-  "version": "2.0-beta.6",
-  "status": "実受験レビュー用・未正式確定",
-  "question_count": 32,
-  "respondent_intro": "もしあなたがリリィだったら、どんなレアスキルに覚醒するのでしょうか？\nあなたの考え方や価値観、行動傾向から、相性の良いレアスキルを診断します。\n全32問。理想の自分ではなく、普段の自分に近い回答を選んでください。回答に正解や不正解はありません。\nこの診断は『アサルトリリィ』を題材とした非公式のファンコンテンツです。原作・公式関係者とは一切関係なく、能力・人格・健康状態を評価するものではありません。",
+  "version": "2.0-beta.11",
+  "status": "第12回B案・公開テスト候補",
+  "question_count": 38,
+  "respondent_intro": "もしあなたがリリィだったら、どんなレアスキルに覚醒するのでしょうか？\nあなたの考え方や価値観、行動傾向から、相性の良いレアスキルを診断します。\n全38問。理想の自分ではなく、普段の自分に近い回答を選んでください。回答に正解や不正解はありません。\nこの診断は『アサルトリリィ』を題材とした非公式のファンコンテンツです。原作・公式関係者とは一切関係なく、能力・人格・健康状態を評価するものではありません。",
   "respondent_instructions": {
     "scale": "当てはまる程度を一つ選んでください。",
     "single": "最も自分に近いものを一つ選んでください。",
@@ -42,7 +42,13 @@ globalThis.RareSkillBank = {
     "Q29",
     "Q30",
     "Q31",
-    "Q32"
+    "Q32",
+    "Q33",
+    "Q34",
+    "Q35",
+    "Q36",
+    "Q37",
+    "Q38"
   ],
   "questions": [
     {
@@ -127,7 +133,7 @@ globalThis.RareSkillBank = {
       "id": "Q03",
       "format": "段階評価型",
       "response_mode": "scale",
-      "prompt": "やってみたいことを試せる機会があり、準備もできていれば、先延ばしせず行動に移したい。",
+      "prompt": "やってみたいことを試せる機会があり、準備もできていれば、先延ばしせず行動に移すことが多い。",
       "option_shuffle": false,
       "options": [
         {
@@ -551,6 +557,11 @@ globalThis.RareSkillBank = {
           "missing": false
         },
         {
+          "id": "G",
+          "text": "人が見落としがちな細かな違いや違和感によく気づく",
+          "missing": false
+        },
+        {
           "id": "EQ",
           "text": "同程度で選べない",
           "missing": true
@@ -566,27 +577,27 @@ globalThis.RareSkillBank = {
       "id": "Q14",
       "format": "優先順位型",
       "response_mode": "rank",
-      "prompt": "何人かで取り組む活動では、どんなことに自然と目が向きますか？",
+      "prompt": "数人でイベントを企画することになり、企画内容や会場、準備について説明を受けました。どんなことに自然と関心が向きますか？",
       "option_shuffle": false,
       "options": [
         {
           "id": "A",
-          "text": "さまざまな情報を合わせた全体像",
+          "text": "それぞれの情報のつながりや、企画の全体像",
           "missing": false
         },
         {
           "id": "B",
-          "text": "一つひとつの物事の細かな特徴や違い",
+          "text": "企画内容や会場の細かな特徴や違い",
           "missing": false
         },
         {
           "id": "C",
-          "text": "物事の原因や仕組み",
+          "text": "企画や準備がそのような形になっている理由や仕組み",
           "missing": false
         },
         {
           "id": "D",
-          "text": "今までとは違う新しい可能性",
+          "text": "ほかにできそうな企画や、新しい工夫の可能性",
           "missing": false
         },
         {
@@ -845,7 +856,7 @@ globalThis.RareSkillBank = {
       "id": "Q20",
       "format": "単一選択型",
       "response_mode": "single",
-      "prompt": "長く続けている活動が、始めた頃とは変わってきました。それでも続けたい理由は？",
+      "prompt": "長く続けている趣味や活動は、始めた頃とは内容や環境が変わることもあります。それでも続ける原動力になるものは何ですか？",
       "option_shuffle": false,
       "options": [
         {
@@ -865,7 +876,7 @@ globalThis.RareSkillBank = {
         },
         {
           "id": "D",
-          "text": "その活動が好きで、自然と意欲が湧くから",
+          "text": "その活動への強い思い入れが、自分を動かす力になっているから",
           "missing": false
         },
         {
@@ -909,7 +920,7 @@ globalThis.RareSkillBank = {
         },
         {
           "id": "D",
-          "text": "相手の存在が自分のやる気につながること",
+          "text": "その人がいてくれることで、一人のとき以上に意欲が湧くこと",
           "missing": false
         },
         {
@@ -943,7 +954,7 @@ globalThis.RareSkillBank = {
       "id": "Q22",
       "format": "単一選択型",
       "response_mode": "single",
-      "prompt": "数人で意見を交わし、自分とは違う考え方に触れたとき、何に関心が向きますか？",
+      "prompt": "数人で意見を出し合うとき、どんなことが起きると特にうれしいですか？",
       "option_shuffle": false,
       "options": [
         {
@@ -1002,7 +1013,7 @@ globalThis.RareSkillBank = {
         },
         {
           "id": "B",
-          "text": "好きという気持ちが、やる気につながるから",
+          "text": "心を強く動かされると、その勢いで普段以上に取り組みたくなるから",
           "missing": false
         },
         {
@@ -1085,37 +1096,37 @@ globalThis.RareSkillBank = {
       "id": "Q25",
       "format": "単一選択型",
       "response_mode": "single",
-      "prompt": "みんなで使う資料が分かりにくく、作業が進みません。対応するとしたら、何を重視したいですか？",
+      "prompt": "数人で作業を進めていますが、なかなかうまく進まず、困っている人もいます。自分ならどのように関わりたいですか？",
       "option_shuffle": false,
       "options": [
         {
           "id": "A",
-          "text": "役割分担や作業の流れを見直すこと",
+          "text": "役割分担や作業の流れを見直す",
           "missing": false
         },
         {
           "id": "B",
-          "text": "初めて使う人でも迷わない資料に作り直すこと",
+          "text": "自分が率先して、誰もが作業しやすくなる仕組みを作る",
           "missing": false
         },
         {
           "id": "C",
-          "text": "誤解やミスが増えないよう、使える資料を整理すること",
+          "text": "不慣れな人が無理をしなくて済むよう、負担の大きい作業を引き受ける",
           "missing": false
         },
         {
           "id": "D",
-          "text": "別の資料で進められる作業から取りかかること",
+          "text": "今のやり方にこだわらず、別の方法でできる作業から始める",
           "missing": false
         },
         {
           "id": "E",
-          "text": "みんなで改善案を出し合い、協力して進められる雰囲気を作ること",
+          "text": "みんなで意見を出し合い、協力する意欲を高める",
           "missing": false
         },
         {
           "id": "F",
-          "text": "困っている人の話を聞き、作業を再開できるように支えること",
+          "text": "困っている人の話を聞き、自信を持って作業を進められるよう支える",
           "missing": false
         },
         {
@@ -1134,37 +1145,37 @@ globalThis.RareSkillBank = {
       "id": "Q26",
       "format": "単一選択型",
       "response_mode": "single",
-      "prompt": "みんなで使う物の置き場所が分かりにくく、探すのに時間がかかっています。対応するとしたら、何を重視したいですか？",
+      "prompt": "数人で趣味の体験会を開くことになりました。経験のある人も初めての人も参加します。どんな関わり方をしたいですか？",
       "option_shuffle": false,
       "options": [
         {
           "id": "A",
-          "text": "物がなくなったり、使えずに困る人が出たりしないよう管理すること",
+          "text": "初めての人も不安や負担を感じずに参加できるようにする",
           "missing": false
         },
         {
           "id": "B",
-          "text": "案内作りが得意な人と協力し、使う人の視点から気づいたことを伝える",
+          "text": "教えるのが得意な人と協力し、自分の得意なことを活かして補助する",
           "missing": false
         },
         {
           "id": "C",
-          "text": "誰もが迷わず物を使えるよう、置き場所の決め方を作り直すこと",
+          "text": "経験に関係なく一緒に楽しめるよう、新しい体験の仕方を提案して試す",
           "missing": false
         },
         {
           "id": "D",
-          "text": "整理や管理の役割を分担すること",
+          "text": "それぞれの得意なことを考え、準備や当日の役割を分担する",
           "missing": false
         },
         {
           "id": "E",
-          "text": "自分ができるところから整理を始めること",
+          "text": "自分ができる準備から取りかかる",
           "missing": false
         },
         {
           "id": "F",
-          "text": "自分の作業目的を考え、必要な物から使いやすくすること",
+          "text": "自分が実現したい企画を形にするために、必要な準備を進める",
           "missing": false
         },
         {
@@ -1183,32 +1194,32 @@ globalThis.RareSkillBank = {
       "id": "Q27",
       "format": "単一選択型",
       "response_mode": "single",
-      "prompt": "みんなで使う場所の予約が重なることがあり、困っている人がいます。対応するとしたら、何を重視したいですか？",
+      "prompt": "数人で続けてきた活動が、使っていた場所の事情で今までどおりには続けられなくなりました。今後の活動についてみんなで考えるとき、何を重視したいですか？",
       "option_shuffle": false,
       "options": [
         {
           "id": "A",
-          "text": "自分がその場所を使う目的を考え、必要な作業を優先して予定を組み直すこと",
+          "text": "自分が活動を続ける目的を考え、必要なことを優先する",
           "missing": false
         },
         {
           "id": "B",
-          "text": "困っている人の話を聞き、その人が次にどうすればよいか一緒に考えること",
+          "text": "今後どう活動に関わるか迷っている人の話を聞き、その人が自分なりの続け方を見つけられるよう支える",
           "missing": false
         },
         {
           "id": "C",
-          "text": "全員の希望を確認し、利用時間を調整すること",
+          "text": "全員の都合を確認し、活動する場所や日程を調整する",
           "missing": false
         },
         {
           "id": "D",
-          "text": "誰でも空き時間を確認して予約できる仕組みを作ること",
+          "text": "これまでの活動の形にこだわらず、みんなが続けられる新しい方法を提案し、自分から試す",
           "missing": false
         },
         {
           "id": "E",
-          "text": "お互いに前向きに協力できるよう、話し合いの雰囲気を作ること",
+          "text": "みんなが前向きに活動の続け方を考えられる雰囲気を作る",
           "missing": false
         },
         {
@@ -1281,7 +1292,7 @@ globalThis.RareSkillBank = {
         },
         {
           "id": "B",
-          "text": "趣味への好きという気持ちを原動力に、また記録を残していく",
+          "text": "失ったことが諦めきれず、記録を取り戻すための手がかりを探す",
           "missing": false
         },
         {
@@ -1403,7 +1414,241 @@ globalThis.RareSkillBank = {
       "id": "Q32",
       "format": "段階評価型",
       "response_mode": "scale",
-      "prompt": "時間や労力が限られているときは、特に大事な場面に力を集中できるように調整したい。",
+      "prompt": "普段は一定のペースで取り組むよりも、ここぞという大事な場面で一気に力を注ぐ方が自分に合っている。",
+      "option_shuffle": false,
+      "options": [
+        {
+          "id": "E",
+          "text": "よく当てはまる",
+          "missing": false
+        },
+        {
+          "id": "D",
+          "text": "やや当てはまる",
+          "missing": false
+        },
+        {
+          "id": "C",
+          "text": "どちらともいえない",
+          "missing": false
+        },
+        {
+          "id": "B",
+          "text": "あまり当てはまらない",
+          "missing": false
+        },
+        {
+          "id": "A",
+          "text": "ほとんど当てはまらない",
+          "missing": false
+        },
+        {
+          "id": "NA",
+          "text": "分からない",
+          "missing": true
+        }
+      ]
+    },
+    {
+      "id": "Q33",
+      "format": "段階評価型",
+      "response_mode": "scale",
+      "prompt": "落ち込んでいる人が、自分の力でまた一歩踏み出せるように支えることにやりがいを感じる。",
+      "option_shuffle": false,
+      "options": [
+        {
+          "id": "E",
+          "text": "よく当てはまる",
+          "missing": false
+        },
+        {
+          "id": "D",
+          "text": "やや当てはまる",
+          "missing": false
+        },
+        {
+          "id": "C",
+          "text": "どちらともいえない",
+          "missing": false
+        },
+        {
+          "id": "B",
+          "text": "あまり当てはまらない",
+          "missing": false
+        },
+        {
+          "id": "A",
+          "text": "ほとんど当てはまらない",
+          "missing": false
+        },
+        {
+          "id": "NA",
+          "text": "分からない",
+          "missing": true
+        }
+      ]
+    },
+    {
+      "id": "Q34",
+      "format": "段階評価型",
+      "response_mode": "scale",
+      "prompt": "大切な人が自信をなくしたとき、すぐに解決策を出すより、その人自身が答えを見つけられるように話を聞きたい。",
+      "option_shuffle": false,
+      "options": [
+        {
+          "id": "E",
+          "text": "よく当てはまる",
+          "missing": false
+        },
+        {
+          "id": "D",
+          "text": "やや当てはまる",
+          "missing": false
+        },
+        {
+          "id": "C",
+          "text": "どちらともいえない",
+          "missing": false
+        },
+        {
+          "id": "B",
+          "text": "あまり当てはまらない",
+          "missing": false
+        },
+        {
+          "id": "A",
+          "text": "ほとんど当てはまらない",
+          "missing": false
+        },
+        {
+          "id": "NA",
+          "text": "分からない",
+          "missing": true
+        }
+      ]
+    },
+    {
+      "id": "Q35",
+      "format": "段階評価型",
+      "response_mode": "scale",
+      "prompt": "相手の得意なことと自分の得意なことを組み合わせ、一人ではできないことを実現するのが好きだ。",
+      "option_shuffle": false,
+      "options": [
+        {
+          "id": "E",
+          "text": "よく当てはまる",
+          "missing": false
+        },
+        {
+          "id": "D",
+          "text": "やや当てはまる",
+          "missing": false
+        },
+        {
+          "id": "C",
+          "text": "どちらともいえない",
+          "missing": false
+        },
+        {
+          "id": "B",
+          "text": "あまり当てはまらない",
+          "missing": false
+        },
+        {
+          "id": "A",
+          "text": "ほとんど当てはまらない",
+          "missing": false
+        },
+        {
+          "id": "NA",
+          "text": "分からない",
+          "missing": true
+        }
+      ]
+    },
+    {
+      "id": "Q36",
+      "format": "段階評価型",
+      "response_mode": "scale",
+      "prompt": "誰かの得意なことをもっと活かすために、自分はどんな役割を担えるか考えるのが好きだ。",
+      "option_shuffle": false,
+      "options": [
+        {
+          "id": "E",
+          "text": "よく当てはまる",
+          "missing": false
+        },
+        {
+          "id": "D",
+          "text": "やや当てはまる",
+          "missing": false
+        },
+        {
+          "id": "C",
+          "text": "どちらともいえない",
+          "missing": false
+        },
+        {
+          "id": "B",
+          "text": "あまり当てはまらない",
+          "missing": false
+        },
+        {
+          "id": "A",
+          "text": "ほとんど当てはまらない",
+          "missing": false
+        },
+        {
+          "id": "NA",
+          "text": "分からない",
+          "missing": true
+        }
+      ]
+    },
+    {
+      "id": "Q37",
+      "format": "段階評価型",
+      "response_mode": "scale",
+      "prompt": "誰かと互いに刺激を受け合うことで、一人で取り組むとき以上に意欲が湧くことがある。",
+      "option_shuffle": false,
+      "options": [
+        {
+          "id": "E",
+          "text": "よく当てはまる",
+          "missing": false
+        },
+        {
+          "id": "D",
+          "text": "やや当てはまる",
+          "missing": false
+        },
+        {
+          "id": "C",
+          "text": "どちらともいえない",
+          "missing": false
+        },
+        {
+          "id": "B",
+          "text": "あまり当てはまらない",
+          "missing": false
+        },
+        {
+          "id": "A",
+          "text": "ほとんど当てはまらない",
+          "missing": false
+        },
+        {
+          "id": "NA",
+          "text": "分からない",
+          "missing": true
+        }
+      ]
+    },
+    {
+      "id": "Q38",
+      "format": "段階評価型",
+      "response_mode": "scale",
+      "prompt": "大切な人や物事に関する出来事によって、他のことに取り組む意欲まで大きく変わることがある。",
       "option_shuffle": false,
       "options": [
         {
@@ -1440,11 +1685,12 @@ globalThis.RareSkillBank = {
     }
   ]
 };
+
 globalThis.RareSkillScoredBank = {
-  "version": "2.0-beta.6",
-  "status": "実受験レビュー用・未正式確定",
-  "question_count": 32,
-  "respondent_intro": "もしあなたがリリィだったら、どんなレアスキルに覚醒するのでしょうか？\nあなたの考え方や価値観、行動傾向から、相性の良いレアスキルを診断します。\n全32問。理想の自分ではなく、普段の自分に近い回答を選んでください。回答に正解や不正解はありません。\nこの診断は『アサルトリリィ』を題材とした非公式のファンコンテンツです。原作・公式関係者とは一切関係なく、能力・人格・健康状態を評価するものではありません。",
+  "version": "2.0-beta.11",
+  "status": "第12回B案・公開テスト候補",
+  "question_count": 38,
+  "respondent_intro": "もしあなたがリリィだったら、どんなレアスキルに覚醒するのでしょうか？\nあなたの考え方や価値観、行動傾向から、相性の良いレアスキルを診断します。\n全38問。理想の自分ではなく、普段の自分に近い回答を選んでください。回答に正解や不正解はありません。\nこの診断は『アサルトリリィ』を題材とした非公式のファンコンテンツです。原作・公式関係者とは一切関係なく、能力・人格・健康状態を評価するものではありません。",
   "respondent_instructions": {
     "scale": "当てはまる程度を一つ選んでください。",
     "single": "最も自分に近いものを一つ選んでください。",
@@ -1484,7 +1730,13 @@ globalThis.RareSkillScoredBank = {
     "Q29",
     "Q30",
     "Q31",
-    "Q32"
+    "Q32",
+    "Q33",
+    "Q34",
+    "Q35",
+    "Q36",
+    "Q37",
+    "Q38"
   ],
   "questions": [
     {
@@ -1635,7 +1887,7 @@ globalThis.RareSkillScoredBank = {
       "id": "Q03",
       "format": "段階評価型",
       "response_mode": "scale",
-      "prompt": "やってみたいことを試せる機会があり、準備もできていれば、先延ばしせず行動に移したい。",
+      "prompt": "やってみたいことを試せる機会があり、準備もできていれば、先延ばしせず行動に移すことが多い。",
       "theme": "実行の優先",
       "options": [
         {
@@ -2421,6 +2673,16 @@ globalThis.RareSkillScoredBank = {
           "missing": false
         },
         {
+          "id": "G",
+          "text": "人が見落としがちな細かな違いや違和感によく気づく",
+          "scores": {
+            "A02": 3
+          },
+          "primary_code": "A02",
+          "comparison_skill": "AM",
+          "missing": false
+        },
+        {
           "id": "EQ",
           "text": "同程度で選べない",
           "scores": {},
@@ -2447,12 +2709,12 @@ globalThis.RareSkillScoredBank = {
       "id": "Q14",
       "format": "優先順位型",
       "response_mode": "rank",
-      "prompt": "何人かで取り組む活動では、どんなことに自然と目が向きますか？",
+      "prompt": "数人でイベントを企画することになり、企画内容や会場、準備について説明を受けました。どんなことに自然と関心が向きますか？",
       "theme": "情報の着眼点",
       "options": [
         {
           "id": "A",
-          "text": "さまざまな情報を合わせた全体像",
+          "text": "それぞれの情報のつながりや、企画の全体像",
           "scores": {
             "A01": 3
           },
@@ -2462,7 +2724,7 @@ globalThis.RareSkillScoredBank = {
         },
         {
           "id": "B",
-          "text": "一つひとつの物事の細かな特徴や違い",
+          "text": "企画内容や会場の細かな特徴や違い",
           "scores": {
             "A02": 3
           },
@@ -2472,7 +2734,7 @@ globalThis.RareSkillScoredBank = {
         },
         {
           "id": "C",
-          "text": "物事の原因や仕組み",
+          "text": "企画や準備がそのような形になっている理由や仕組み",
           "scores": {
             "A03": 3
           },
@@ -2482,7 +2744,7 @@ globalThis.RareSkillScoredBank = {
         },
         {
           "id": "D",
-          "text": "今までとは違う新しい可能性",
+          "text": "ほかにできそうな企画や、新しい工夫の可能性",
           "scores": {
             "A04": 3
           },
@@ -2963,7 +3225,7 @@ globalThis.RareSkillScoredBank = {
       "id": "Q20",
       "format": "単一選択型",
       "response_mode": "single",
-      "prompt": "長く続けている活動が、始めた頃とは変わってきました。それでも続けたい理由は？",
+      "prompt": "長く続けている趣味や活動は、始めた頃とは内容や環境が変わることもあります。それでも続ける原動力になるものは何ですか？",
       "theme": "活動を続ける動機",
       "options": [
         {
@@ -2998,7 +3260,7 @@ globalThis.RareSkillScoredBank = {
         },
         {
           "id": "D",
-          "text": "その活動が好きで、自然と意欲が湧くから",
+          "text": "その活動への強い思い入れが、自分を動かす力になっているから",
           "scores": {
             "C01": 3
           },
@@ -3078,7 +3340,7 @@ globalThis.RareSkillScoredBank = {
         },
         {
           "id": "D",
-          "text": "相手の存在が自分のやる気につながること",
+          "text": "その人がいてくれることで、一人のとき以上に意欲が湧くこと",
           "scores": {
             "C01": 3
           },
@@ -3143,7 +3405,7 @@ globalThis.RareSkillScoredBank = {
       "id": "Q22",
       "format": "単一選択型",
       "response_mode": "single",
-      "prompt": "数人で意見を交わし、自分とは違う考え方に触れたとき、何に関心が向きますか？",
+      "prompt": "数人で意見を出し合うとき、どんなことが起きると特にうれしいですか？",
       "theme": "意見交流への関心",
       "options": [
         {
@@ -3248,7 +3510,7 @@ globalThis.RareSkillScoredBank = {
         },
         {
           "id": "B",
-          "text": "好きという気持ちが、やる気につながるから",
+          "text": "心を強く動かされると、その勢いで普段以上に取り組みたくなるから",
           "scores": {
             "C01": 3
           },
@@ -3404,12 +3666,12 @@ globalThis.RareSkillScoredBank = {
       "id": "Q25",
       "format": "単一選択型",
       "response_mode": "single",
-      "prompt": "みんなで使う資料が分かりにくく、作業が進みません。対応するとしたら、何を重視したいですか？",
+      "prompt": "数人で作業を進めていますが、なかなかうまく進まず、困っている人もいます。自分ならどのように関わりたいですか？",
       "theme": "共有資料の問題対処",
       "options": [
         {
           "id": "A",
-          "text": "役割分担や作業の流れを見直すこと",
+          "text": "役割分担や作業の流れを見直す",
           "scores": {
             "D05": 3
           },
@@ -3419,7 +3681,7 @@ globalThis.RareSkillScoredBank = {
         },
         {
           "id": "B",
-          "text": "初めて使う人でも迷わない資料に作り直すこと",
+          "text": "自分が率先して、誰もが作業しやすくなる仕組みを作る",
           "scores": {
             "SD06": 3,
             "D05": 1
@@ -3430,7 +3692,7 @@ globalThis.RareSkillScoredBank = {
         },
         {
           "id": "C",
-          "text": "誤解やミスが増えないよう、使える資料を整理すること",
+          "text": "不慣れな人が無理をしなくて済むよう、負担の大きい作業を引き受ける",
           "scores": {
             "D02": 3
           },
@@ -3440,7 +3702,7 @@ globalThis.RareSkillScoredBank = {
         },
         {
           "id": "D",
-          "text": "別の資料で進められる作業から取りかかること",
+          "text": "今のやり方にこだわらず、別の方法でできる作業から始める",
           "scores": {
             "B01": 3,
             "B02": 2
@@ -3451,7 +3713,7 @@ globalThis.RareSkillScoredBank = {
         },
         {
           "id": "E",
-          "text": "みんなで改善案を出し合い、協力して進められる雰囲気を作ること",
+          "text": "みんなで意見を出し合い、協力する意欲を高める",
           "scores": {
             "D03": 3
           },
@@ -3461,7 +3723,7 @@ globalThis.RareSkillScoredBank = {
         },
         {
           "id": "F",
-          "text": "困っている人の話を聞き、作業を再開できるように支えること",
+          "text": "困っている人の話を聞き、自信を持って作業を進められるよう支える",
           "scores": {
             "D01": 3
           },
@@ -3496,12 +3758,12 @@ globalThis.RareSkillScoredBank = {
       "id": "Q26",
       "format": "単一選択型",
       "response_mode": "single",
-      "prompt": "みんなで使う物の置き場所が分かりにくく、探すのに時間がかかっています。対応するとしたら、何を重視したいですか？",
+      "prompt": "数人で趣味の体験会を開くことになりました。経験のある人も初めての人も参加します。どんな関わり方をしたいですか？",
       "theme": "共用物の問題対処",
       "options": [
         {
           "id": "A",
-          "text": "物がなくなったり、使えずに困る人が出たりしないよう管理すること",
+          "text": "初めての人も不安や負担を感じずに参加できるようにする",
           "scores": {
             "D02": 3
           },
@@ -3511,7 +3773,7 @@ globalThis.RareSkillScoredBank = {
         },
         {
           "id": "B",
-          "text": "案内作りが得意な人と協力し、使う人の視点から気づいたことを伝える",
+          "text": "教えるのが得意な人と協力し、自分の得意なことを活かして補助する",
           "scores": {
             "D04": 3
           },
@@ -3521,7 +3783,7 @@ globalThis.RareSkillScoredBank = {
         },
         {
           "id": "C",
-          "text": "誰もが迷わず物を使えるよう、置き場所の決め方を作り直すこと",
+          "text": "経験に関係なく一緒に楽しめるよう、新しい体験の仕方を提案して試す",
           "scores": {
             "SD06": 3,
             "D05": 1
@@ -3532,7 +3794,7 @@ globalThis.RareSkillScoredBank = {
         },
         {
           "id": "D",
-          "text": "整理や管理の役割を分担すること",
+          "text": "それぞれの得意なことを考え、準備や当日の役割を分担する",
           "scores": {
             "D05": 3
           },
@@ -3542,7 +3804,7 @@ globalThis.RareSkillScoredBank = {
         },
         {
           "id": "E",
-          "text": "自分ができるところから整理を始めること",
+          "text": "自分ができる準備から取りかかる",
           "scores": {
             "B01": 3
           },
@@ -3552,7 +3814,7 @@ globalThis.RareSkillScoredBank = {
         },
         {
           "id": "F",
-          "text": "自分の作業目的を考え、必要な物から使いやすくすること",
+          "text": "自分が実現したい企画を形にするために、必要な準備を進める",
           "scores": {
             "J02": 3,
             "C02": 1
@@ -3588,12 +3850,12 @@ globalThis.RareSkillScoredBank = {
       "id": "Q27",
       "format": "単一選択型",
       "response_mode": "single",
-      "prompt": "みんなで使う場所の予約が重なることがあり、困っている人がいます。対応するとしたら、何を重視したいですか？",
+      "prompt": "数人で続けてきた活動が、使っていた場所の事情で今までどおりには続けられなくなりました。今後の活動についてみんなで考えるとき、何を重視したいですか？",
       "theme": "予約重複の問題対処",
       "options": [
         {
           "id": "A",
-          "text": "自分がその場所を使う目的を考え、必要な作業を優先して予定を組み直すこと",
+          "text": "自分が活動を続ける目的を考え、必要なことを優先する",
           "scores": {
             "J02": 3,
             "C02": 1
@@ -3604,7 +3866,7 @@ globalThis.RareSkillScoredBank = {
         },
         {
           "id": "B",
-          "text": "困っている人の話を聞き、その人が次にどうすればよいか一緒に考えること",
+          "text": "今後どう活動に関わるか迷っている人の話を聞き、その人が自分なりの続け方を見つけられるよう支える",
           "scores": {
             "D01": 3
           },
@@ -3614,7 +3876,7 @@ globalThis.RareSkillScoredBank = {
         },
         {
           "id": "C",
-          "text": "全員の希望を確認し、利用時間を調整すること",
+          "text": "全員の都合を確認し、活動する場所や日程を調整する",
           "scores": {
             "D05": 3
           },
@@ -3624,7 +3886,7 @@ globalThis.RareSkillScoredBank = {
         },
         {
           "id": "D",
-          "text": "誰でも空き時間を確認して予約できる仕組みを作ること",
+          "text": "これまでの活動の形にこだわらず、みんなが続けられる新しい方法を提案し、自分から試す",
           "scores": {
             "SD06": 3,
             "D05": 1
@@ -3635,7 +3897,7 @@ globalThis.RareSkillScoredBank = {
         },
         {
           "id": "E",
-          "text": "お互いに前向きに協力できるよう、話し合いの雰囲気を作ること",
+          "text": "みんなが前向きに活動の続け方を考えられる雰囲気を作る",
           "scores": {
             "D03": 3
           },
@@ -3770,7 +4032,7 @@ globalThis.RareSkillScoredBank = {
         },
         {
           "id": "B",
-          "text": "趣味への好きという気持ちを原動力に、また記録を残していく",
+          "text": "失ったことが諦めきれず、記録を取り戻すための手がかりを探す",
           "scores": {
             "C01": 3
           },
@@ -4006,7 +4268,7 @@ globalThis.RareSkillScoredBank = {
       "id": "Q32",
       "format": "段階評価型",
       "response_mode": "scale",
-      "prompt": "時間や労力が限られているときは、特に大事な場面に力を集中できるように調整したい。",
+      "prompt": "普段は一定のペースで取り組むよりも、ここぞという大事な場面で一気に力を注ぐ方が自分に合っている。",
       "theme": "重要局面への集中",
       "options": [
         {
@@ -4073,6 +4335,426 @@ globalThis.RareSkillScoredBank = {
         "Q12"
       ],
       "legacy_reference_status": "参考題材・測定意図の対応（旧回答の移行不可）"
+    },
+    {
+      "id": "Q33",
+      "format": "段階評価型",
+      "response_mode": "scale",
+      "prompt": "落ち込んでいる人が、自分の力でまた一歩踏み出せるように支えることにやりがいを感じる。",
+      "theme": "精神的な自信の回復。HEの安心やTEの作業補完とは目的が違う。",
+      "options": [
+        {
+          "id": "E",
+          "text": "よく当てはまる",
+          "scores": {
+            "D01": 3
+          },
+          "primary_code": "D01",
+          "comparison_skill": null,
+          "missing": false
+        },
+        {
+          "id": "D",
+          "text": "やや当てはまる",
+          "scores": {
+            "D01": 1.5
+          },
+          "primary_code": "D01",
+          "comparison_skill": null,
+          "missing": false
+        },
+        {
+          "id": "C",
+          "text": "どちらともいえない",
+          "scores": {
+            "D01": 0
+          },
+          "primary_code": "D01",
+          "comparison_skill": null,
+          "missing": false
+        },
+        {
+          "id": "B",
+          "text": "あまり当てはまらない",
+          "scores": {
+            "D01": -1
+          },
+          "primary_code": "D01",
+          "comparison_skill": null,
+          "missing": false
+        },
+        {
+          "id": "A",
+          "text": "ほとんど当てはまらない",
+          "scores": {
+            "D01": -2
+          },
+          "primary_code": "D01",
+          "comparison_skill": null,
+          "missing": false
+        },
+        {
+          "id": "NA",
+          "text": "分からない",
+          "scores": {},
+          "primary_code": null,
+          "comparison_skill": null,
+          "missing": true
+        }
+      ],
+      "option_shuffle": false,
+      "legacy_reference_ids": [],
+      "legacy_reference_status": "新規・旧回答なし"
+    },
+    {
+      "id": "Q34",
+      "format": "段階評価型",
+      "response_mode": "scale",
+      "prompt": "大切な人が自信をなくしたとき、すぐに解決策を出すより、その人自身が答えを見つけられるように話を聞きたい。",
+      "theme": "静かな傾聴・自己決定の支援。Q33の成果動機に対して支援方法。忍耐や相手との関係にも左右される。",
+      "options": [
+        {
+          "id": "E",
+          "text": "よく当てはまる",
+          "scores": {
+            "D01": 3
+          },
+          "primary_code": "D01",
+          "comparison_skill": null,
+          "missing": false
+        },
+        {
+          "id": "D",
+          "text": "やや当てはまる",
+          "scores": {
+            "D01": 1.5
+          },
+          "primary_code": "D01",
+          "comparison_skill": null,
+          "missing": false
+        },
+        {
+          "id": "C",
+          "text": "どちらともいえない",
+          "scores": {
+            "D01": 0
+          },
+          "primary_code": "D01",
+          "comparison_skill": null,
+          "missing": false
+        },
+        {
+          "id": "B",
+          "text": "あまり当てはまらない",
+          "scores": {
+            "D01": -1
+          },
+          "primary_code": "D01",
+          "comparison_skill": null,
+          "missing": false
+        },
+        {
+          "id": "A",
+          "text": "ほとんど当てはまらない",
+          "scores": {
+            "D01": -2
+          },
+          "primary_code": "D01",
+          "comparison_skill": null,
+          "missing": false
+        },
+        {
+          "id": "NA",
+          "text": "分からない",
+          "scores": {},
+          "primary_code": null,
+          "comparison_skill": null,
+          "missing": true
+        }
+      ],
+      "option_shuffle": false,
+      "legacy_reference_ids": [],
+      "legacy_reference_status": "新規・旧回答なし"
+    },
+    {
+      "id": "Q35",
+      "format": "段階評価型",
+      "response_mode": "scale",
+      "prompt": "相手の得意なことと自分の得意なことを組み合わせ、一人ではできないことを実現するのが好きだ。",
+      "theme": "相互補完の成果。CIの自己技能の組合せと区別。",
+      "options": [
+        {
+          "id": "E",
+          "text": "よく当てはまる",
+          "scores": {
+            "D04": 3
+          },
+          "primary_code": "D04",
+          "comparison_skill": null,
+          "missing": false
+        },
+        {
+          "id": "D",
+          "text": "やや当てはまる",
+          "scores": {
+            "D04": 1.5
+          },
+          "primary_code": "D04",
+          "comparison_skill": null,
+          "missing": false
+        },
+        {
+          "id": "C",
+          "text": "どちらともいえない",
+          "scores": {
+            "D04": 0
+          },
+          "primary_code": "D04",
+          "comparison_skill": null,
+          "missing": false
+        },
+        {
+          "id": "B",
+          "text": "あまり当てはまらない",
+          "scores": {
+            "D04": -1
+          },
+          "primary_code": "D04",
+          "comparison_skill": null,
+          "missing": false
+        },
+        {
+          "id": "A",
+          "text": "ほとんど当てはまらない",
+          "scores": {
+            "D04": -2
+          },
+          "primary_code": "D04",
+          "comparison_skill": null,
+          "missing": false
+        },
+        {
+          "id": "NA",
+          "text": "分からない",
+          "scores": {},
+          "primary_code": null,
+          "comparison_skill": null,
+          "missing": true
+        }
+      ],
+      "option_shuffle": false,
+      "legacy_reference_ids": [],
+      "legacy_reference_status": "新規・旧回答なし"
+    },
+    {
+      "id": "Q36",
+      "format": "段階評価型",
+      "response_mode": "scale",
+      "prompt": "誰かの得意なことをもっと活かすために、自分はどんな役割を担えるか考えるのが好きだ。",
+      "theme": "相手の能力を広げる役割選び。Q35の対等な協働と異なる。自己犠牲や社交性は問わない。",
+      "options": [
+        {
+          "id": "E",
+          "text": "よく当てはまる",
+          "scores": {
+            "D04": 3
+          },
+          "primary_code": "D04",
+          "comparison_skill": null,
+          "missing": false
+        },
+        {
+          "id": "D",
+          "text": "やや当てはまる",
+          "scores": {
+            "D04": 1.5
+          },
+          "primary_code": "D04",
+          "comparison_skill": null,
+          "missing": false
+        },
+        {
+          "id": "C",
+          "text": "どちらともいえない",
+          "scores": {
+            "D04": 0
+          },
+          "primary_code": "D04",
+          "comparison_skill": null,
+          "missing": false
+        },
+        {
+          "id": "B",
+          "text": "あまり当てはまらない",
+          "scores": {
+            "D04": -1
+          },
+          "primary_code": "D04",
+          "comparison_skill": null,
+          "missing": false
+        },
+        {
+          "id": "A",
+          "text": "ほとんど当てはまらない",
+          "scores": {
+            "D04": -2
+          },
+          "primary_code": "D04",
+          "comparison_skill": null,
+          "missing": false
+        },
+        {
+          "id": "NA",
+          "text": "分からない",
+          "scores": {},
+          "primary_code": null,
+          "comparison_skill": null,
+          "missing": true
+        }
+      ],
+      "option_shuffle": false,
+      "legacy_reference_ids": [],
+      "legacy_reference_status": "新規・旧回答なし"
+    },
+    {
+      "id": "Q37",
+      "format": "段階評価型",
+      "response_mode": "scale",
+      "prompt": "誰かと互いに刺激を受け合うことで、一人で取り組むとき以上に意欲が湧くことがある。",
+      "theme": "一対一でも成立する双方向の活性化。Q05は集団の意欲。",
+      "options": [
+        {
+          "id": "E",
+          "text": "よく当てはまる",
+          "scores": {
+            "D03": 3
+          },
+          "primary_code": "D03",
+          "comparison_skill": null,
+          "missing": false
+        },
+        {
+          "id": "D",
+          "text": "やや当てはまる",
+          "scores": {
+            "D03": 1.5
+          },
+          "primary_code": "D03",
+          "comparison_skill": null,
+          "missing": false
+        },
+        {
+          "id": "C",
+          "text": "どちらともいえない",
+          "scores": {
+            "D03": 0
+          },
+          "primary_code": "D03",
+          "comparison_skill": null,
+          "missing": false
+        },
+        {
+          "id": "B",
+          "text": "あまり当てはまらない",
+          "scores": {
+            "D03": -1
+          },
+          "primary_code": "D03",
+          "comparison_skill": null,
+          "missing": false
+        },
+        {
+          "id": "A",
+          "text": "ほとんど当てはまらない",
+          "scores": {
+            "D03": -2
+          },
+          "primary_code": "D03",
+          "comparison_skill": null,
+          "missing": false
+        },
+        {
+          "id": "NA",
+          "text": "分からない",
+          "scores": {},
+          "primary_code": null,
+          "comparison_skill": null,
+          "missing": true
+        }
+      ],
+      "option_shuffle": false,
+      "legacy_reference_ids": [],
+      "legacy_reference_status": "新規・旧回答なし"
+    },
+    {
+      "id": "Q38",
+      "format": "段階評価型",
+      "response_mode": "scale",
+      "prompt": "大切な人や物事に関する出来事によって、他のことに取り組む意欲まで大きく変わることがある。",
+      "theme": "内面の愛着による困難からの再始動。単なる継続・目的達成と区別。",
+      "options": [
+        {
+          "id": "E",
+          "text": "よく当てはまる",
+          "scores": {
+            "C01": 3
+          },
+          "primary_code": "C01",
+          "comparison_skill": null,
+          "missing": false
+        },
+        {
+          "id": "D",
+          "text": "やや当てはまる",
+          "scores": {
+            "C01": 1.5
+          },
+          "primary_code": "C01",
+          "comparison_skill": null,
+          "missing": false
+        },
+        {
+          "id": "C",
+          "text": "どちらともいえない",
+          "scores": {
+            "C01": 0
+          },
+          "primary_code": "C01",
+          "comparison_skill": null,
+          "missing": false
+        },
+        {
+          "id": "B",
+          "text": "あまり当てはまらない",
+          "scores": {
+            "C01": -1
+          },
+          "primary_code": "C01",
+          "comparison_skill": null,
+          "missing": false
+        },
+        {
+          "id": "A",
+          "text": "ほとんど当てはまらない",
+          "scores": {
+            "C01": -2
+          },
+          "primary_code": "C01",
+          "comparison_skill": null,
+          "missing": false
+        },
+        {
+          "id": "NA",
+          "text": "分からない",
+          "scores": {},
+          "primary_code": null,
+          "comparison_skill": null,
+          "missing": true
+        }
+      ],
+      "option_shuffle": false,
+      "legacy_reference_ids": [],
+      "legacy_reference_status": "新規・旧回答なし"
     }
   ],
   "axes": {
@@ -4118,7 +4800,7 @@ globalThis.RareSkillScoredBank = {
     },
     "C01": {
       "name": "感情駆動性",
-      "definition": "愛情、情熱、憧れなどの感情が自身の意欲や行動力に結びつく"
+      "definition": "愛情、情熱、憧れ、執着などの強い感情が、自身の意欲や行動力に大きな影響を与える傾向。"
     },
     "C02": {
       "name": "信念・目的重視",
@@ -4238,16 +4920,16 @@ globalThis.RareSkillScoredBank = {
     }
   },
   "scoring": {
-    "version": "2.0-beta.3",
-    "model_id": "v2.0-beta.3_multi_rank50_cap_SDmargin1",
-    "status": "review_candidate_not_empirically_validated",
+    "version": "2.0-beta.11",
+    "model_id": "D2",
+    "status": "D2・第12回B案",
     "authority": "このJSONのscoringとquestionsを採点の正本とする。旧版scoringを流用しない。04仕様書と参照実装で詳細を定義。",
-    "source_question_bank": "03_question_bank_v2.0.json",
-    "source_question_bank_sha256": "503c939b6f0160cdeeed785fbd5adbc8f113c47a81c750d010ffb35baba24d2b",
+    "source_question_bank": "question-bank.ui.json",
+    "source_question_bank_sha256": "b7b0e92746e1c4247985c076a276aae403ca899dfc73d59e77bfb4af7f899a8a",
     "input": {
-      "expected_question_count": 32,
+      "expected_question_count": 38,
       "format_counts": {
-        "scale": 14,
+        "scale": 20,
         "single": 12,
         "rank": 6
       },
@@ -4304,11 +4986,13 @@ globalThis.RareSkillScoredBank = {
         "A02": {
           "direct_question_ids": [
             "Q08",
+            "Q13",
             "Q14",
             "Q16"
           ],
           "scored_question_ids": [
             "Q08",
+            "Q13",
             "Q14",
             "Q16"
           ]
@@ -4441,13 +5125,15 @@ globalThis.RareSkillScoredBank = {
             "Q20",
             "Q21",
             "Q23",
-            "Q29"
+            "Q29",
+            "Q38"
           ],
           "scored_question_ids": [
             "Q20",
             "Q21",
             "Q23",
-            "Q29"
+            "Q29",
+            "Q38"
           ]
         },
         "C02": {
@@ -4513,7 +5199,9 @@ globalThis.RareSkillScoredBank = {
             "Q22",
             "Q24",
             "Q25",
-            "Q27"
+            "Q27",
+            "Q33",
+            "Q34"
           ],
           "scored_question_ids": [
             "Q15",
@@ -4522,7 +5210,9 @@ globalThis.RareSkillScoredBank = {
             "Q22",
             "Q24",
             "Q25",
-            "Q27"
+            "Q27",
+            "Q33",
+            "Q34"
           ]
         },
         "D02": {
@@ -4551,7 +5241,8 @@ globalThis.RareSkillScoredBank = {
             "Q22",
             "Q23",
             "Q25",
-            "Q27"
+            "Q27",
+            "Q37"
           ],
           "scored_question_ids": [
             "Q05",
@@ -4560,7 +5251,8 @@ globalThis.RareSkillScoredBank = {
             "Q22",
             "Q23",
             "Q25",
-            "Q27"
+            "Q27",
+            "Q37"
           ]
         },
         "D04": {
@@ -4571,7 +5263,9 @@ globalThis.RareSkillScoredBank = {
             "Q22",
             "Q24",
             "Q26",
-            "Q30"
+            "Q30",
+            "Q35",
+            "Q36"
           ],
           "scored_question_ids": [
             "Q15",
@@ -4580,7 +5274,9 @@ globalThis.RareSkillScoredBank = {
             "Q22",
             "Q24",
             "Q26",
-            "Q30"
+            "Q30",
+            "Q35",
+            "Q36"
           ]
         },
         "D05": {
@@ -5598,4 +6294,95 @@ globalThis.RareSkillScoredBank = {
       "retain_existing_result_text": true
     }
   }
+};
+
+globalThis.RareSkillDisplay = {
+  "screens": [
+    [
+      "Q01",
+      "Q02",
+      "Q03",
+      "Q04",
+      "Q05",
+      "Q06"
+    ],
+    [
+      "Q07",
+      "Q08",
+      "Q09",
+      "Q10",
+      "Q11",
+      "Q12"
+    ],
+    [
+      "Q13"
+    ],
+    [
+      "Q14"
+    ],
+    [
+      "Q15"
+    ],
+    [
+      "Q16"
+    ],
+    [
+      "Q17"
+    ],
+    [
+      "Q18"
+    ],
+    [
+      "Q19"
+    ],
+    [
+      "Q20"
+    ],
+    [
+      "Q21"
+    ],
+    [
+      "Q22"
+    ],
+    [
+      "Q23"
+    ],
+    [
+      "Q24"
+    ],
+    [
+      "Q25"
+    ],
+    [
+      "Q26"
+    ],
+    [
+      "Q27"
+    ],
+    [
+      "Q28"
+    ],
+    [
+      "Q29"
+    ],
+    [
+      "Q30"
+    ],
+    [
+      "Q31",
+      "Q32",
+      "Q33",
+      "Q34"
+    ],
+    [
+      "Q35",
+      "Q36",
+      "Q37",
+      "Q38"
+    ]
+  ],
+  "initial": "unselected",
+  "progress": "screen_and_item_separate",
+  "answer_unit": "question_id",
+  "editable": true
 };

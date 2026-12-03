@@ -191,3 +191,14 @@ progress::-moz-progress-bar { background: #f9c1d5; }
 .feedback { margin-top: 2rem; border-top: 1px solid var(--line, #ccc); padding-top: 1rem; }
 .feedback h2 { font-size: 1.05rem; margin-bottom: .5rem; }
 .feedback a.button { display: inline-flex; align-items: center; text-decoration: none; color: inherit; }
+
+.scale-item { border-top: 1px solid var(--line); padding-block: 1rem; }
+.scale-item h2 { margin: 0 0 .7rem; font-size: 1.05rem; line-height: 1.65; }
+.scale-options { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 9rem), 1fr)); gap: .45rem; }
+.scale-options .choice { justify-content: center; text-align: center; }
+.scale-item .subtle { min-height: 44px; }
+.scale-item .subtle[aria-pressed="true"] { color: var(--rose); font-weight: bold; }
+
+@media (max-width: 620px) {
+  .scale-options { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}

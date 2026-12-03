@@ -4,18 +4,23 @@
   const storageButton = document.querySelector('#storage');
   const bank = globalThis.RareSkillBank;
   const scoredBank = globalThis.RareSkillScoredBank;
+  const { VERSION, MODEL } = globalThis.RareSkillScoring;
   const config = scoredBank.scoring;
   const reviewMode = new URLSearchParams(globalThis.location?.search).get('review') === '1';
   const descriptions = globalThis.RareSkillDescriptions;
   const legacyStorageKey = 'assault-lily:rare-skill-quiz';
-  const storageKey = legacyStorageKey + ':' + bank?.version;
+  const storageKey = legacyStorageKey + ':' + VERSION;
   const SHARE_URL = 'https://ankonyan.github.io/rare-skill-diagnosis/';
   const FORM_URL = 'https://docs.google.com/forms/d/e/1FAIpQLSeKQcZRsGJI8rZfbFpFSv-HrZuaSi8ru6CS9Tnc51PySn9bNA/viewform';
   const shareCards = globalThis.RareSkillShareCards || {};
   let shareNote = '';
   const total = bank?.questions.length;
+  const screens = globalThis.RareSkillDisplay.screens;
+  const screenCount = screens.length;
+  const byId = new Map(bank.questions.map(q => [q.id, q]));
+  const screenIndex = new Map(screens.flatMap((ids, i) => ids.map(id => [id, i])));
   const DEMO_ANSWERS = Object.fromEntries(
-    'C D C D C D C C C D C C E AE A BF DA D A B AC B DC B F A B CA D D C C'
+    'C D C D C D C C C D C C E AE A BF DA D A B AC B DC B F A B CA D D C C C C C C C C'
       .split(' ').map((value, i) => [bank.questions[i].id, value.length === 2 ? [...value] : value]));
   const labels = {
     clear: '明確な適性', first: '第一候補', weak: '最も近い候補（適性の根拠は弱め）',
@@ -48,23 +53,26 @@
   let demoMode = false; // テスト用デモ表示（?demo=1 / #demo）かどうか
   let demoEntry = null; // デモ表示専用のメモリ上エントリ（履歴には保存しない）
   let shownAt = null;
-  let shownQid = null;
+  let shownIds = null;
 
   function trackLeave() {
-    if (shownQid == null || !state || !state.timing) { shownAt = null; shownQid = null; return; }
-    if (shownAt != null) {
+    if (shownIds && shownAt != null) {
       const elapsed = Math.max(0, Math.round(performance.now() - shownAt));
-      state.timing.per_question_ms[shownQid] = (state.timing.per_question_ms[shownQid] ?? 0) + elapsed;
+      state.timing.elapsed_ms = (state.timing.elapsed_ms ?? 0) + elapsed;
+      if (shownIds.length === 1) {
+        const id = shownIds[0];
+        state.timing.per_question_ms[id] = (state.timing.per_question_ms[id] ?? 0) + elapsed;
+      }
     }
-    shownAt = null;
-    shownQid = null;
+    shownIds = shownAt = null;
   }
 
   function trackEnter() {
-    if (page !== 'question' || !state || !state.timing) return;
-    shownQid = bank.questions[state.index].id;
+    shownIds = screens[state.index];
     shownAt = performance.now();
-    state.timing.per_question_visits[shownQid] = (state.timing.per_question_visits[shownQid] ?? 0) + 1;
+    for (const id of shownIds) {
+      state.timing.per_question_visits[id] = (state.timing.per_question_visits[id] ?? 0) + 1;
+    }
   }
 
   function h(tag, attributes = {}, ...children) {
@@ -111,8 +119,8 @@
   // デモ表示専用のメモリ上の状態。本物の保存データは読みも書きもしない
   function buildDemoState() {
     return {
-      version: bank.version, model: config.model_id, page: 'result',
-      index: total - 1, reached: total - 1, answers: { ...DEMO_ANSWERS },
+      version: VERSION, model: MODEL, page: 'result',
+      index: screenCount - 1, reached: screenCount - 1, answers: { ...DEMO_ANSWERS },
       orders: Object.fromEntries(bank.questions.map(q => [q.id, q.options.map(o => o.id)])),
       started_at: null,
       timing: { per_question_ms: {}, per_question_visits: {} },
@@ -132,12 +140,12 @@
     if (!raw) return null;
     try {
       const record = JSON.parse(raw);
-      if (record.version !== bank.version || record.model !== config.model_id
+      if (record.version !== VERSION || record.model !== MODEL
         || !['question', 'review', 'result'].includes(record.page)
         || !Number.isInteger(record.index) || !Number.isInteger(record.reached)
-        || (record.editing && (record.page !== 'question' || record.reached !== total - 1))
-        || record.index < 0 || record.index > record.reached || record.reached >= total
-        || (record.page !== 'question' && record.reached !== total - 1)
+        || (record.editing && (record.page !== 'question' || record.reached !== screenCount - 1))
+        || record.index < 0 || record.index > record.reached || record.reached >= screenCount
+        || (record.page !== 'question' && record.reached !== screenCount - 1)
         || !bank.questions.every(q => validOrder(q, record.orders?.[q.id]))) throw new Error();
       record.timing ??= { per_question_ms: {}, per_question_visits: {} };
       record.timing.per_question_ms ??= {};
@@ -145,7 +153,7 @@
       record.started_at ??= null;
       record.logged_hash ??= null;
       scorer.normalize(record.answers);
-      if (bank.questions.slice(record.reached + 1).some(q => Object.hasOwn(record.answers, q.id))) throw new Error();
+      if (screens.slice(record.reached + 1).flat().some(id => Object.hasOwn(record.answers, id))) throw new Error();
       saved = true;
       return record;
     } catch {
@@ -236,7 +244,7 @@
     demoMode = false;
     demoEntry = null;
     state = {
-      version: bank.version, model: config.model_id, page: 'question',
+      version: VERSION, model: MODEL, page: 'question',
       index: 0, reached: 0, answers: {}, orders: Object.fromEntries(bank.questions.map(q => [q.id, makeOrder(q)])),
       started_at: new Date().toISOString(),
       timing: { per_question_ms: {}, per_question_visits: {} },
@@ -251,6 +259,7 @@
 
   function navigate(next) {
     trackLeave();
+    if (next === 'start') save();
     page = next;
     error = '';
     shareNote = '';
@@ -261,8 +270,7 @@
     render();
   }
 
-  function setAnswer(value, buttonId) {
-    const id = bank.questions[state.index].id;
+  function setAnswer(id, value, buttonId) {
     state.answers[id] = value;
     error = '';
     save();
@@ -272,15 +280,20 @@
   }
 
   function advance(skip) {
-    const q = bank.questions[state.index];
-    if (skip) state.answers[q.id] = null;
-    if (!Object.hasOwn(state.answers, q.id)) {
-      error = '選択肢を選ぶか、「スキップ」を押してください。';
+    const ids = screens[state.index];
+    if (skip) {
+      for (const id of ids) {
+        if (ids.length === 1 || !Object.hasOwn(state.answers, id)) state.answers[id] = null;
+      }
+    }
+    const pending = ids.filter(id => !Object.hasOwn(state.answers, id));
+    if (pending.length) {
+      error = pending.join('・') + ' の回答を選ぶか、スキップしてください。';
       render({ focus: false });
       document.querySelector('#answer-error')?.focus();
       return;
     }
-    if (editing || state.index === total - 1) {
+    if (editing || state.index === screenCount - 1) {
       editing = false;
       navigate('review');
       return;
@@ -308,6 +321,13 @@
       h('div', { class: 'changelog' },
         h('p', {}, '更新履歴'),
         h('ul', {},
+          h('li', {}, h('strong', {}, 'Ver.2.0-beta.11'),
+            h('ul', {},
+              h('li', {}, '判定アルゴリズムを見直し、回答をスキップした場合や、該当する選択肢がない場合の判定処理を改善しました。'),
+              h('li', {}, '各レアスキルの特性をより適切に判定できるよう、質問・選択肢の見直しと追加を行いました。'),
+              h('li', {}, '質問数を32問から38問に変更しました。'),
+              h('li', {}, '5段階評価型の質問をまとめて表示し、回答画面数を32画面から22画面に削減しました。')),
+            h('p', {}, '判定方法や質問内容の変更に伴い、以前とは異なる診断結果になる場合があります。')),
           h('li', {}, '2.0-beta.6：一部の質問文・選択肢の文面と、段階評価の選択肢の並び順を改善しました。'),
           h('li', {}, '2.0-beta.5：テスタメントに関する選択肢の文面を改善しました。'),
           h('li', {}, '2.0-beta.4：セイクリッドドミネーターの覚醒条件を調整しました。'),
@@ -320,13 +340,27 @@
         ['one', 'two', 'three', 'four'].map(s => h('i', { class: 'spark ' + s }))));
   }
 
-  function questionView() {
-    const q = bank.questions[state.index];
+  function scaleItem(q) {
+    const current = state.answers[q.id];
+    const promptId = 'prompt-' + q.id;
+    return h('section', { class: 'scale-item', 'aria-labelledby': promptId },
+      h('h2', { id: promptId, tabindex: '-1' }, q.id + '　' + q.prompt),
+      h('div', { class: 'scale-options', role: 'group', 'aria-labelledby': promptId },
+        q.options.map(option => {
+          const id = q.id + '-' + option.id;
+          return button(option.text, () => setAnswer(q.id, option.id, id),
+            { id, class: 'choice', 'aria-pressed': String(current === option.id) });
+        })),
+      button(current === null ? 'スキップ済み' : 'この問をスキップ',
+        () => setAnswer(q.id, null, q.id + '-skip'),
+        { id: q.id + '-skip', class: 'subtle', 'aria-pressed': String(current === null) }));
+  }
+
+  function singleItem(q) {
     const ranked = q.response_mode === globalThis.RareSkillScoring.RANK;
     const current = state.answers[q.id];
     const selected = Array.isArray(current) ? current : current == null ? [] : [current];
     const usable = selected.filter(id => !exceptions(q).includes(id));
-    const counts = scorer.normalize(state.answers);
     const choice = (option, rank = 0) => {
       const { id, text, missing } = option;
       const controlId = (rank === 1 ? 'second-' : 'option-') + id;
@@ -335,41 +369,55 @@
         h('span', { class: 'choice-state', 'aria-hidden': 'true' }, active ? '✓' : ''),
         h('span', { class: 'choice-label' }, text),
       ], () => {
-        if (!ranked || missing) setAnswer(id, controlId);
-        else if (rank === 1) setAnswer(active ? [usable[0]] : [usable[0], id], controlId);
-        else setAnswer(usable[1] && usable[1] !== id ? [id, usable[1]] : [id], controlId);
+        if (!ranked || missing) setAnswer(q.id, id, controlId);
+        else if (rank === 1) setAnswer(q.id, active ? [usable[0]] : [usable[0], id], controlId);
+        else setAnswer(q.id, usable[1] && usable[1] !== id ? [id, usable[1]] : [id], controlId);
       }, {
         id: controlId, class: 'choice', 'aria-pressed': String(active),
         disabled: rank === 1 && (!usable.length || usable[0] === id),
       });
     };
     const substantive = q.options.filter(o => !o.missing);
+    return [
+      h('p', { class: 'kicker' }, q.format),
+      heading(q.prompt),
+      ranked
+        ? h('p', { class: 'hint hint-ranked', id: 'answer-hint' },
+            h('strong', {}, 'この質問は2つまで選べます。'),
+            '一番近いものを第一に、次に近いものがあれば第二にも選んでください（第二は選ばなくても大丈夫です）。')
+        : h('p', { class: 'hint', id: 'answer-hint' }, '普段の自分に最も近いものを1つ選んでください。'),
+      ranked ? h('h2', { id: 'first-rank' }, '第1希望') : null,
+      h('div', { class: 'options', role: 'group', 'aria-labelledby': ranked ? 'first-rank' : 'page-heading',
+        'aria-describedby': 'answer-hint' }, substantive.map(option => choice(option))),
+      ranked && usable.length ? [
+        h('h2', { id: 'second-rank' }, '第2希望（任意）'),
+        h('div', { class: 'options', role: 'group', 'aria-labelledby': 'second-rank' },
+          substantive.map(option => choice(option, 1))),
+        usable.length === 2 ? h('div', { class: 'ranks' },
+          button('第一と第二を入れ替える', () => setAnswer(q.id, [usable[1], usable[0]], 'swap'), { id: 'swap', class: 'subtle' }),
+          button('第二を取り消す', () => setAnswer(q.id, [usable[0]], 'option-' + usable[0]), { class: 'subtle' })) : null,
+      ] : null,
+      h('div', { class: 'options exceptions', role: 'group', 'aria-label': '補足選択肢' },
+        q.options.filter(o => o.missing).map(option => choice(option))),
+    ];
+  }
+
+  function questionView() {
+    const ids = screens[state.index];
+    const grouped = ids.length > 1;
+    const counts = scorer.normalize(state.answers);
     return h('section', { class: 'flow' },
       h('div', { class: 'progress-copy' },
-        h('strong', {}, (state.index + 1) + ' / ' + total + ' 問'),
-        h('span', {}, '有効回答 ' + counts.responses.size + ' 問')),
-      h('progress', { max: total, value: state.index + 1, 'aria-label': '現在の問題位置' }),
+        h('strong', {}, (state.index + 1) + ' / ' + screenCount + ' 画面'),
+        h('span', {}, '回答済み ' + Object.values(state.answers).filter(v => v != null).length
+          + ' / ' + total + ' 問（有効 ' + counts.responses.size + ' 問）')),
+      h('progress', { max: screenCount, value: state.index + 1, 'aria-label': '現在の画面位置' }),
       h('div', { class: 'panel question' },
-        h('p', { class: 'kicker' }, q.format),
-        heading(q.prompt),
-        ranked
-          ? h('p', { class: 'hint hint-ranked', id: 'answer-hint' },
-              h('strong', {}, 'この質問は2つまで選べます。'),
-              '一番近いものを第一に、次に近いものがあれば第二にも選んでください（第二は選ばなくても大丈夫です）。')
-          : h('p', { class: 'hint', id: 'answer-hint' }, '普段の自分に最も近いものを1つ選んでください。'),
-        ranked ? h('h2', { id: 'first-rank' }, '第1希望') : null,
-        h('div', { class: 'options', role: 'group', 'aria-labelledby': ranked ? 'first-rank' : 'page-heading',
-          'aria-describedby': 'answer-hint' }, substantive.map(option => choice(option))),
-        ranked && usable.length ? [
-          h('h2', { id: 'second-rank' }, '第2希望（任意）'),
-          h('div', { class: 'options', role: 'group', 'aria-labelledby': 'second-rank' },
-            substantive.map(option => choice(option, 1))),
-          usable.length === 2 ? h('div', { class: 'ranks' },
-            button('第一と第二を入れ替える', () => setAnswer([usable[1], usable[0]], 'swap'), { id: 'swap', class: 'subtle' }),
-            button('第二を取り消す', () => setAnswer([usable[0]], 'option-' + usable[0]), { class: 'subtle' })) : null,
-        ] : null,
-        h('div', { class: 'options exceptions', role: 'group', 'aria-label': '補足選択肢' },
-          q.options.filter(o => o.missing).map(option => choice(option))),
+        grouped ? [
+          heading(ids[0] + '～' + ids.at(-1) + '　段階評価'),
+          h('p', { class: 'hint' }, bank.respondent_instructions.scale),
+          ids.map(id => scaleItem(byId.get(id))),
+        ] : singleItem(byId.get(ids[0])),
         error ? h('p', { class: 'error', id: 'answer-error', role: 'alert', tabindex: '-1' }, error) : null,
         h('div', { class: 'actions question-nav' },
           button(editing ? '確認に戻る' : '戻る', () => {
@@ -381,8 +429,8 @@
               navigate('question');
             }
           }, { disabled: !editing && state.index === 0 }),
-          h('div', {}, button('スキップ', () => advance(true)),
-            button(editing ? '確認へ' : state.index === total - 1 ? '回答を確認' : '次へ',
+          h('div', {}, button(grouped ? '未回答をスキップして進む' : 'スキップ', () => advance(true)),
+            button(editing ? '確認へ' : state.index === screenCount - 1 ? '回答を確認' : '次へ',
               () => advance(false), { class: 'button primary' }))),
         toTopRow()));
   }
@@ -398,17 +446,19 @@
       h('p', { class: 'result-caption' }, ['NA', 'EQ', 'OTHER']
         .map(id => missingLabels[id] + ' ' + missing[id] + '問').join(' ／ ')),
       h('details', {}, h('summary', {}, '質問を選んで見直す'),
-        h('ol', { class: 'review-list' }, bank.questions.map((q, index) => {
+        h('ol', { class: 'review-list' }, bank.questions.map(q => {
           const answer = state.answers[q.id];
-          const status = answer == null ? missingLabels.skip : missingLabels[[answer].flat()[0]] ? '補足回答' : '回答済み';
+          const status = answer == null ? missingLabels.skip
+            : [answer].flat().map(id => q.options.find(option => option.id === id).text).join(' ／ ');
           return h('li', {}, button(q.id + ' ' + status, () => {
-            state.index = index;
+            state.index = screenIndex.get(q.id);
             editing = true;
             navigate('question');
+            document.getElementById('prompt-' + q.id)?.focus();
           }));
         }))),
       actions(button('最後の問題に戻る', () => {
-        state.index = total - 1;
+        state.index = screenCount - 1;
         navigate('question');
       }), button('診断結果を見る', () => {
         try {
@@ -427,9 +477,13 @@
   const fit = (diagnosis, id) => diagnosis.skills[id].S.toFixed(config.result_policy.display_rounding_decimals) + ' / 100 点';
 
   function resultView() {
+    const topUrl = new URL(location.href);
+    topUrl.searchParams.delete('demo');
+    topUrl.hash = '';
     const d = scorer.score(state.answers);
     maybeLog(d);
     const hold = !d.result.length;
+    const provisionalOnly = hold && d.provisional_candidates.length > 0;
     const isAwakened = d.sd_status === 'awakened';
     const isTie = d.confidence === 'tie';
     const label = labels[d.confidence];
@@ -439,9 +493,12 @@
     return h('section', { class: 'flow panel' },
       demoMode ? h('p', { class: 'notice' }, 'テスト表示（デモ回答の結果です）') : null,
       hold ? null : h('p', { class: 'kicker' }, label),
-      heading(ids.length === 1 ? skillName(ids[0]) : isTie ? '同等のレアスキル候補' : '判定保留'),
+      heading(ids.length === 1 ? skillName(ids[0]) : isTie ? '同等のレアスキル候補' : provisionalOnly ? '暫定候補' : '判定保留'),
       h('p', { class: 'result-caption' }, '有効回答 ' + d.valid_count + ' / ' + total + ' 問'),
-      hold ? h('p', { class: 'notice' }, d.confidence === 'insufficient_answers'
+      provisionalOnly ? [
+        h('p', { class: 'notice' }, '回答から関連する傾向は見られましたが、判定に必要な測定が不足しているため、覚醒するレアスキルは確定できません。'),
+        h('ul', {}, d.provisional_candidates.map(id => h('li', {}, skillName(id)))),
+      ] : hold ? h('p', { class: 'notice' }, d.confidence === 'insufficient_answers'
         ? '有効回答が不足しています。判定には ' + config.normal_candidate.min_valid_answers + ' 問以上の有効回答が必要です。'
         : '今回の回答では候補を確定するための根拠が十分に揃いませんでした。気になる質問があれば、回答確認から見直せます。') : null,
       ids.length ? h('div', { class: 'result-cards' }, ids.map(id => {
@@ -459,7 +516,13 @@
       showScore && ids.length ? h('p', { class: 'result-caption' }, '適合度は回答との相性を表す点数です。実際の覚醒確率とは異なります。') : null,
       showScore && d.comparison_override ? h('p', { class: 'notice' }, '候補の点差が小さいため、回答で優先した行動の違いをもとに判定しました。') : null,
       actions(button('回答を見直す', () => navigate('review')), restartActions('もう一度診断する')),
-      sharePanel(ids, isAwakened, isTie), surveyPanel(ids), reviewMode ? resultLogPanel() : null);
+      sharePanel(ids, isAwakened, isTie), surveyPanel(ids), reviewMode ? resultLogPanel() : null,
+      h('div', { class: 'to-top' },
+        h('a', { class: 'subtle', href: topUrl.href, onClick: event => {
+          if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+          event.preventDefault();
+          navigate('start');
+        } }, 'トップへ戻る')));
   }
 
   // --- 結果の共有（カード画像の保存・Xシェア） ---
@@ -527,7 +590,7 @@
     if (!Log || !state) return;
     try {
       const entry = Log.buildEntry({
-        bank: scoredBank, answers: state.answers, orders: state.orders, diagnosis: d,
+        screenCount, elapsedMs: state.timing?.elapsed_ms, bank: scoredBank, answers: state.answers, orders: state.orders, diagnosis: d,
         startedAt: state.started_at ?? null,
         completedAt: new Date().toISOString(),
         perQuestionMs: state.timing?.per_question_ms ?? {},
@@ -558,7 +621,7 @@
     if (!Log || demoEntry) return;
     try {
       demoEntry = Log.buildEntry({
-        bank: scoredBank, answers: state.answers, orders: state.orders, diagnosis: d,
+        screenCount, elapsedMs: state.timing?.elapsed_ms, bank: scoredBank, answers: state.answers, orders: state.orders, diagnosis: d,
         startedAt: null,
         completedAt: new Date().toISOString(),
         perQuestionMs: {},
@@ -581,7 +644,9 @@
     } catch { entry = latestEntry; }
     const slim = {
       quiz: 'rare-skill-diagnosis',
-      version: bank.version,
+      version: VERSION,
+      question_count: total,
+      screen_count: screenCount,
       result: ids,
       result_names: ids.map(skillName),
       answers: entry ? entry.answers : [],
@@ -706,10 +771,7 @@
       if (!jsonPanel) return;
       jsonPanel.copyNote = ok
         ? 'コピーしました。メモアプリやファイルに貼り付けて保存してください。'
-        : canShareJSON()
-          // 長押しメニュー自体が出ない環境では「そのままコピーして」は誤案内になるため、共有への案内を優先する
-          ? '自動でコピーできませんでした。「共有する」ボタンから、メモアプリなどに送って保存してください。'
-          : '自動でコピーできませんでした。テキスト全体が選択されています。そのままコピーしてください（長押し→コピー、または Ctrl+C）。';
+        : '自動でコピーできませんでした。テキスト全体が選択されています。そのままコピーしてください（長押し→コピー、または Ctrl+C）。';
       render({ focus: false });
       // 再描画でテキストエリアが作り直されるため、選択は描画後に行う。
       // （以前は描画前の要素を選択していたので、注記と実際の選択状態が食い違っていた）
@@ -760,7 +822,7 @@
 
   function rescoreEntry(e) {
     try {
-      if (e.app.quiz_version !== bank.version) throw new Error('Incompatible quiz version');
+      if (e.app.quiz_version !== VERSION) throw new Error('Incompatible quiz version');
       const d = scorer.score(Log.answersToObject(e));
       rescorePanel = {
         id: e.log_id, ok: true,
@@ -771,7 +833,7 @@
         nowTop: d.score_order.slice(0, 3)
           .map(id => skillName(id) + ' ' + d.skills[id].S.toFixed(config.result_policy.display_rounding_decimals)).join(' ／ '),
         nowSd: d.sd_status,
-        sameModel: e.app.model_id === config.model_id && e.app.quiz_version === bank.version,
+        sameModel: e.app.model_id === MODEL && e.app.quiz_version === VERSION,
       };
     } catch {
       rescorePanel = { id: e.log_id, ok: false, message: '再採点できませんでした（質問構成が異なる可能性があります）。' };
@@ -866,7 +928,7 @@
 
   try {
     scorer = globalThis.RareSkillScoring.createScorer(scoredBank);
-    document.querySelector('.edition').textContent = '試験版 ' + bank.version;
+    document.querySelector('.edition').textContent = '試験版 ' + VERSION;
     demoMode = detectDemoMode();
     if (demoMode) {
       // デモ表示: 本物の保存データは読み込まず、デモ状態で結果画面を直接開く

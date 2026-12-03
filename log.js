@@ -2,7 +2,7 @@
   'use strict';
   // 回答ログ（端末内）モジュール。設計: proposal-work/log-and-chatgpt.md §2
   // 途中経過とは別キー・別ライフサイクル。版をまたぐ固定キーに保存する。
-  const KEY = 'assault-lily:rare-skill-quiz:2.0-beta.6:log:v2';
+  const KEY = 'assault-lily:rare-skill-quiz:2.0-beta.11:log:v2';
   const SCHEMA_VERSION = 2;
   const MAX_ENTRIES = 30;
   const MAX_BYTES = 1024 * 1024; // 1MB
@@ -126,7 +126,7 @@
     const canonical = {};
     for (const q of bank.questions) canonical[q.id] = Object.hasOwn(answers, q.id) ? answers[q.id] : null;
     const answersHash = stableHash(JSON.stringify({
-      v: bank.version, m: bank.scoring.model_id, a: canonical,
+      v: diagnosis.version, m: diagnosis.model, a: canonical,
     }));
     const perQuestionMs = ctx.perQuestionMs ?? {};
     const totalMs = Object.values(perQuestionMs).reduce((sum, ms) => sum + ms, 0);
@@ -137,13 +137,15 @@
       created_at: ctx.startedAt ?? completedAt,
       completed_at: completedAt,
       app: {
-        quiz_version: bank.version,
-        model_id: bank.scoring.model_id,
+        quiz_version: diagnosis.version,
+        source_bank_version: diagnosis.source_bank_version,
+        model_id: diagnosis.model,
         question_count: bank.questions.length,
+        screen_count: ctx.screenCount,
       },
       answers_hash: answersHash,
       duration: {
-        total_ms: Math.round(totalMs),
+        total_ms: Math.round(ctx.elapsedMs ?? totalMs),
         per_question_ms: { ...perQuestionMs },
         per_question_visits: { ...(ctx.perQuestionVisits ?? {}) },
       },
@@ -162,6 +164,7 @@
       },
       result: {
         skill_ids: [...diagnosis.result],
+        provisional_candidates: [...diagnosis.provisional_candidates],
         confidence: diagnosis.confidence,
         is_awakened: diagnosis.sd_status === 'awakened',
         raw_top: diagnosis.raw_top,

@@ -1,5 +1,7 @@
 (function (root) {
   'use strict';
+  const VERSION = '2.0-beta.11';
+  const MODEL = 'D2';
   const RANK = 'rank';
   const sum = values => values.reduce((a, b) => a + b, 0);
   const clip = value => Math.max(0, Math.min(100, value));
@@ -30,6 +32,27 @@
     const legalCache = new Map();
     const boundsCache = new Map();
     const capCache = new Map();
+
+    const directBySkill = {};
+    for (const [skill, config] of Object.entries(cfg.skills)) {
+      const core = Object.entries(config.core_weights_percent);
+      const required = [config.required_confirmed_composite, config.required_strong_support_code].filter(Boolean);
+      if (!core.length || required.some(code => !Object.hasOwn(config.core_weights_percent, code))) {
+        throw new Error('Invalid core configuration: ' + skill);
+      }
+      directBySkill[skill] = {};
+      for (const [code, weight] of core) {
+        const direct = cfg.axis_scoring.opportunities[code]?.direct_question_ids;
+        const limit = cfg.core_question_restrictions[skill]?.[code];
+        if (!codes.includes(code) || !Number.isFinite(weight) || weight <= 0 || !Array.isArray(direct)
+          || [...direct, ...(limit ?? [])].some(id => !questions.has(id))) {
+          throw new Error('Invalid core configuration: ' + skill + '/' + code);
+        }
+        const ids = [...new Set(direct.filter(id => !limit || limit.includes(id)))];
+        if (!ids.length) throw new Error('Empty core opportunities: ' + skill + '/' + code);
+        directBySkill[skill][code] = ids;
+      }
+    }
 
     function normalize(answers) {
       if (!answers || ![null, Object.prototype].includes(Object.getPrototypeOf(answers))) {
@@ -205,7 +228,37 @@
         if (required && !stats[required].strong_hits.length) reasons.push('required_strong:' + required);
         const composite = config.required_confirmed_composite;
         if (composite && composites[composite] !== 'confirmed') reasons.push('unconfirmed:' + composite);
-        const eligible = reasons.length === 0;
+        const measurements = {};
+        const union = new Set();
+        for (const [code] of core) {
+          const ids = directBySkill[skill][code].filter(id => valid.has(id));
+          ids.forEach(id => union.add(id));
+          const t = stats[code];
+          measurements[code] = { n: ids.length, N: t.total_direct, ratio: t.ratio, valid_direct_ids: ids };
+        }
+        const rate = weighted(core.map(([code, weight]) => [stats[code].ratio, weight]));
+        const measurement = [], support = reasons.filter(reason =>
+          reason === 'core_support' || reason === 'strong_core_support' || reason.startsWith('required_strong:'));
+        if (union.size < 3 || values.some(t => !t.valid_direct) || rate + eps < rules.min_direct_opportunity_ratio) {
+          measurement.push('core_coverage');
+        }
+        let evidence = null;
+        if (composite) {
+          const t = stats[composite];
+          const measured = t.valid_direct >= rules.min_valid_direct_opportunities_per_core_code;
+          const enoughHits = t.hits.length >= rules.composite_confirmed_min_direct;
+          const enoughStrong = t.strong_hits.length >= rules.composite_confirmed_min_first;
+          evidence = { code: composite, n: t.valid_direct, N: t.total_direct, ratio: t.ratio,
+            measurement_met: measured, support_met: enoughHits && enoughStrong, hits: t.hits, strong_hits: t.strong_hits };
+          if (!measured) measurement.push('composite_coverage:' + composite);
+          if (!enoughHits) support.push('composite_support:' + composite);
+          if (!enoughStrong) support.push('composite_strong:' + composite);
+        }
+        const state = !union.size ? 'unmeasured' : support.length
+          ? (measurement.length ? 'undetermined' : 'unsupported')
+          : (measurement.length ? 'provisional' : 'confirmed');
+        const exclusions = [...(valid.size < rules.min_valid_answers ? ['insufficient_answers'] : []), ...measurement, ...support];
+        const eligible = state === 'confirmed' && valid.size >= rules.min_valid_answers;
         const K = weighted(core.map(([code, weight]) => [stats[code].T, weight]));
         const Kmax = eligible ? maximumCore(skill, core, valid) : null;
         let Kprime = K;
@@ -218,7 +271,9 @@
         const H = observed + eps >= rules.min_aux_observed_weight_ratio * sum(aux.map(([, w]) => w)) ? weighted(aux) : null;
         const S = Kprime === null ? null : Kprime + 0.1 * Math.max(0, (H ?? Kprime) - Kprime);
         rows[skill] = {
-          eligible, reasons, K, Kmax, Kprime, H, S, core_hits: hits, strong_core_hits: strong,
+          eligible, reasons: exclusions, exclusions, baseline_reasons: reasons, state,
+          n: union.size, rate, measurement_met: !measurement.length, support_met: !support.length,
+          core_measurements: measurements, required_composite_evidence: evidence, K, Kmax, Kprime, H, S, core_hits: hits, strong_core_hits: strong,
           core_coverage: Object.fromEntries(Object.entries(stats).map(([code, t]) => [code, t.ratio])),
         };
       }
@@ -271,7 +326,9 @@
       const missingCounts = {};
       for (const reason of Object.values(missingById)) missingCounts[reason] = (missingCounts[reason] ?? 0) + 1;
       return {
-        version: bank.version, answers, valid_count: valid.size, missing_counts: missingCounts,
+        version: VERSION, source_bank_version: bank.version, model: MODEL,
+        provisional_candidates: Object.keys(rows).filter(s => valid.size >= rules.min_valid_answers && rows[s].state === 'provisional'),
+        answers, valid_count: valid.size, missing_counts: missingCounts,
         missing: missingById, axes, restricted_axes: restricted, composites, skills: rows,
         score_order: order, raw_top: raw, normal_top: top, comparison_override: override,
         comparison_votes: comparisonVotes, sd_conditions: conditions, sd_margin: margin,
@@ -283,7 +340,7 @@
     return { normalize, score };
   }
 
-  const api = { RANK, createScorer, chooseNormal };
+  const api = { VERSION, MODEL, RANK, createScorer, chooseNormal };
   if (typeof module === 'object' && module.exports) module.exports = api;
   else root.RareSkillScoring = api;
 })(globalThis);
