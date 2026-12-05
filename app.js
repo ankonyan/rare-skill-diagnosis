@@ -35,6 +35,7 @@
   let saved = false;
   let storageNote = '';
   let error = '';
+  let confirmSkip = null;
   // --- 回答ログ ---
   const Log = globalThis.RareSkillLog;
   let logNote = '';
@@ -262,6 +263,7 @@
     if (next === 'start') save();
     page = next;
     error = '';
+    confirmSkip = null;
     shareNote = '';
     jsonPanel = null;
     pendingRestart = false;
@@ -273,6 +275,7 @@
   function setAnswer(id, value, buttonId) {
     state.answers[id] = value;
     error = '';
+    confirmSkip = null;
     save();
     render({ focus: false });
     const control = document.getElementById(buttonId);
@@ -288,11 +291,12 @@
     }
     const pending = ids.filter(id => !Object.hasOwn(state.answers, id));
     if (pending.length) {
-      error = pending.join('・') + ' の回答を選ぶか、スキップしてください。';
+      confirmSkip = pending;
       render({ focus: false });
-      document.querySelector('#answer-error')?.focus();
+      document.querySelector('#skip-confirm')?.focus();
       return;
     }
+    confirmSkip = null;
     if (editing || state.index === screenCount - 1) {
       editing = false;
       navigate('review');
@@ -321,23 +325,25 @@
       h('div', { class: 'changelog' },
         h('p', {}, '今後の開発方針'),
         h('ul', {},
-          h('li', {}, '複数結果が出た場合の任意の追加診断（絞り込み機能）'),
           h('li', {}, '質問文・選択肢の改善'),
           h('li', {}, '診断結果の判定バランスの調整'))),
       h('div', { class: 'changelog' },
         h('p', {}, '更新履歴'),
         h('ul', {},
-          h('li', {}, h('strong', {}, 'Ver.2.0-beta.11'),
+          h('li', {}, '2.0-beta.12：診断結果の表示方式を変更し、メインの結果を1種類で表示するようにしました。僅差の同点の場合は同等候補として併記します。'),
+          h('li', {}, '2.0-beta.11',
             h('ul', {},
               h('li', {}, '判定アルゴリズムを見直し、回答をスキップした場合や、該当する選択肢がない場合の判定処理を改善しました。'),
               h('li', {}, '各レアスキルの特性をより適切に判定できるよう、質問・選択肢の見直しと追加を行いました。'),
               h('li', {}, '質問数を32問から38問に変更しました。'),
               h('li', {}, '5段階評価型の質問をまとめて表示し、回答画面数を32画面から22画面に削減しました。')),
-            h('p', {}, '判定方法や質問内容の変更に伴い、以前とは異なる診断結果になる場合があります。')),
-          h('li', {}, '2.0-beta.6：一部の質問文・選択肢の文面と、段階評価の選択肢の並び順を改善しました。'),
-          h('li', {}, '2.0-beta.5：テスタメントに関する選択肢の文面を改善しました。'),
-          h('li', {}, '2.0-beta.4：セイクリッドドミネーターの覚醒条件を調整しました。'),
-          h('li', {}, '2.0-beta.3：Ver.2.0（全32問）のβ版を公開しました。'))),
+            h('p', {}, '判定方法や質問内容の変更に伴い、以前とは異なる診断結果になる場合があります。'))),
+        h('details', {}, h('summary', {}, '過去の更新履歴'),
+          h('ul', {},
+            h('li', {}, '2.0-beta.6：一部の質問文・選択肢の文面と、段階評価の選択肢の並び順を改善しました。'),
+            h('li', {}, '2.0-beta.5：テスタメントに関する選択肢の文面を改善しました。'),
+            h('li', {}, '2.0-beta.4：セイクリッドドミネーターの覚醒条件を調整しました。'),
+            h('li', {}, '2.0-beta.3：Ver.2.0（全32問）のβ版を公開しました。')))),
     );
     return h('section', { class: 'start' }, content,
       h('div', { class: 'art', 'aria-hidden': 'true' },
@@ -356,10 +362,7 @@
           const id = q.id + '-' + option.id;
           return button(option.text, () => setAnswer(q.id, option.id, id),
             { id, class: 'choice', 'aria-pressed': String(current === option.id) });
-        })),
-      button(current === null ? 'スキップ済み' : 'この問をスキップ',
-        () => setAnswer(q.id, null, q.id + '-skip'),
-        { id: q.id + '-skip', class: 'subtle', 'aria-pressed': String(current === null) }));
+        })));
   }
 
   function singleItem(q) {
@@ -424,7 +427,11 @@
           h('p', { class: 'hint' }, bank.respondent_instructions.scale),
           ids.map(id => scaleItem(byId.get(id))),
         ] : singleItem(byId.get(ids[0])),
-        error ? h('p', { class: 'error', id: 'answer-error', role: 'alert', tabindex: '-1' }, error) : null,
+        confirmSkip ? h('div', { class: 'confirm-skip', id: 'skip-confirm', role: 'alert', tabindex: '-1' },
+          h('p', {}, '未回答の質問があります（' + confirmSkip.join('・') + '）。スキップして進みますか？'),
+          h('div', { class: 'actions' },
+            button('スキップして進む', () => advance(true), { class: 'button primary' }),
+            button('もどって回答する', () => { confirmSkip = null; render({ focus: false }); }))) : null,
         h('div', { class: 'actions question-nav' },
           button(editing ? '確認に戻る' : '戻る', () => {
             if (editing) {
@@ -435,9 +442,8 @@
               navigate('question');
             }
           }, { disabled: !editing && state.index === 0 }),
-          h('div', {}, button(grouped ? '未回答をスキップして進む' : 'スキップ', () => advance(true)),
-            button(editing ? '確認へ' : state.index === screenCount - 1 ? '回答を確認' : '次へ',
-              () => advance(false), { class: 'button primary' }))),
+          button(editing ? '確認へ' : state.index === screenCount - 1 ? '回答を確認' : '次へ',
+            () => advance(false), { class: 'button primary' })),
         toTopRow()));
   }
 
@@ -493,13 +499,29 @@
     const isAwakened = d.sd_status === 'awakened';
     const isTie = d.confidence === 'tie';
     const label = labels[d.confidence];
-    const ids = isTie ? [...d.result].sort() : d.result;
-    const showScore = !isAwakened && !isTie;
-    const runners = showScore && ids.length ? d.score_order.filter(id => !ids.includes(id)).slice(0, 2) : [];
+    const ids = d.result;
+    // メイン表示は1種だけ（score_order 先頭）。同等候補の全データは ids に保持する
+    // 完全同点のときは、集計で出にくいスキルをメインにする（表示上のタイブレーク）
+    const RARITY_ORDER = ['BR', 'TE', 'LA', 'XE', 'PT', 'WO', 'Z', 'PH', 'RE', 'AM', 'UE', 'SH', 'CI', 'HA', 'HE', 'LT'];
+    let mainId = ids.length ? (ids.includes(d.score_order[0]) ? d.score_order[0] : ids[0]) : null;
+    let exactTie = false;
+    if (isTie && ids.length > 1) {
+      const topS = Math.max(...ids.map(id => d.skills[id].S));
+      const exactTied = ids.filter(id => Math.abs(d.skills[id].S - topS) < 1e-9);
+      if (exactTied.length > 1) {
+        exactTie = true;
+        exactTied.sort((a, b) => RARITY_ORDER.indexOf(a) - RARITY_ORDER.indexOf(b));
+        mainId = exactTied[0];
+      }
+    }
+    const mainIds = mainId ? [mainId] : [];
+    const tieOthers = isTie ? ids.filter(id => id !== mainId) : [];
+    const showScore = !isAwakened;
+    const runners = !isTie && showScore && ids.length ? d.score_order.filter(id => !ids.includes(id)).slice(0, 2) : [];
     return h('section', { class: 'flow panel' },
       demoMode ? h('p', { class: 'notice' }, 'テスト表示（デモ回答の結果です）') : null,
       hold ? null : h('p', { class: 'kicker' }, label),
-      heading(ids.length === 1 ? skillName(ids[0]) : isTie ? '同等のレアスキル候補' : provisionalOnly ? '暫定候補' : '判定保留'),
+      heading(mainIds.length === 1 ? skillName(mainId) : provisionalOnly ? '暫定候補' : '判定保留'),
       h('p', { class: 'result-caption' }, '有効回答 ' + d.valid_count + ' / ' + total + ' 問'),
       provisionalOnly ? [
         h('p', { class: 'notice' }, '回答から関連する傾向は見られましたが、判定に必要な測定が不足しているため、覚醒するレアスキルは確定できません。'),
@@ -507,10 +529,10 @@
       ] : hold ? h('p', { class: 'notice' }, d.confidence === 'insufficient_answers'
         ? '有効回答が不足しています。判定には ' + config.normal_candidate.min_valid_answers + ' 問以上の有効回答が必要です。'
         : '今回の回答では候補を確定するための根拠が十分に揃いませんでした。気になる質問があれば、回答確認から見直せます。') : null,
-      ids.length ? h('div', { class: 'result-cards' }, ids.map(id => {
+      mainIds.length ? h('div', { class: 'result-cards' }, mainIds.map(id => {
         const description = descriptions[id];
         return h('article', { class: 'result-card' },
-          h('h2', {}, ids.length > 1 ? skillName(id) : '診断上の傾向'),
+          h('h2', {}, mainIds.length > 1 ? skillName(id) : '診断上の傾向'),
           h('p', { class: 'tendency' }, description.heading),
           // body 内の空行は段落区切りとして描画する（区切りのない文は従来どおり <p> 1つ）
           description.body.split(/\n{2,}/).map(paragraph => h('p', {}, paragraph)),
@@ -519,10 +541,12 @@
       runners.length ? h('section', { class: 'runner' },
         h('h2', {}, '次点候補'),
         h('ul', {}, runners.map(id => h('li', {}, skillName(id) + '　' + fit(d, id))))) : null,
-      showScore && ids.length ? h('p', { class: 'result-caption' }, '適合度は回答との相性を表す点数です。実際の覚醒確率とは異なります。') : null,
+      tieOthers.length ? h('section', { class: 'runner' },
+        h('h2', {}, '同等候補'),
+        h('ul', {}, tieOthers.map(id => h('li', {}, skillName(id) + '　' + fit(d, id))))) : null,
       showScore && d.comparison_override ? h('p', { class: 'notice' }, '候補の点差が小さいため、回答で優先した行動の違いをもとに判定しました。') : null,
       actions(button('回答を見直す', () => navigate('review')), restartActions('もう一度診断する')),
-      sharePanel(ids, isAwakened, isTie), surveyPanel(ids), reviewMode ? resultLogPanel() : null,
+      sharePanel(mainIds, isAwakened, exactTie), surveyPanel(ids), reviewMode ? resultLogPanel() : null,
       h('div', { class: 'to-top' },
         h('a', { class: 'subtle', href: topUrl.href, onClick: event => {
           if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
@@ -554,7 +578,7 @@
     } catch { return null; }
   }
 
-  function sharePanel(ids, isAwakened, isTie) {
+  function sharePanel(ids, isAwakened, exactTie) {
     if (!ids.length) return null;
     const cardId = isAwakened ? 'SD' : ids[0];
     const svg = shareCards[cardId];
@@ -565,8 +589,8 @@
     return h('section', { class: 'share' },
       h('h2', {}, '結果を共有する'),
       preview,
-      isTie && !isAwakened ? h('p', { class: 'storage-note' },
-        '同等候補のため、カードは「' + skillName(ids[0]) + '」のものを使います。投稿文には候補すべての名前が入ります。') : null,
+      exactTie && !isAwakened ? h('p', { class: 'storage-note' },
+        '同等候補が他にもありますが、カードと投稿文はメイン結果「' + skillName(ids[0]) + '」のものを使います。') : null,
       actions(
         button('結果を画像で保存', async () => {
           const file = await cardPngFile(cardId);
@@ -585,7 +609,7 @@
           render();
         }),
         h('a', { class: 'button', href: 'https://twitter.com/intent/tweet?text=' + encodeURIComponent(shareText(names)), target: '_blank', rel: 'noopener noreferrer' }, 'Xでポストする')),
-      h('p', { class: 'storage-note' }, 'Xでポストする場合は、先に「結果を画像で保存」で保存した画像を、投稿に添付してください。'),
+      h('p', { class: 'storage-note' }, 'Xに画像を付けてポストする場合は、先に「結果を画像で保存」で保存した画像を、投稿に添付してください。'),
       shareNote ? h('p', { class: 'storage-note', role: 'status' }, shareNote) : null);
   }
 
@@ -659,7 +683,7 @@
     };
     return h('section', { class: 'history' },
       h('h2', {}, 'βテストにご協力ください'),
-      h('p', { class: 'storage-note' }, 'いまはVer.2.0のβテスト中です。アンケートで、結果への納得感や気になった質問を教えてもらえると、診断の改善に役立ちます。よければ「回答記録を表示してコピー」から記録をコピーして、アンケートの欄に貼ってください（任意です）。'),
+      h('p', { class: 'storage-note' }, 'いまはVer.2.0のβテスト中です。判定の改善のため、「回答記録を表示してコピー」から記録をコピーして、アンケートの欄に貼っていただけると大変助かります（任意です）。'),
       actions(
         button('回答記録を表示してコピー', () => showJSON('survey', slim)),
         h('a', { class: 'button', href: FORM_URL, target: '_blank', rel: 'noopener noreferrer' }, 'アンケートを開く（別タブで開きます）')),

@@ -1,5 +1,5 @@
 globalThis.RareSkillBank = {
-  "version": "2.0-beta.11",
+  "version": "2.0-beta.12",
   "status": "第12回B案・公開テスト候補",
   "question_count": 38,
   "respondent_intro": "もしあなたがリリィだったら、どんなレアスキルに覚醒するのでしょうか？\nあなたの考え方や価値観、行動傾向から、相性の良いレアスキルを診断します。\n全38問。理想の自分ではなく、普段の自分に近い回答を選んでください。回答に正解や不正解はありません。\nこの診断は『アサルトリリィ』を題材とした非公式のファンコンテンツです。原作・公式関係者とは一切関係なく、能力・人格・健康状態を評価するものではありません。\n本診断の設計・開発には生成AIを活用しています。",
@@ -1687,7 +1687,7 @@ globalThis.RareSkillBank = {
 };
 
 globalThis.RareSkillScoredBank = {
-  "version": "2.0-beta.11",
+  "version": "2.0-beta.12",
   "status": "第12回B案・公開テスト候補",
   "question_count": 38,
   "respondent_intro": "もしあなたがリリィだったら、どんなレアスキルに覚醒するのでしょうか？\nあなたの考え方や価値観、行動傾向から、相性の良いレアスキルを診断します。\n全38問。理想の自分ではなく、普段の自分に近い回答を選んでください。回答に正解や不正解はありません。\nこの診断は『アサルトリリィ』を題材とした非公式のファンコンテンツです。原作・公式関係者とは一切関係なく、能力・人格・健康状態を評価するものではありません。\n本診断の設計・開発には生成AIを活用しています。",
@@ -4920,12 +4920,12 @@ globalThis.RareSkillScoredBank = {
     }
   },
   "scoring": {
-    "version": "2.0-beta.11",
+    "version": "2.0-beta.12",
     "model_id": "D2",
     "status": "D2・第12回B案",
     "authority": "このJSONのscoringとquestionsを採点の正本とする。旧版scoringを流用しない。04仕様書と参照実装で詳細を定義。",
     "source_question_bank": "question-bank.ui.json",
-    "source_question_bank_sha256": "b7b0e92746e1c4247985c076a276aae403ca899dfc73d59e77bfb4af7f899a8a",
+    "source_question_bank_sha256": "69362a5eaa738d53387e4069b79d69d003e77ee2ebb10a203c7ad7040e65e1ed",
     "input": {
       "expected_question_count": 38,
       "format_counts": {

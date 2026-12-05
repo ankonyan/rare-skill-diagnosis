@@ -1,0 +1,1687 @@
+{
+  "version": "2.0-beta.12",
+  "status": "第12回B案・公開テスト候補",
+  "question_count": 38,
+  "respondent_intro": "もしあなたがリリィだったら、どんなレアスキルに覚醒するのでしょうか？\nあなたの考え方や価値観、行動傾向から、相性の良いレアスキルを診断します。\n全38問。理想の自分ではなく、普段の自分に近い回答を選んでください。回答に正解や不正解はありません。\nこの診断は『アサルトリリィ』を題材とした非公式のファンコンテンツです。原作・公式関係者とは一切関係なく、能力・人格・健康状態を評価するものではありません。\n本診断の設計・開発には生成AIを活用しています。",
+  "respondent_instructions": {
+    "scale": "当てはまる程度を一つ選んでください。",
+    "single": "最も自分に近いものを一つ選んでください。",
+    "rank": "最も自分に近いものを第1希望、次に近いものを第2希望として選んでください。第2希望は選ばなくても構いません。",
+    "exception": "単一選択型・優先順位型には「同程度で選べない」「どれも近くない・分からない」という選択肢もあります。"
+  },
+  "disclaimer": "この診断は『アサルトリリィ』を題材とした非公式ファンコンテンツです。",
+  "display_order": [
+    "Q01",
+    "Q02",
+    "Q03",
+    "Q04",
+    "Q05",
+    "Q06",
+    "Q07",
+    "Q08",
+    "Q09",
+    "Q10",
+    "Q11",
+    "Q12",
+    "Q13",
+    "Q14",
+    "Q15",
+    "Q16",
+    "Q17",
+    "Q18",
+    "Q19",
+    "Q20",
+    "Q21",
+    "Q22",
+    "Q23",
+    "Q24",
+    "Q25",
+    "Q26",
+    "Q27",
+    "Q28",
+    "Q29",
+    "Q30",
+    "Q31",
+    "Q32",
+    "Q33",
+    "Q34",
+    "Q35",
+    "Q36",
+    "Q37",
+    "Q38"
+  ],
+  "questions": [
+    {
+      "id": "Q01",
+      "format": "段階評価型",
+      "response_mode": "scale",
+      "prompt": "人から勧められた方法でも、自分に合っているかを考えてから決めることが多い。",
+      "option_shuffle": false,
+      "options": [
+        {
+          "id": "E",
+          "text": "よく当てはまる",
+          "missing": false
+        },
+        {
+          "id": "D",
+          "text": "やや当てはまる",
+          "missing": false
+        },
+        {
+          "id": "C",
+          "text": "どちらともいえない",
+          "missing": false
+        },
+        {
+          "id": "B",
+          "text": "あまり当てはまらない",
+          "missing": false
+        },
+        {
+          "id": "A",
+          "text": "ほとんど当てはまらない",
+          "missing": false
+        },
+        {
+          "id": "NA",
+          "text": "分からない",
+          "missing": true
+        }
+      ]
+    },
+    {
+      "id": "Q02",
+      "format": "段階評価型",
+      "response_mode": "scale",
+      "prompt": "慣れていないことでも、必要だと思えば、人の助けを借りたり方法を工夫したりして取り組みたい。",
+      "option_shuffle": false,
+      "options": [
+        {
+          "id": "E",
+          "text": "よく当てはまる",
+          "missing": false
+        },
+        {
+          "id": "D",
+          "text": "やや当てはまる",
+          "missing": false
+        },
+        {
+          "id": "C",
+          "text": "どちらともいえない",
+          "missing": false
+        },
+        {
+          "id": "B",
+          "text": "あまり当てはまらない",
+          "missing": false
+        },
+        {
+          "id": "A",
+          "text": "ほとんど当てはまらない",
+          "missing": false
+        },
+        {
+          "id": "NA",
+          "text": "分からない",
+          "missing": true
+        }
+      ]
+    },
+    {
+      "id": "Q03",
+      "format": "段階評価型",
+      "response_mode": "scale",
+      "prompt": "やってみたいことを試せる機会があり、準備もできていれば、先延ばしせず行動に移すことが多い。",
+      "option_shuffle": false,
+      "options": [
+        {
+          "id": "E",
+          "text": "よく当てはまる",
+          "missing": false
+        },
+        {
+          "id": "D",
+          "text": "やや当てはまる",
+          "missing": false
+        },
+        {
+          "id": "C",
+          "text": "どちらともいえない",
+          "missing": false
+        },
+        {
+          "id": "B",
+          "text": "あまり当てはまらない",
+          "missing": false
+        },
+        {
+          "id": "A",
+          "text": "ほとんど当てはまらない",
+          "missing": false
+        },
+        {
+          "id": "NA",
+          "text": "分からない",
+          "missing": true
+        }
+      ]
+    },
+    {
+      "id": "Q04",
+      "format": "段階評価型",
+      "response_mode": "scale",
+      "prompt": "誰かと一緒に活動するとき、成果だけでなく、無理なく安心して続けられることも大切にしたい。",
+      "option_shuffle": false,
+      "options": [
+        {
+          "id": "E",
+          "text": "よく当てはまる",
+          "missing": false
+        },
+        {
+          "id": "D",
+          "text": "やや当てはまる",
+          "missing": false
+        },
+        {
+          "id": "C",
+          "text": "どちらともいえない",
+          "missing": false
+        },
+        {
+          "id": "B",
+          "text": "あまり当てはまらない",
+          "missing": false
+        },
+        {
+          "id": "A",
+          "text": "ほとんど当てはまらない",
+          "missing": false
+        },
+        {
+          "id": "NA",
+          "text": "分からない",
+          "missing": true
+        }
+      ]
+    },
+    {
+      "id": "Q05",
+      "format": "段階評価型",
+      "response_mode": "scale",
+      "prompt": "人と人との交流を通じて、みんなのやる気が高まっていくことに魅力を感じる。",
+      "option_shuffle": false,
+      "options": [
+        {
+          "id": "E",
+          "text": "よく当てはまる",
+          "missing": false
+        },
+        {
+          "id": "D",
+          "text": "やや当てはまる",
+          "missing": false
+        },
+        {
+          "id": "C",
+          "text": "どちらともいえない",
+          "missing": false
+        },
+        {
+          "id": "B",
+          "text": "あまり当てはまらない",
+          "missing": false
+        },
+        {
+          "id": "A",
+          "text": "ほとんど当てはまらない",
+          "missing": false
+        },
+        {
+          "id": "NA",
+          "text": "分からない",
+          "missing": true
+        }
+      ]
+    },
+    {
+      "id": "Q06",
+      "format": "段階評価型",
+      "response_mode": "scale",
+      "prompt": "難しいことに直面したとき、避けられる状況でも、無理のない範囲で向き合ってみたい。",
+      "option_shuffle": false,
+      "options": [
+        {
+          "id": "E",
+          "text": "よく当てはまる",
+          "missing": false
+        },
+        {
+          "id": "D",
+          "text": "やや当てはまる",
+          "missing": false
+        },
+        {
+          "id": "C",
+          "text": "どちらともいえない",
+          "missing": false
+        },
+        {
+          "id": "B",
+          "text": "あまり当てはまらない",
+          "missing": false
+        },
+        {
+          "id": "A",
+          "text": "ほとんど当てはまらない",
+          "missing": false
+        },
+        {
+          "id": "NA",
+          "text": "分からない",
+          "missing": true
+        }
+      ]
+    },
+    {
+      "id": "Q07",
+      "format": "段階評価型",
+      "response_mode": "scale",
+      "prompt": "別々の場面で覚えた技術ややり方を、一つの作業に組み合わせることに面白さを感じる。",
+      "option_shuffle": false,
+      "options": [
+        {
+          "id": "E",
+          "text": "よく当てはまる",
+          "missing": false
+        },
+        {
+          "id": "D",
+          "text": "やや当てはまる",
+          "missing": false
+        },
+        {
+          "id": "C",
+          "text": "どちらともいえない",
+          "missing": false
+        },
+        {
+          "id": "B",
+          "text": "あまり当てはまらない",
+          "missing": false
+        },
+        {
+          "id": "A",
+          "text": "ほとんど当てはまらない",
+          "missing": false
+        },
+        {
+          "id": "NA",
+          "text": "分からない",
+          "missing": true
+        }
+      ]
+    },
+    {
+      "id": "Q08",
+      "format": "段階評価型",
+      "response_mode": "scale",
+      "prompt": "似たものを見比べたとき、形や色、表現などのわずかな違いが気になる。",
+      "option_shuffle": false,
+      "options": [
+        {
+          "id": "E",
+          "text": "よく当てはまる",
+          "missing": false
+        },
+        {
+          "id": "D",
+          "text": "やや当てはまる",
+          "missing": false
+        },
+        {
+          "id": "C",
+          "text": "どちらともいえない",
+          "missing": false
+        },
+        {
+          "id": "B",
+          "text": "あまり当てはまらない",
+          "missing": false
+        },
+        {
+          "id": "A",
+          "text": "ほとんど当てはまらない",
+          "missing": false
+        },
+        {
+          "id": "NA",
+          "text": "分からない",
+          "missing": true
+        }
+      ]
+    },
+    {
+      "id": "Q09",
+      "format": "段階評価型",
+      "response_mode": "scale",
+      "prompt": "意見が合わないとき、伝え方を工夫すれば、相手の受け止め方も変わるのではないかと考える。",
+      "option_shuffle": false,
+      "options": [
+        {
+          "id": "E",
+          "text": "よく当てはまる",
+          "missing": false
+        },
+        {
+          "id": "D",
+          "text": "やや当てはまる",
+          "missing": false
+        },
+        {
+          "id": "C",
+          "text": "どちらともいえない",
+          "missing": false
+        },
+        {
+          "id": "B",
+          "text": "あまり当てはまらない",
+          "missing": false
+        },
+        {
+          "id": "A",
+          "text": "ほとんど当てはまらない",
+          "missing": false
+        },
+        {
+          "id": "NA",
+          "text": "分からない",
+          "missing": true
+        }
+      ]
+    },
+    {
+      "id": "Q10",
+      "format": "段階評価型",
+      "response_mode": "scale",
+      "prompt": "同じ出来事でも、人によって感じ方や受け止め方が違うことに興味がある。",
+      "option_shuffle": false,
+      "options": [
+        {
+          "id": "E",
+          "text": "よく当てはまる",
+          "missing": false
+        },
+        {
+          "id": "D",
+          "text": "やや当てはまる",
+          "missing": false
+        },
+        {
+          "id": "C",
+          "text": "どちらともいえない",
+          "missing": false
+        },
+        {
+          "id": "B",
+          "text": "あまり当てはまらない",
+          "missing": false
+        },
+        {
+          "id": "A",
+          "text": "ほとんど当てはまらない",
+          "missing": false
+        },
+        {
+          "id": "NA",
+          "text": "分からない",
+          "missing": true
+        }
+      ]
+    },
+    {
+      "id": "Q11",
+      "format": "段階評価型",
+      "response_mode": "scale",
+      "prompt": "今も大切にしている過去の思い出が、現在の自分の判断に影響することがある。",
+      "option_shuffle": false,
+      "options": [
+        {
+          "id": "E",
+          "text": "よく当てはまる",
+          "missing": false
+        },
+        {
+          "id": "D",
+          "text": "やや当てはまる",
+          "missing": false
+        },
+        {
+          "id": "C",
+          "text": "どちらともいえない",
+          "missing": false
+        },
+        {
+          "id": "B",
+          "text": "あまり当てはまらない",
+          "missing": false
+        },
+        {
+          "id": "A",
+          "text": "ほとんど当てはまらない",
+          "missing": false
+        },
+        {
+          "id": "NA",
+          "text": "分からない",
+          "missing": true
+        }
+      ]
+    },
+    {
+      "id": "Q12",
+      "format": "段階評価型",
+      "response_mode": "scale",
+      "prompt": "使い慣れた物が壊れたとき、同じ手間や費用なら、買い替えるより修理して元の良さを取り戻したい。",
+      "option_shuffle": false,
+      "options": [
+        {
+          "id": "E",
+          "text": "よく当てはまる",
+          "missing": false
+        },
+        {
+          "id": "D",
+          "text": "やや当てはまる",
+          "missing": false
+        },
+        {
+          "id": "C",
+          "text": "どちらともいえない",
+          "missing": false
+        },
+        {
+          "id": "B",
+          "text": "あまり当てはまらない",
+          "missing": false
+        },
+        {
+          "id": "A",
+          "text": "ほとんど当てはまらない",
+          "missing": false
+        },
+        {
+          "id": "NA",
+          "text": "分からない",
+          "missing": true
+        }
+      ]
+    },
+    {
+      "id": "Q13",
+      "format": "単一選択型",
+      "response_mode": "single",
+      "prompt": "人から言われたことがある、または自分で最も当てはまると思う特徴は？",
+      "option_shuffle": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "状況に応じて臨機応変に対応できる",
+          "missing": false
+        },
+        {
+          "id": "B",
+          "text": "新しい発想や面白い方法を思いつく",
+          "missing": false
+        },
+        {
+          "id": "C",
+          "text": "目標から必要な行動を考え、実行できる",
+          "missing": false
+        },
+        {
+          "id": "D",
+          "text": "物事の仕組みをつかみ、応用できる",
+          "missing": false
+        },
+        {
+          "id": "E",
+          "text": "自分のさまざまな得意分野を組み合わせて活かせる",
+          "missing": false
+        },
+        {
+          "id": "F",
+          "text": "周囲の意見も参考にしながら、最後は自分で判断する",
+          "missing": false
+        },
+        {
+          "id": "G",
+          "text": "人が見落としがちな細かな違いや違和感によく気づく",
+          "missing": false
+        },
+        {
+          "id": "EQ",
+          "text": "同程度で選べない",
+          "missing": true
+        },
+        {
+          "id": "OTHER",
+          "text": "どれも近くない・分からない",
+          "missing": true
+        }
+      ]
+    },
+    {
+      "id": "Q14",
+      "format": "優先順位型",
+      "response_mode": "rank",
+      "prompt": "数人でイベントを企画することになり、企画内容や会場、準備について説明を受けました。どんなことに自然と関心が向きますか？",
+      "option_shuffle": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "それぞれの情報のつながりや、企画の全体像",
+          "missing": false
+        },
+        {
+          "id": "B",
+          "text": "企画内容や会場の細かな特徴や違い",
+          "missing": false
+        },
+        {
+          "id": "C",
+          "text": "企画や準備がそのような形になっている理由や仕組み",
+          "missing": false
+        },
+        {
+          "id": "D",
+          "text": "ほかにできそうな企画や、新しい工夫の可能性",
+          "missing": false
+        },
+        {
+          "id": "E",
+          "text": "役割や作業の順番をどう調整すれば全体がうまく進むか",
+          "missing": false
+        },
+        {
+          "id": "EQ",
+          "text": "同程度で選べない",
+          "missing": true
+        },
+        {
+          "id": "OTHER",
+          "text": "どれも近くない・分からない",
+          "missing": true
+        }
+      ]
+    },
+    {
+      "id": "Q15",
+      "format": "単一選択型",
+      "response_mode": "single",
+      "prompt": "何人かで活動するとき、どんな関わり方が自分に近いですか？",
+      "option_shuffle": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "困っている人を励まし、自信を取り戻せるようにする",
+          "missing": false
+        },
+        {
+          "id": "B",
+          "text": "みんなが無理なく安心して参加できるようにする",
+          "missing": false
+        },
+        {
+          "id": "C",
+          "text": "お互いにやる気が出る雰囲気を作る",
+          "missing": false
+        },
+        {
+          "id": "D",
+          "text": "相手が得意なことを存分に活かせるよう、足りない部分を補う",
+          "missing": false
+        },
+        {
+          "id": "E",
+          "text": "役割分担や作業の進め方を調整する",
+          "missing": false
+        },
+        {
+          "id": "F",
+          "text": "自分が引き受けた役割を最後まで果たす",
+          "missing": false
+        },
+        {
+          "id": "EQ",
+          "text": "同程度で選べない",
+          "missing": true
+        },
+        {
+          "id": "OTHER",
+          "text": "どれも近くない・分からない",
+          "missing": true
+        }
+      ]
+    },
+    {
+      "id": "Q16",
+      "format": "優先順位型",
+      "response_mode": "rank",
+      "prompt": "何人かで作品を作るとき、どんな関わり方に魅力を感じますか？",
+      "option_shuffle": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "自分が覚えた複数の技術を組み合わせて作る",
+          "missing": false
+        },
+        {
+          "id": "B",
+          "text": "お互いの得意なことを持ち寄り、一人では難しい部分を補い合う",
+          "missing": false
+        },
+        {
+          "id": "C",
+          "text": "全体がスムーズに進むように作業を調整する",
+          "missing": false
+        },
+        {
+          "id": "D",
+          "text": "各部分の内容を把握し、作品全体のまとまりを確認する",
+          "missing": false
+        },
+        {
+          "id": "E",
+          "text": "細かな仕上がりの違いに着目する",
+          "missing": false
+        },
+        {
+          "id": "F",
+          "text": "作品の出来を左右する原因や仕組みを調べる",
+          "missing": false
+        },
+        {
+          "id": "EQ",
+          "text": "同程度で選べない",
+          "missing": true
+        },
+        {
+          "id": "OTHER",
+          "text": "どれも近くない・分からない",
+          "missing": true
+        }
+      ]
+    },
+    {
+      "id": "Q17",
+      "format": "優先順位型",
+      "response_mode": "rank",
+      "prompt": "人とコミュニケーションを取るとき、どんな傾向がありますか？",
+      "option_shuffle": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "相手がなぜそう考えるのか知りたくなる",
+          "missing": false
+        },
+        {
+          "id": "B",
+          "text": "相手に別の視点を伝え、物事の見方を広げたい",
+          "missing": false
+        },
+        {
+          "id": "C",
+          "text": "会話から新しいアイデアを考えるのが好き",
+          "missing": false
+        },
+        {
+          "id": "D",
+          "text": "相手が気持ちを整理して前向きになれるように話を聞く",
+          "missing": false
+        },
+        {
+          "id": "E",
+          "text": "それぞれの意見を整理し、話の全体像を把握したい",
+          "missing": false
+        },
+        {
+          "id": "F",
+          "text": "言葉で伝わらなければ、実物を見せるなど別の方法に切り替える",
+          "missing": false
+        },
+        {
+          "id": "EQ",
+          "text": "同程度で選べない",
+          "missing": true
+        },
+        {
+          "id": "OTHER",
+          "text": "どれも近くない・分からない",
+          "missing": true
+        }
+      ]
+    },
+    {
+      "id": "Q18",
+      "format": "単一選択型",
+      "response_mode": "single",
+      "prompt": "課題に取り組むとき、最も自分に近い特徴は？",
+      "option_shuffle": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "できることからすぐに取りかかる",
+          "missing": false
+        },
+        {
+          "id": "B",
+          "text": "うまくいかない方法は別の方法に切り替える",
+          "missing": false
+        },
+        {
+          "id": "C",
+          "text": "周囲の意見だけで決めず、自分で判断する",
+          "missing": false
+        },
+        {
+          "id": "D",
+          "text": "難しくても、必要なことには向き合う",
+          "missing": false
+        },
+        {
+          "id": "E",
+          "text": "引き受けたことは責任を持ってやり遂げたい",
+          "missing": false
+        },
+        {
+          "id": "EQ",
+          "text": "同程度で選べない",
+          "missing": true
+        },
+        {
+          "id": "OTHER",
+          "text": "どれも近くない・分からない",
+          "missing": true
+        }
+      ]
+    },
+    {
+      "id": "Q19",
+      "format": "単一選択型",
+      "response_mode": "single",
+      "prompt": "昔の趣味や活動の経験を、今に活かしたいと思う理由は？",
+      "option_shuffle": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "当時の人とのつながりを大切にしたいから",
+          "missing": false
+        },
+        {
+          "id": "B",
+          "text": "当時の経験や思い出が今も大切だから",
+          "missing": false
+        },
+        {
+          "id": "C",
+          "text": "成功や失敗の理由を今に活かしたいから",
+          "missing": false
+        },
+        {
+          "id": "D",
+          "text": "当時感じていた手応えを取り戻したいから",
+          "missing": false
+        },
+        {
+          "id": "E",
+          "text": "今の目標を達成するために役立てたいから",
+          "missing": false
+        },
+        {
+          "id": "EQ",
+          "text": "同程度で選べない",
+          "missing": true
+        },
+        {
+          "id": "OTHER",
+          "text": "どれも近くない・分からない",
+          "missing": true
+        }
+      ]
+    },
+    {
+      "id": "Q20",
+      "format": "単一選択型",
+      "response_mode": "single",
+      "prompt": "長く続けている趣味や活動は、始めた頃とは内容や環境が変わることもあります。それでも続ける原動力になるものは何ですか？",
+      "option_shuffle": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "始めた頃の良さをもう一度取り戻したいから",
+          "missing": false
+        },
+        {
+          "id": "B",
+          "text": "実現したい目標があるから",
+          "missing": false
+        },
+        {
+          "id": "C",
+          "text": "大切な本番や機会に向けて力を集中させたいから",
+          "missing": false
+        },
+        {
+          "id": "D",
+          "text": "その活動への強い思い入れが、自分を動かす力になっているから",
+          "missing": false
+        },
+        {
+          "id": "E",
+          "text": "これまで積み重ねてきた経験が、今も自分にとって大切だから",
+          "missing": false
+        },
+        {
+          "id": "EQ",
+          "text": "同程度で選べない",
+          "missing": true
+        },
+        {
+          "id": "OTHER",
+          "text": "どれも近くない・分からない",
+          "missing": true
+        }
+      ]
+    },
+    {
+      "id": "Q21",
+      "format": "優先順位型",
+      "response_mode": "rank",
+      "prompt": "以前、知り合いと一緒に楽しんでいた趣味や活動を再開するとしたら、何が特にうれしいですか？",
+      "option_shuffle": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "相手が自信を持って力を発揮できること",
+          "missing": false
+        },
+        {
+          "id": "B",
+          "text": "以前一緒に楽しんでいた時間を取り戻せること",
+          "missing": false
+        },
+        {
+          "id": "C",
+          "text": "お互いに無理なく、安心して続けられること",
+          "missing": false
+        },
+        {
+          "id": "D",
+          "text": "その人がいてくれることで、一人のとき以上に意欲が湧くこと",
+          "missing": false
+        },
+        {
+          "id": "E",
+          "text": "その人とだからこそ、お互いの良さを活かして一人ではできないことができること",
+          "missing": false
+        },
+        {
+          "id": "F",
+          "text": "大切な相手とのつながりを今後も保てること",
+          "missing": false
+        },
+        {
+          "id": "G",
+          "text": "お互いに刺激を受け、活動への意欲が高まること",
+          "missing": false
+        },
+        {
+          "id": "EQ",
+          "text": "同程度で選べない",
+          "missing": true
+        },
+        {
+          "id": "OTHER",
+          "text": "どれも近くない・分からない",
+          "missing": true
+        }
+      ]
+    },
+    {
+      "id": "Q22",
+      "format": "単一選択型",
+      "response_mode": "single",
+      "prompt": "数人で意見を出し合うとき、どんなことが起きると特にうれしいですか？",
+      "option_shuffle": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "相手が別の視点から物事を見られるようになること",
+          "missing": false
+        },
+        {
+          "id": "B",
+          "text": "相手が前向きな気持ちになれること",
+          "missing": false
+        },
+        {
+          "id": "C",
+          "text": "意見を交わすことで、みんなの意欲が高まること",
+          "missing": false
+        },
+        {
+          "id": "D",
+          "text": "相手がそう考える理由を知ること",
+          "missing": false
+        },
+        {
+          "id": "E",
+          "text": "新しい発想や可能性が生まれること",
+          "missing": false
+        },
+        {
+          "id": "F",
+          "text": "誰かの発想の良いところを見つけ、それをさらに発展させること",
+          "missing": false
+        },
+        {
+          "id": "EQ",
+          "text": "同程度で選べない",
+          "missing": true
+        },
+        {
+          "id": "OTHER",
+          "text": "どれも近くない・分からない",
+          "missing": true
+        }
+      ]
+    },
+    {
+      "id": "Q23",
+      "format": "優先順位型",
+      "response_mode": "rank",
+      "prompt": "人と一緒に楽しめる好きな活動に、普段より多くの時間を使うとしたら、どんな理由が自分に近いですか？",
+      "option_shuffle": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "発表や本番など、大事な機会に力を集中させたいから",
+          "missing": false
+        },
+        {
+          "id": "B",
+          "text": "心を強く動かされると、その勢いで普段以上に取り組みたくなるから",
+          "missing": false
+        },
+        {
+          "id": "C",
+          "text": "自分が目指す目標を達成したいから",
+          "missing": false
+        },
+        {
+          "id": "D",
+          "text": "もっと知識や技術を身につけたいから",
+          "missing": false
+        },
+        {
+          "id": "E",
+          "text": "一緒に取り組む人と刺激を与え合い、みんなの意欲を高めたいから",
+          "missing": false
+        },
+        {
+          "id": "EQ",
+          "text": "同程度で選べない",
+          "missing": true
+        },
+        {
+          "id": "OTHER",
+          "text": "どれも近くない・分からない",
+          "missing": true
+        }
+      ]
+    },
+    {
+      "id": "Q24",
+      "format": "単一選択型",
+      "response_mode": "single",
+      "prompt": "知り合いが、環境の変化によって好きな活動を今までどおり続けられなくなりました。力になるとしたら、何を大切にしたいですか？",
+      "option_shuffle": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "以前の活動環境を取り戻すこと",
+          "missing": false
+        },
+        {
+          "id": "B",
+          "text": "本人の悩みや不安に寄り添い、活動を続けられるように支えること",
+          "missing": false
+        },
+        {
+          "id": "C",
+          "text": "できなくなったことよりも、今もできることに目を向けてもらうこと",
+          "missing": false
+        },
+        {
+          "id": "D",
+          "text": "無理をして本人の負担が増えないようにすること",
+          "missing": false
+        },
+        {
+          "id": "E",
+          "text": "本人が得意なことを続けられるよう、苦手な作業を補うこと",
+          "missing": false
+        },
+        {
+          "id": "F",
+          "text": "今までとは違う、新しい楽しみ方を考えること",
+          "missing": false
+        },
+        {
+          "id": "EQ",
+          "text": "同程度で選べない",
+          "missing": true
+        },
+        {
+          "id": "OTHER",
+          "text": "どれも近くない・分からない",
+          "missing": true
+        }
+      ]
+    },
+    {
+      "id": "Q25",
+      "format": "単一選択型",
+      "response_mode": "single",
+      "prompt": "数人で作業を進めていますが、なかなかうまく進まず、困っている人もいます。自分ならどのように関わりたいですか？",
+      "option_shuffle": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "役割分担や作業の流れを見直す",
+          "missing": false
+        },
+        {
+          "id": "B",
+          "text": "自分が率先して、誰もが作業しやすくなる仕組みを作る",
+          "missing": false
+        },
+        {
+          "id": "C",
+          "text": "不慣れな人が無理をしなくて済むよう、負担の大きい作業を引き受ける",
+          "missing": false
+        },
+        {
+          "id": "D",
+          "text": "今のやり方にこだわらず、別の方法でできる作業から始める",
+          "missing": false
+        },
+        {
+          "id": "E",
+          "text": "みんなで意見を出し合い、協力する意欲を高める",
+          "missing": false
+        },
+        {
+          "id": "F",
+          "text": "困っている人の話を聞き、自信を持って作業を進められるよう支える",
+          "missing": false
+        },
+        {
+          "id": "EQ",
+          "text": "同程度で選べない",
+          "missing": true
+        },
+        {
+          "id": "OTHER",
+          "text": "どれも近くない・分からない",
+          "missing": true
+        }
+      ]
+    },
+    {
+      "id": "Q26",
+      "format": "単一選択型",
+      "response_mode": "single",
+      "prompt": "数人で趣味の体験会を開くことになりました。経験のある人も初めての人も参加します。どんな関わり方をしたいですか？",
+      "option_shuffle": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "初めての人も不安や負担を感じずに参加できるようにする",
+          "missing": false
+        },
+        {
+          "id": "B",
+          "text": "教えるのが得意な人と協力し、自分の得意なことを活かして補助する",
+          "missing": false
+        },
+        {
+          "id": "C",
+          "text": "経験に関係なく一緒に楽しめるよう、新しい体験の仕方を提案して試す",
+          "missing": false
+        },
+        {
+          "id": "D",
+          "text": "それぞれの得意なことを考え、準備や当日の役割を分担する",
+          "missing": false
+        },
+        {
+          "id": "E",
+          "text": "自分ができる準備から取りかかる",
+          "missing": false
+        },
+        {
+          "id": "F",
+          "text": "自分が実現したい企画を形にするために、必要な準備を進める",
+          "missing": false
+        },
+        {
+          "id": "EQ",
+          "text": "同程度で選べない",
+          "missing": true
+        },
+        {
+          "id": "OTHER",
+          "text": "どれも近くない・分からない",
+          "missing": true
+        }
+      ]
+    },
+    {
+      "id": "Q27",
+      "format": "単一選択型",
+      "response_mode": "single",
+      "prompt": "数人で続けてきた活動が、使っていた場所の事情で今までどおりには続けられなくなりました。今後の活動についてみんなで考えるとき、何を重視したいですか？",
+      "option_shuffle": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "自分が活動を続ける目的を考え、必要なことを優先する",
+          "missing": false
+        },
+        {
+          "id": "B",
+          "text": "今後どう活動に関わるか迷っている人の話を聞き、その人が自分なりの続け方を見つけられるよう支える",
+          "missing": false
+        },
+        {
+          "id": "C",
+          "text": "全員の都合を確認し、活動する場所や日程を調整する",
+          "missing": false
+        },
+        {
+          "id": "D",
+          "text": "これまでの活動の形にこだわらず、みんなが続けられる新しい方法を提案し、自分から試す",
+          "missing": false
+        },
+        {
+          "id": "E",
+          "text": "みんなが前向きに活動の続け方を考えられる雰囲気を作る",
+          "missing": false
+        },
+        {
+          "id": "EQ",
+          "text": "同程度で選べない",
+          "missing": true
+        },
+        {
+          "id": "OTHER",
+          "text": "どれも近くない・分からない",
+          "missing": true
+        }
+      ]
+    },
+    {
+      "id": "Q28",
+      "format": "優先順位型",
+      "response_mode": "rank",
+      "prompt": "趣味や活動で、練習や上達に使える時間が増えました。何をしたいですか？",
+      "option_shuffle": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "今できることをさらに磨く",
+          "missing": false
+        },
+        {
+          "id": "B",
+          "text": "覚えた技術を組み合わせ、一つの技術ではできなかったことに挑戦する",
+          "missing": false
+        },
+        {
+          "id": "C",
+          "text": "自分の目標に必要な技術を見極めて練習する",
+          "missing": false
+        },
+        {
+          "id": "D",
+          "text": "うまくいく理由や仕組みを調べ、実際に試す",
+          "missing": false
+        },
+        {
+          "id": "E",
+          "text": "発表や本番など、特に大切な機会に向けて準備する",
+          "missing": false
+        },
+        {
+          "id": "EQ",
+          "text": "同程度で選べない",
+          "missing": true
+        },
+        {
+          "id": "OTHER",
+          "text": "どれも近くない・分からない",
+          "missing": true
+        }
+      ]
+    },
+    {
+      "id": "Q29",
+      "format": "単一選択型",
+      "response_mode": "single",
+      "prompt": "昔から残していた、大切な趣味の記録が一部失われてしまいました。これから何をしたいですか？",
+      "option_shuffle": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "今までとは違う、新しい記録方法を考える",
+          "missing": false
+        },
+        {
+          "id": "B",
+          "text": "失ったことが諦めきれず、記録を取り戻すための手がかりを探す",
+          "missing": false
+        },
+        {
+          "id": "C",
+          "text": "当時の思いや楽しさをもう一度感じられる形に、記録を作り直す",
+          "missing": false
+        },
+        {
+          "id": "D",
+          "text": "今の自分が記録を残す目的に合わせて、内容を作り直す",
+          "missing": false
+        },
+        {
+          "id": "E",
+          "text": "記録が失われた原因を調べ、その結果をもとに保存方法を改善する",
+          "missing": false
+        },
+        {
+          "id": "F",
+          "text": "失われた記録の内容を、できるだけ正確に復元する",
+          "missing": false
+        },
+        {
+          "id": "EQ",
+          "text": "同程度で選べない",
+          "missing": true
+        },
+        {
+          "id": "OTHER",
+          "text": "どれも近くない・分からない",
+          "missing": true
+        }
+      ]
+    },
+    {
+      "id": "Q30",
+      "format": "単一選択型",
+      "response_mode": "single",
+      "prompt": "集まりで写真や資料を画面に映す予定でしたが、機材が使えなくなりました。どう対応したいですか？",
+      "option_shuffle": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "手描きの図と口頭での説明など、複数の方法を組み合わせて伝える",
+          "missing": false
+        },
+        {
+          "id": "B",
+          "text": "最も伝えたい内容を明確にし、それが伝わる方法に切り替える",
+          "missing": false
+        },
+        {
+          "id": "C",
+          "text": "機材を使わなくてもできることから進める",
+          "missing": false
+        },
+        {
+          "id": "D",
+          "text": "機材が果たす役割を考え、代わりになるものを探す",
+          "missing": false
+        },
+        {
+          "id": "E",
+          "text": "説明が得意な人に話してもらい、自分はその説明に合わせて図や資料を示す",
+          "missing": false
+        },
+        {
+          "id": "EQ",
+          "text": "同程度で選べない",
+          "missing": true
+        },
+        {
+          "id": "OTHER",
+          "text": "どれも近くない・分からない",
+          "missing": true
+        }
+      ]
+    },
+    {
+      "id": "Q31",
+      "format": "段階評価型",
+      "response_mode": "scale",
+      "prompt": "いくつかの情報に触れると、それぞれのつながりを考え、全体像を把握したくなる。",
+      "option_shuffle": false,
+      "options": [
+        {
+          "id": "E",
+          "text": "よく当てはまる",
+          "missing": false
+        },
+        {
+          "id": "D",
+          "text": "やや当てはまる",
+          "missing": false
+        },
+        {
+          "id": "C",
+          "text": "どちらともいえない",
+          "missing": false
+        },
+        {
+          "id": "B",
+          "text": "あまり当てはまらない",
+          "missing": false
+        },
+        {
+          "id": "A",
+          "text": "ほとんど当てはまらない",
+          "missing": false
+        },
+        {
+          "id": "NA",
+          "text": "分からない",
+          "missing": true
+        }
+      ]
+    },
+    {
+      "id": "Q32",
+      "format": "段階評価型",
+      "response_mode": "scale",
+      "prompt": "普段は一定のペースで取り組むよりも、ここぞという大事な場面で一気に力を注ぐ方が自分に合っている。",
+      "option_shuffle": false,
+      "options": [
+        {
+          "id": "E",
+          "text": "よく当てはまる",
+          "missing": false
+        },
+        {
+          "id": "D",
+          "text": "やや当てはまる",
+          "missing": false
+        },
+        {
+          "id": "C",
+          "text": "どちらともいえない",
+          "missing": false
+        },
+        {
+          "id": "B",
+          "text": "あまり当てはまらない",
+          "missing": false
+        },
+        {
+          "id": "A",
+          "text": "ほとんど当てはまらない",
+          "missing": false
+        },
+        {
+          "id": "NA",
+          "text": "分からない",
+          "missing": true
+        }
+      ]
+    },
+    {
+      "id": "Q33",
+      "format": "段階評価型",
+      "response_mode": "scale",
+      "prompt": "落ち込んでいる人が、自分の力でまた一歩踏み出せるように支えることにやりがいを感じる。",
+      "option_shuffle": false,
+      "options": [
+        {
+          "id": "E",
+          "text": "よく当てはまる",
+          "missing": false
+        },
+        {
+          "id": "D",
+          "text": "やや当てはまる",
+          "missing": false
+        },
+        {
+          "id": "C",
+          "text": "どちらともいえない",
+          "missing": false
+        },
+        {
+          "id": "B",
+          "text": "あまり当てはまらない",
+          "missing": false
+        },
+        {
+          "id": "A",
+          "text": "ほとんど当てはまらない",
+          "missing": false
+        },
+        {
+          "id": "NA",
+          "text": "分からない",
+          "missing": true
+        }
+      ]
+    },
+    {
+      "id": "Q34",
+      "format": "段階評価型",
+      "response_mode": "scale",
+      "prompt": "大切な人が自信をなくしたとき、すぐに解決策を出すより、その人自身が答えを見つけられるように話を聞きたい。",
+      "option_shuffle": false,
+      "options": [
+        {
+          "id": "E",
+          "text": "よく当てはまる",
+          "missing": false
+        },
+        {
+          "id": "D",
+          "text": "やや当てはまる",
+          "missing": false
+        },
+        {
+          "id": "C",
+          "text": "どちらともいえない",
+          "missing": false
+        },
+        {
+          "id": "B",
+          "text": "あまり当てはまらない",
+          "missing": false
+        },
+        {
+          "id": "A",
+          "text": "ほとんど当てはまらない",
+          "missing": false
+        },
+        {
+          "id": "NA",
+          "text": "分からない",
+          "missing": true
+        }
+      ]
+    },
+    {
+      "id": "Q35",
+      "format": "段階評価型",
+      "response_mode": "scale",
+      "prompt": "相手の得意なことと自分の得意なことを組み合わせ、一人ではできないことを実現するのが好きだ。",
+      "option_shuffle": false,
+      "options": [
+        {
+          "id": "E",
+          "text": "よく当てはまる",
+          "missing": false
+        },
+        {
+          "id": "D",
+          "text": "やや当てはまる",
+          "missing": false
+        },
+        {
+          "id": "C",
+          "text": "どちらともいえない",
+          "missing": false
+        },
+        {
+          "id": "B",
+          "text": "あまり当てはまらない",
+          "missing": false
+        },
+        {
+          "id": "A",
+          "text": "ほとんど当てはまらない",
+          "missing": false
+        },
+        {
+          "id": "NA",
+          "text": "分からない",
+          "missing": true
+        }
+      ]
+    },
+    {
+      "id": "Q36",
+      "format": "段階評価型",
+      "response_mode": "scale",
+      "prompt": "誰かの得意なことをもっと活かすために、自分はどんな役割を担えるか考えるのが好きだ。",
+      "option_shuffle": false,
+      "options": [
+        {
+          "id": "E",
+          "text": "よく当てはまる",
+          "missing": false
+        },
+        {
+          "id": "D",
+          "text": "やや当てはまる",
+          "missing": false
+        },
+        {
+          "id": "C",
+          "text": "どちらともいえない",
+          "missing": false
+        },
+        {
+          "id": "B",
+          "text": "あまり当てはまらない",
+          "missing": false
+        },
+        {
+          "id": "A",
+          "text": "ほとんど当てはまらない",
+          "missing": false
+        },
+        {
+          "id": "NA",
+          "text": "分からない",
+          "missing": true
+        }
+      ]
+    },
+    {
+      "id": "Q37",
+      "format": "段階評価型",
+      "response_mode": "scale",
+      "prompt": "誰かと互いに刺激を受け合うことで、一人で取り組むとき以上に意欲が湧くことがある。",
+      "option_shuffle": false,
+      "options": [
+        {
+          "id": "E",
+          "text": "よく当てはまる",
+          "missing": false
+        },
+        {
+          "id": "D",
+          "text": "やや当てはまる",
+          "missing": false
+        },
+        {
+          "id": "C",
+          "text": "どちらともいえない",
+          "missing": false
+        },
+        {
+          "id": "B",
+          "text": "あまり当てはまらない",
+          "missing": false
+        },
+        {
+          "id": "A",
+          "text": "ほとんど当てはまらない",
+          "missing": false
+        },
+        {
+          "id": "NA",
+          "text": "分からない",
+          "missing": true
+        }
+      ]
+    },
+    {
+      "id": "Q38",
+      "format": "段階評価型",
+      "response_mode": "scale",
+      "prompt": "大切な人や物事に関する出来事によって、他のことに取り組む意欲まで大きく変わることがある。",
+      "option_shuffle": false,
+      "options": [
+        {
+          "id": "E",
+          "text": "よく当てはまる",
+          "missing": false
+        },
+        {
+          "id": "D",
+          "text": "やや当てはまる",
+          "missing": false
+        },
+        {
+          "id": "C",
+          "text": "どちらともいえない",
+          "missing": false
+        },
+        {
+          "id": "B",
+          "text": "あまり当てはまらない",
+          "missing": false
+        },
+        {
+          "id": "A",
+          "text": "ほとんど当てはまらない",
+          "missing": false
+        },
+        {
+          "id": "NA",
+          "text": "分からない",
+          "missing": true
+        }
+      ]
+    }
+  ]
+}

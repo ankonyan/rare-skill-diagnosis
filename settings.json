@@ -1,0 +1,1375 @@
+{
+  "version": "2.0-beta.12",
+  "model_id": "D2",
+  "status": "D2・第12回B案",
+  "authority": "このJSONのscoringとquestionsを採点の正本とする。旧版scoringを流用しない。04仕様書と参照実装で詳細を定義。",
+  "source_question_bank": "question-bank.ui.json",
+  "source_question_bank_sha256": "69362a5eaa738d53387e4069b79d69d003e77ee2ebb10a203c7ad7040e65e1ed",
+  "input": {
+    "expected_question_count": 38,
+    "format_counts": {
+      "scale": 20,
+      "single": 12,
+      "rank": 6
+    },
+    "all_questions_presented": true,
+    "branching": false,
+    "answer_by_id": true,
+    "missing_ids": [
+      "NA",
+      "EQ",
+      "OTHER"
+    ],
+    "invalid_input_policy": "reject",
+    "skip_is_missing": true,
+    "rank_min": 1,
+    "rank_max": 2,
+    "rank_distinct": true,
+    "exceptions_exclusive": true
+  },
+  "axis_scoring": {
+    "scale_points": {
+      "A": -2,
+      "B": -1,
+      "C": 0,
+      "D": 1.5,
+      "E": 3
+    },
+    "rank_weights": [
+      1,
+      0.5
+    ],
+    "scale_baseline": 0,
+    "relative_baseline": "mean_of_substantive_option_scores_times_sum_of_selected_rank_weights",
+    "minmax": "enumerate_legal_substantive_answers_with_same_rank_count",
+    "unselected_relative_points": 0,
+    "unselected_is_negative_trait_evidence": false,
+    "axis_formula": "D=sum(x-b); U=sum(u-b); L=sum(b-l); T=50+50*D/(U if D>0 else L); D=0 -> 50; U+L=0 -> null",
+    "exclude_constant_opportunities": true,
+    "epsilon": 1e-09,
+    "opportunities": {
+      "A01": {
+        "direct_question_ids": [
+          "Q14",
+          "Q16",
+          "Q17",
+          "Q31"
+        ],
+        "scored_question_ids": [
+          "Q14",
+          "Q16",
+          "Q17",
+          "Q31"
+        ]
+      },
+      "A02": {
+        "direct_question_ids": [
+          "Q08",
+          "Q13",
+          "Q14",
+          "Q16"
+        ],
+        "scored_question_ids": [
+          "Q08",
+          "Q13",
+          "Q14",
+          "Q16"
+        ]
+      },
+      "A03": {
+        "direct_question_ids": [
+          "Q13",
+          "Q14",
+          "Q16",
+          "Q19",
+          "Q28",
+          "Q29",
+          "Q30"
+        ],
+        "scored_question_ids": [
+          "Q13",
+          "Q14",
+          "Q16",
+          "Q19",
+          "Q28",
+          "Q29",
+          "Q30"
+        ]
+      },
+      "A04": {
+        "direct_question_ids": [
+          "Q13",
+          "Q14",
+          "Q17",
+          "Q22",
+          "Q24",
+          "Q29"
+        ],
+        "scored_question_ids": [
+          "Q13",
+          "Q14",
+          "Q17",
+          "Q22",
+          "Q24",
+          "Q29"
+        ]
+      },
+      "A05": {
+        "direct_question_ids": [
+          "Q10",
+          "Q17",
+          "Q22"
+        ],
+        "scored_question_ids": [
+          "Q10",
+          "Q17",
+          "Q22"
+        ]
+      },
+      "B01": {
+        "direct_question_ids": [
+          "Q03",
+          "Q18",
+          "Q25",
+          "Q26",
+          "Q30"
+        ],
+        "scored_question_ids": [
+          "Q03",
+          "Q18",
+          "Q25",
+          "Q26",
+          "Q30"
+        ]
+      },
+      "B02": {
+        "direct_question_ids": [
+          "Q13",
+          "Q17",
+          "Q18",
+          "Q25",
+          "Q30"
+        ],
+        "scored_question_ids": [
+          "Q13",
+          "Q17",
+          "Q18",
+          "Q25",
+          "Q29",
+          "Q30"
+        ]
+      },
+      "B03": {
+        "direct_question_ids": [
+          "Q07",
+          "Q13",
+          "Q16",
+          "Q28",
+          "Q30"
+        ],
+        "scored_question_ids": [
+          "Q07",
+          "Q13",
+          "Q16",
+          "Q28",
+          "Q30"
+        ]
+      },
+      "B04": {
+        "direct_question_ids": [
+          "Q23",
+          "Q28"
+        ],
+        "scored_question_ids": [
+          "Q23",
+          "Q28"
+        ]
+      },
+      "B05": {
+        "direct_question_ids": [
+          "Q20",
+          "Q23",
+          "Q28",
+          "Q32"
+        ],
+        "scored_question_ids": [
+          "Q20",
+          "Q23",
+          "Q28",
+          "Q32"
+        ]
+      },
+      "C01": {
+        "direct_question_ids": [
+          "Q20",
+          "Q21",
+          "Q23",
+          "Q29",
+          "Q38"
+        ],
+        "scored_question_ids": [
+          "Q20",
+          "Q21",
+          "Q23",
+          "Q29",
+          "Q38"
+        ]
+      },
+      "C02": {
+        "direct_question_ids": [
+          "Q19",
+          "Q20",
+          "Q23",
+          "Q28",
+          "Q29",
+          "Q30"
+        ],
+        "scored_question_ids": [
+          "Q13",
+          "Q19",
+          "Q20",
+          "Q23",
+          "Q26",
+          "Q27",
+          "Q28",
+          "Q29",
+          "Q30"
+        ]
+      },
+      "C03": {
+        "direct_question_ids": [
+          "Q01",
+          "Q13",
+          "Q18"
+        ],
+        "scored_question_ids": [
+          "Q01",
+          "Q13",
+          "Q18"
+        ]
+      },
+      "C04": {
+        "direct_question_ids": [
+          "Q02",
+          "Q06",
+          "Q18"
+        ],
+        "scored_question_ids": [
+          "Q02",
+          "Q06",
+          "Q18"
+        ]
+      },
+      "C05": {
+        "direct_question_ids": [
+          "Q19",
+          "Q21"
+        ],
+        "scored_question_ids": [
+          "Q19",
+          "Q21"
+        ]
+      },
+      "D01": {
+        "direct_question_ids": [
+          "Q15",
+          "Q17",
+          "Q21",
+          "Q22",
+          "Q24",
+          "Q25",
+          "Q27",
+          "Q33",
+          "Q34"
+        ],
+        "scored_question_ids": [
+          "Q15",
+          "Q17",
+          "Q21",
+          "Q22",
+          "Q24",
+          "Q25",
+          "Q27",
+          "Q33",
+          "Q34"
+        ]
+      },
+      "D02": {
+        "direct_question_ids": [
+          "Q04",
+          "Q15",
+          "Q21",
+          "Q24",
+          "Q25",
+          "Q26"
+        ],
+        "scored_question_ids": [
+          "Q04",
+          "Q15",
+          "Q21",
+          "Q24",
+          "Q25",
+          "Q26"
+        ]
+      },
+      "D03": {
+        "direct_question_ids": [
+          "Q05",
+          "Q15",
+          "Q21",
+          "Q22",
+          "Q23",
+          "Q25",
+          "Q27",
+          "Q37"
+        ],
+        "scored_question_ids": [
+          "Q05",
+          "Q15",
+          "Q21",
+          "Q22",
+          "Q23",
+          "Q25",
+          "Q27",
+          "Q37"
+        ]
+      },
+      "D04": {
+        "direct_question_ids": [
+          "Q15",
+          "Q16",
+          "Q21",
+          "Q22",
+          "Q24",
+          "Q26",
+          "Q30",
+          "Q35",
+          "Q36"
+        ],
+        "scored_question_ids": [
+          "Q15",
+          "Q16",
+          "Q21",
+          "Q22",
+          "Q24",
+          "Q26",
+          "Q30",
+          "Q35",
+          "Q36"
+        ]
+      },
+      "D05": {
+        "direct_question_ids": [
+          "Q14",
+          "Q15",
+          "Q16",
+          "Q25",
+          "Q26",
+          "Q27"
+        ],
+        "scored_question_ids": [
+          "Q14",
+          "Q15",
+          "Q16",
+          "Q25",
+          "Q26",
+          "Q27"
+        ]
+      },
+      "D06": {
+        "direct_question_ids": [
+          "Q09",
+          "Q17",
+          "Q22",
+          "Q24"
+        ],
+        "scored_question_ids": [
+          "Q09",
+          "Q17",
+          "Q22",
+          "Q24"
+        ]
+      },
+      "E01": {
+        "direct_question_ids": [
+          "Q11",
+          "Q19",
+          "Q20"
+        ],
+        "scored_question_ids": [
+          "Q11",
+          "Q19",
+          "Q20"
+        ]
+      },
+      "E02": {
+        "direct_question_ids": [
+          "Q12",
+          "Q24",
+          "Q29"
+        ],
+        "scored_question_ids": [
+          "Q12",
+          "Q24",
+          "Q29"
+        ]
+      },
+      "E03": {
+        "direct_question_ids": [
+          "Q15",
+          "Q18"
+        ],
+        "scored_question_ids": [
+          "Q15",
+          "Q18"
+        ]
+      },
+      "J01": {
+        "direct_question_ids": [
+          "Q13",
+          "Q28",
+          "Q29",
+          "Q30"
+        ],
+        "scored_question_ids": [
+          "Q13",
+          "Q28",
+          "Q29",
+          "Q30"
+        ]
+      },
+      "J02": {
+        "direct_question_ids": [
+          "Q13",
+          "Q26",
+          "Q27",
+          "Q28",
+          "Q30"
+        ],
+        "scored_question_ids": [
+          "Q13",
+          "Q26",
+          "Q27",
+          "Q28",
+          "Q30"
+        ]
+      },
+      "ZLINK": {
+        "direct_question_ids": [
+          "Q19",
+          "Q20",
+          "Q21",
+          "Q29"
+        ],
+        "scored_question_ids": [
+          "Q19",
+          "Q20",
+          "Q21",
+          "Q29"
+        ]
+      },
+      "SD06": {
+        "direct_question_ids": [
+          "Q25",
+          "Q26",
+          "Q27"
+        ],
+        "scored_question_ids": [
+          "Q25",
+          "Q26",
+          "Q27"
+        ]
+      }
+    }
+  },
+  "skills": {
+    "BR": {
+      "core_weights_percent": {
+        "D01": 100
+      },
+      "aux_weights": {
+        "A05": 1,
+        "D02": 1,
+        "C05": 0.5,
+        "E03": 0.5,
+        "C04": 1
+      },
+      "name": "ブレイブ"
+    },
+    "HE": {
+      "core_weights_percent": {
+        "D02": 100
+      },
+      "aux_weights": {
+        "D01": 1,
+        "C05": 0.5,
+        "E03": 0.5,
+        "C04": 1
+      },
+      "name": "ヘリオスフィア"
+    },
+    "LA": {
+      "core_weights_percent": {
+        "D03": 100
+      },
+      "aux_weights": {
+        "C05": 0.5,
+        "D04": 1,
+        "C01": 1,
+        "E03": 0.5
+      },
+      "name": "ラプラス（カリスマ）"
+    },
+    "TE": {
+      "core_weights_percent": {
+        "D04": 100
+      },
+      "aux_weights": {
+        "C05": 0.5,
+        "E03": 0.5,
+        "D01": 1,
+        "C01": 1
+      },
+      "name": "テスタメント"
+    },
+    "RE": {
+      "core_weights_percent": {
+        "D05": 70,
+        "A01": 30
+      },
+      "aux_weights": {
+        "A03": 1,
+        "E03": 0.5,
+        "D04": 1,
+        "B02": 1
+      },
+      "name": "レジスタ",
+      "required_strong_support_code": "D05"
+    },
+    "HA": {
+      "core_weights_percent": {
+        "A01": 100
+      },
+      "aux_weights": {
+        "A02": 1,
+        "A03": 1
+      },
+      "name": "鷹の目"
+    },
+    "AM": {
+      "core_weights_percent": {
+        "A02": 100
+      },
+      "aux_weights": {
+        "A03": 1
+      },
+      "name": "天の秤目"
+    },
+    "WO": {
+      "core_weights_percent": {
+        "A03": 40,
+        "J01": 60
+      },
+      "aux_weights": {
+        "B02": 1,
+        "B04": 0.5,
+        "A02": 1,
+        "B01": 1
+      },
+      "name": "この世の理",
+      "required_confirmed_composite": "J01"
+    },
+    "PH": {
+      "core_weights_percent": {
+        "A04": 100
+      },
+      "aux_weights": {
+        "C03": 1,
+        "B02": 1,
+        "C05": 0.5
+      },
+      "name": "ファンタズム"
+    },
+    "UE": {
+      "core_weights_percent": {
+        "A05": 30,
+        "D06": 70
+      },
+      "aux_weights": {
+        "A04": 1,
+        "B02": 1,
+        "C03": 1
+      },
+      "name": "ユーバーザイン",
+      "required_strong_support_code": "D06"
+    },
+    "SH": {
+      "core_weights_percent": {
+        "B01": 60,
+        "B02": 40
+      },
+      "aux_weights": {
+        "C03": 1,
+        "E03": 0.5
+      },
+      "name": "縮地"
+    },
+    "XE": {
+      "core_weights_percent": {
+        "C02": 30,
+        "J02": 70
+      },
+      "aux_weights": {
+        "B04": 0.5,
+        "B01": 1,
+        "A03": 1,
+        "C03": 1,
+        "C01": 1
+      },
+      "name": "ゼノンパラドキサ",
+      "required_confirmed_composite": "J02"
+    },
+    "CI": {
+      "core_weights_percent": {
+        "B03": 100
+      },
+      "aux_weights": {
+        "B04": 0.5,
+        "B02": 1,
+        "C03": 1,
+        "D04": 1
+      },
+      "name": "円環の御手"
+    },
+    "PT": {
+      "core_weights_percent": {
+        "B05": 100
+      },
+      "aux_weights": {
+        "C02": 1,
+        "C05": 0.5,
+        "C04": 1,
+        "C03": 1
+      },
+      "name": "フェイズトランセンデンス"
+    },
+    "LT": {
+      "core_weights_percent": {
+        "C01": 100
+      },
+      "aux_weights": {
+        "C05": 0.5,
+        "C02": 1,
+        "B05": 1
+      },
+      "name": "ルナティックトランサー"
+    },
+    "Z": {
+      "core_weights_percent": {
+        "E01": 20,
+        "E02": 30,
+        "ZLINK": 50
+      },
+      "aux_weights": {
+        "C05": 0.5,
+        "E03": 0.5,
+        "C02": 1
+      },
+      "name": "Z（ラストレター）",
+      "required_confirmed_composite": "ZLINK"
+    }
+  },
+  "core_question_restrictions": {
+    "WO": {
+      "A03": [
+        "Q14",
+        "Q16",
+        "Q19"
+      ]
+    },
+    "XE": {
+      "C02": [
+        "Q19",
+        "Q20",
+        "Q23",
+        "Q29"
+      ]
+    }
+  },
+  "normal_candidate": {
+    "min_valid_answers": 20,
+    "min_direct_opportunity_ratio": 0.6,
+    "min_valid_direct_opportunities_per_core_code": 2,
+    "min_distinct_core_support_questions": 2,
+    "min_distinct_strong_core_support_questions": 1,
+    "direct_relative_original_points_min": 2,
+    "strong_relative_original_points": 3,
+    "strong_relative_rank": 1,
+    "strong_scale_ids": [
+      "D",
+      "E"
+    ],
+    "min_aux_observed_weight_ratio": 0.5,
+    "composite_confirmed_min_direct": 2,
+    "composite_confirmed_min_first": 1,
+    "cap_correction": {
+      "enabled": true,
+      "scope": "observed_questions_and_actual_rank_counts",
+      "max_search": "maximize weighted core over all legal substantive response vectors; no eligibility gate in maximization",
+      "formula": "if K>50: 50+50*(K-50)/(Kmax-50); otherwise K",
+      "invalid_cap_policy": "configuration_error_if_K_gt_50_and_Kmax_le_50",
+      "clip": [
+        0,
+        100
+      ]
+    },
+    "score_formula": "Kprime + 0.1*max(0,H-Kprime); H unavailable -> Kprime",
+    "shrinkage": false
+  },
+  "comparison": {
+    "pairs": [
+      {
+        "skills": [
+          "AM",
+          "HA"
+        ],
+        "question_ids": [
+          "Q14",
+          "Q16"
+        ]
+      },
+      {
+        "skills": [
+          "AM",
+          "PH"
+        ],
+        "question_ids": [
+          "Q14"
+        ]
+      },
+      {
+        "skills": [
+          "AM",
+          "RE"
+        ],
+        "question_ids": [
+          "Q14",
+          "Q16"
+        ]
+      },
+      {
+        "skills": [
+          "AM",
+          "WO"
+        ],
+        "question_ids": [
+          "Q14",
+          "Q16"
+        ]
+      },
+      {
+        "skills": [
+          "BR",
+          "HE"
+        ],
+        "question_ids": [
+          "Q15",
+          "Q21",
+          "Q24",
+          "Q25"
+        ]
+      },
+      {
+        "skills": [
+          "BR",
+          "LA"
+        ],
+        "question_ids": [
+          "Q15",
+          "Q21",
+          "Q22",
+          "Q25",
+          "Q27"
+        ]
+      },
+      {
+        "skills": [
+          "BR",
+          "LT"
+        ],
+        "question_ids": [
+          "Q21"
+        ]
+      },
+      {
+        "skills": [
+          "BR",
+          "RE"
+        ],
+        "question_ids": [
+          "Q15",
+          "Q25",
+          "Q27"
+        ]
+      },
+      {
+        "skills": [
+          "BR",
+          "SD"
+        ],
+        "question_ids": [
+          "Q25",
+          "Q27"
+        ]
+      },
+      {
+        "skills": [
+          "BR",
+          "TE"
+        ],
+        "question_ids": [
+          "Q15",
+          "Q21",
+          "Q22",
+          "Q24"
+        ]
+      },
+      {
+        "skills": [
+          "BR",
+          "UE"
+        ],
+        "question_ids": [
+          "Q17",
+          "Q22",
+          "Q24"
+        ]
+      },
+      {
+        "skills": [
+          "BR",
+          "Z"
+        ],
+        "question_ids": [
+          "Q21",
+          "Q24"
+        ]
+      },
+      {
+        "skills": [
+          "CI",
+          "SH"
+        ],
+        "question_ids": [
+          "Q13",
+          "Q30"
+        ]
+      },
+      {
+        "skills": [
+          "CI",
+          "TE"
+        ],
+        "question_ids": [
+          "Q16",
+          "Q30"
+        ]
+      },
+      {
+        "skills": [
+          "CI",
+          "WO"
+        ],
+        "question_ids": [
+          "Q13",
+          "Q16",
+          "Q28",
+          "Q30"
+        ]
+      },
+      {
+        "skills": [
+          "CI",
+          "XE"
+        ],
+        "question_ids": [
+          "Q13",
+          "Q28",
+          "Q30"
+        ]
+      },
+      {
+        "skills": [
+          "HA",
+          "PH"
+        ],
+        "question_ids": [
+          "Q14",
+          "Q17"
+        ]
+      },
+      {
+        "skills": [
+          "HA",
+          "RE"
+        ],
+        "question_ids": [
+          "Q14",
+          "Q16"
+        ]
+      },
+      {
+        "skills": [
+          "HA",
+          "UE"
+        ],
+        "question_ids": [
+          "Q17"
+        ]
+      },
+      {
+        "skills": [
+          "HA",
+          "WO"
+        ],
+        "question_ids": [
+          "Q14",
+          "Q16"
+        ]
+      },
+      {
+        "skills": [
+          "HE",
+          "LA"
+        ],
+        "question_ids": [
+          "Q15",
+          "Q21",
+          "Q25"
+        ]
+      },
+      {
+        "skills": [
+          "HE",
+          "RE"
+        ],
+        "question_ids": [
+          "Q15",
+          "Q25",
+          "Q26"
+        ]
+      },
+      {
+        "skills": [
+          "HE",
+          "SD"
+        ],
+        "question_ids": [
+          "Q25",
+          "Q26"
+        ]
+      },
+      {
+        "skills": [
+          "HE",
+          "TE"
+        ],
+        "question_ids": [
+          "Q15",
+          "Q21",
+          "Q24",
+          "Q26"
+        ]
+      },
+      {
+        "skills": [
+          "HE",
+          "Z"
+        ],
+        "question_ids": [
+          "Q21",
+          "Q24"
+        ]
+      },
+      {
+        "skills": [
+          "LA",
+          "LT"
+        ],
+        "question_ids": [
+          "Q21",
+          "Q23"
+        ]
+      },
+      {
+        "skills": [
+          "LA",
+          "RE"
+        ],
+        "question_ids": [
+          "Q15",
+          "Q25",
+          "Q27"
+        ]
+      },
+      {
+        "skills": [
+          "LA",
+          "SD"
+        ],
+        "question_ids": [
+          "Q25",
+          "Q27"
+        ]
+      },
+      {
+        "skills": [
+          "LA",
+          "TE"
+        ],
+        "question_ids": [
+          "Q15",
+          "Q21",
+          "Q22"
+        ]
+      },
+      {
+        "skills": [
+          "LA",
+          "UE"
+        ],
+        "question_ids": [
+          "Q22"
+        ]
+      },
+      {
+        "skills": [
+          "LT",
+          "PT"
+        ],
+        "question_ids": [
+          "Q20",
+          "Q23"
+        ]
+      },
+      {
+        "skills": [
+          "LT",
+          "TE"
+        ],
+        "question_ids": [
+          "Q21"
+        ]
+      },
+      {
+        "skills": [
+          "LT",
+          "XE"
+        ],
+        "question_ids": [
+          "Q20",
+          "Q23",
+          "Q29"
+        ]
+      },
+      {
+        "skills": [
+          "LT",
+          "Z"
+        ],
+        "question_ids": [
+          "Q20",
+          "Q21",
+          "Q29"
+        ]
+      },
+      {
+        "skills": [
+          "PH",
+          "RE"
+        ],
+        "question_ids": [
+          "Q14"
+        ]
+      },
+      {
+        "skills": [
+          "PH",
+          "UE"
+        ],
+        "question_ids": [
+          "Q17",
+          "Q22",
+          "Q24"
+        ]
+      },
+      {
+        "skills": [
+          "PH",
+          "WO"
+        ],
+        "question_ids": [
+          "Q13",
+          "Q14",
+          "Q29"
+        ]
+      },
+      {
+        "skills": [
+          "PH",
+          "Z"
+        ],
+        "question_ids": [
+          "Q24",
+          "Q29"
+        ]
+      },
+      {
+        "skills": [
+          "PT",
+          "XE"
+        ],
+        "question_ids": [
+          "Q20",
+          "Q23",
+          "Q28"
+        ]
+      },
+      {
+        "skills": [
+          "RE",
+          "SD"
+        ],
+        "question_ids": [
+          "Q25",
+          "Q26",
+          "Q27"
+        ]
+      },
+      {
+        "skills": [
+          "RE",
+          "TE"
+        ],
+        "question_ids": [
+          "Q15",
+          "Q16",
+          "Q26"
+        ]
+      },
+      {
+        "skills": [
+          "RE",
+          "WO"
+        ],
+        "question_ids": [
+          "Q14",
+          "Q16"
+        ]
+      },
+      {
+        "skills": [
+          "SD",
+          "SH"
+        ],
+        "question_ids": [
+          "Q25",
+          "Q26"
+        ]
+      },
+      {
+        "skills": [
+          "SD",
+          "XE"
+        ],
+        "question_ids": [
+          "Q26",
+          "Q27"
+        ]
+      },
+      {
+        "skills": [
+          "SH",
+          "UE"
+        ],
+        "question_ids": [
+          "Q17"
+        ]
+      },
+      {
+        "skills": [
+          "SH",
+          "WO"
+        ],
+        "question_ids": [
+          "Q13",
+          "Q30"
+        ]
+      },
+      {
+        "skills": [
+          "SH",
+          "XE"
+        ],
+        "question_ids": [
+          "Q13",
+          "Q26",
+          "Q30"
+        ]
+      },
+      {
+        "skills": [
+          "WO",
+          "XE"
+        ],
+        "question_ids": [
+          "Q13",
+          "Q19",
+          "Q28",
+          "Q29",
+          "Q30"
+        ]
+      },
+      {
+        "skills": [
+          "WO",
+          "Z"
+        ],
+        "question_ids": [
+          "Q19",
+          "Q29"
+        ]
+      },
+      {
+        "skills": [
+          "XE",
+          "Z"
+        ],
+        "question_ids": [
+          "Q19",
+          "Q20",
+          "Q29"
+        ]
+      }
+    ],
+    "ordinary_window": 5,
+    "tie_window": 2,
+    "min_net_margin": 2,
+    "vote": "first selected option tagged to either skill; one vote per question",
+    "winner": "unique candidate in 5-point window beating every other member by >=2; otherwise all within 2 points of raw top",
+    "extended_UE_PH_enabled": false,
+    "epsilon": 1e-09
+  },
+  "special": {
+    "skill_id": "SD",
+    "name": "セイクリッドドミネーター",
+    "min_valid_answers": 20,
+    "all_conditions_required": true,
+    "conditions": {
+      "SD01": {
+        "scale_all": [
+          "Q01"
+        ],
+        "first_any": [
+          "Q13-F",
+          "Q18-C"
+        ],
+        "min_first": 1
+      },
+      "SD02": {
+        "scale_all": [
+          "Q02",
+          "Q06"
+        ],
+        "first_any": [],
+        "min_first": 0
+      },
+      "SD03": {
+        "scale_all": [
+          "Q03"
+        ],
+        "first_any": [
+          "Q18-A",
+          "Q25-D",
+          "Q26-E",
+          "Q30-C"
+        ],
+        "min_first": 1
+      },
+      "SD04": {
+        "scale_all": [
+          "Q04"
+        ],
+        "first_any": [
+          "Q15-B",
+          "Q21-C",
+          "Q24-D",
+          "Q25-C",
+          "Q26-A"
+        ],
+        "min_first": 1
+      },
+      "SD05": {
+        "scale_all": [
+          "Q05"
+        ],
+        "first_any": [
+          "Q15-C",
+          "Q21-G",
+          "Q22-C",
+          "Q23-E",
+          "Q25-E",
+          "Q27-E"
+        ],
+        "min_first": 1
+      },
+      "SD06": {
+        "scale_all": [],
+        "first_any": [
+          "Q25-B",
+          "Q26-C",
+          "Q27-D"
+        ],
+        "min_first": 2
+      }
+    },
+    "scale_support_ids": [
+      "D",
+      "E"
+    ],
+    "first_only": true,
+    "display_score": null,
+    "randomization": false,
+    "excluded_skills": [
+      "アマツカミ"
+    ],
+    "incomplete": "normal_result",
+    "all_met_but_final_gate_fails": "normal_result_special_hold",
+    "compatible_normal_top_any_of": [
+      "BR",
+      "HE",
+      "LA",
+      "RE",
+      "SH",
+      "XE"
+    ]
+  },
+  "confidence": {
+    "weak_core_lt": 60,
+    "clear_core_gte": 70,
+    "clear_gap_gte": 10,
+    "clear_min_direct_opportunity_ratio": 0.8,
+    "clear_min_distinct_strong_core_support": 2,
+    "clear_requires_runner_up": true,
+    "clear_disallow_comparison_override": true,
+    "requires_both_formats": false,
+    "score_is_probability": false
+  },
+  "result_policy": {
+    "no_force_single_result": true,
+    "display_rounding_decimals": 2,
+    "use_unrounded_for_decision": true,
+    "no_rarity_multiplier": true,
+    "retain_existing_result_text": true
+  }
+}
